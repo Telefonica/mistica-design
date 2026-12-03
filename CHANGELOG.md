@@ -1,5 +1,7 @@
 # Figma Changelog
 
+[22.1.0](changelog-versions/22.1.0.md)
+
 [22.0.2](changelog-versions/22.0.2.md)
 
 [22.0.1](changelog-versions/22.0.1.md)
