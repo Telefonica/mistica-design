@@ -1,0 +1,79 @@
+---
+title: "Select"
+source: https://brandfactory.telefonica.com/d/iSp7b1DkYygv/n-a#/components/select
+---
+
+# Select
+
+# Select
+
+Allow users to make a single selection between multiple options.
+
+### Interactive demo
+
+[Embedded content](https://mistica-web.vercel.app/playroom/preview/#?code=N4Igxg9gJgpiBcIA8AFATjAbgSxgdwBUIIAbAZwD4AdAOwAI6kptNaGGyAXATxJgF5gwNuwYAjAIZgA1gHM0EAK40o8OpBIQ0ZAHSSZ8pSoA0I0WK2w0AGRgAzTmqogAjAAcAHnTKlsUZ6b0onQWaFYAwqRaahpausw4VoFm7G4QZNic2BA0TiB22B4w-iCBwXRo2LIAFo50AAxlwXh+nNV5AEz1HZ4BKQzVMFW1eWASJGAAFC719ZjVdAC0dACsAJyeAJR9QQwAvnsi1LuMCf3ePHyCwieizGRuJBLceXZ8HjvlDG8wHgAi2AwYCyOVGpEUAFsaJ8vgArRRcbB2biRGicGBovIPKQwRZiGCcPAwDEw8qDYZ1ZwzeoAUlJ7AOKWO5SQACEIF43BIoMwaLIABqCFwANj2dC5POwfIAmkLRcyvkgAMqcKTSbxcsACYAivYKr6MJUwPjA87lTDjRTa2QElUSdGTZxce0wAJ0ZywOwSRQkTjOTaHW5fHLhaoSPkwABqlu1kwtJCtmzo-Ao3ltqodTozrtKdHjicDBtEdh9JAA6q1qmbgjQJBCBM47ejnNXRE98SR+I3sy2g+UIG4QTQyIIANqt4LAPMxvKe72+t3ojyUkB-ezzv0gOh7JpF9hT-MwPIwNAKNCL34rgCip60zm3u73dAPM-dIHuEjEfBKxjoS5XAJkJ+373juE4MAAuoWRYAPT6oqoYwDIFheLW9ZdiAgwkG4J73iGYYRoIZDpi6jqYcaOHniAAbwQaAASFEnn+l4TkgMGIchHK0cESAcdIKF0GhDYgAOQ7jHhNChuGNpESRmYiYO2S1iQ-p6uBdAAPKKTk4l9uwbF8Sh3GiLxgycahdbCSWJAqVu+HSdqxGcE2MBkdZtk0epABipYVlAbSsexZn8Vx1ZsXaMjcWx7IeFFMXityvKyHKal6cqqoyBqOKCAAHKle5IAQl4dHQfiCE6LScGA1TWJ+xrOHqACqxGCfaLAwGmJqcGxRXLh0xn6UqlXVep9mEcATkuWRtZZJgOYBupEiVBIiztsa35iNw5UgGQw01XVtnQXuQkYbtmQjSAE5wWFMERdIUUwTF8FsQkCovSwb1nCcXC8NqNzlPocgKMoUCRJoaAxFE2h6Gqhgg4+DAtP57RvmMEzTLMNJLHQXQ9B42ylOc5I1CuaNTNS8zY+sWz0gw9yPM8rzvLTdDjFUNAAJLohCZCjBi6JUQjdDwoiyKouimKo-zuGEycjJBM98VI20gg2s52ZuaW-p0AA-G+1J0luagAMwACzG-lPFGl11buX5KvAGrU3OO5qnVmNNrRgmjlya5ziHm7emHqrvtkQHuYttRR3BKJSnjCH6ukc4sc6R50eiDN7UJ87ICZ3NgcGlhlG9ZwgiTJMSYps+E5InQkxOxrzhFzLlf8Pwf5oFadAAGTd3QDdJztPbUXQACE7fOCeZ7a-9T4YJwihoPQzgMdhTH-s4ADcE5isaLW146emiAP8nOs2I9txPIBT3eW69+pJ9++Ra9Ua37ecJ3rpH3QSaz3u8+L2XiAG8Z46D1jIEBG0W8d50D3h1A+j8yJn3msmNub4b6v2rt-BgACl5vhAVoMBMAIESCgSAbe3904Mk2BXKhdNsBAS-MUbOjch4um1pfN8H4mElB7n3D+Vo6GwNvGgFhg9kEcLQZPER95e4d0EdWE6LtO6ZDIL2A0a1OzOFDMQFqEg6B2BUZud22lhxjgnC+b2eQtAOQvMuPIGk0C2K3GBb+lirR5EkLWWsdiVysnDAE0CQtIJUOuicaKoUgjvUwMcNi6AsC4EIMQcgxxSggDaDAesCAQAAFkIA4GdGgEAewgA)
+
+## Usage
+
+-   Use a select when a choice of more than 2 options is presented. If there are less than 3, we recommend the usage of a [radio group](/r/x7NwwtvEtuk5KjZlRk8UyQApNMqC3T4jprpG7anjMYs).
+    
+-   Keep select options as straightforward as possible.
+    
+-   Use the native select when most of your experience is focused in mobile devices.
+    
+
+For a better understanding of input usage in forms read our [forms documentation](/r/wVAeIDZu9flnLACNaDGYI566bjxevubsIykT3x3HZn8)
+
+## Anatomy
+
+-   Label
+    
+-   Value
+    
+-   Dialog
+    
+-   Helper text (Optional)
+    
+
+If the field already has a help text, the error message will replace that text until the information has been entered correctly.
+
+## Sizing
+
+#### Container width
+
+The default width of the container varies depending on the viewport size:
+
+-   Desktop: 328px
+    
+-   Mobile: 100%
+    
+
+The with can be defined as fill or fixed in both viewport sizes
+
+#### Dialog width
+
+When the option text exceeds the select width, the dialog width will grow to fill the available space before breaking into two lines.
+
+[Embedded content](https://mistica-web.vercel.app/playroom/preview/#?code=N4Igxg9gJgpiBcIA8AFATjAbgSxgdwBUIIAbAZwD4AdAOwAI6kAlGMgBwhrO0xgBkAhgE8IAVwAu1egxlIAQhAAedPNijiAFgF5gAZgDsAVgC+dNgKhRsNAOYBNHQBYAHMakyPjAMowSMMOK0np40AgC2MFpUIABmaKLY4mTRQcEyJAIARr5RIADCGsRkMHQCdHEJgSCpaXQQbOLYnGQ6ANo1tXTAHZ10mAIkojDwdNEknDYA8g1NNNEAND2d4jCK4iPRBBrYZHQ7pXTjtnUznHSaAuLlEGhgrOcaJVYDEDZ0kDTiAtYwaCpqmnOEDoNjQEDwdV4f00JWKfgC704Xx+aAAdAslsFjItpL1gH0BkMNiAyIU0OJpo1OAtzqt1qMQFt9vsyqSbldODBonRsZiZABdYx8gD07k8SGFCkUUlSEpY7GaPH4wjEkloEvQWFwhGI5CkIHmIBhEQQIAAshAcGQvmgQMYgA)
+
+## Accessibility
+
+This component meets all accessibility requirements, so you don't need to worry about it.
+
+As additional information to create the most accessible experience possible, we recommend using concise and descriptive label text to ensure users clearly understand the purpose of the selection.
+
+Use the helper text to provide a clear explanation of what should be entered in the text input field.
+
+### Implementation
+
+[Embedded content](https://mistica-web.vercel.app/playroom-desktop/preview/#?code=N4Igxg9gJgpiBcIA8AFATjAbgSxgdwBUIIAbAZwAIALbWCgMwjTBgBEYyBrAFwgAcKAegB8AHQB2SKNkwUy3AJ4kYAXmDAKeWtyrwKAdgCcABgA0FCJhhp6JCHj2iQNKLHFOKAX09jxFCkgAwgCGaBAArmQwJBL+-lo6AELhJMrcZLFx2NwwALZkKNYowQDmquoUuRAARtjKegCMXp6Z-tl5ZGoAgmhowQoAdPRhuQAUGsriJTqNXuajAPrmtAAeAJQUKsIUo61xSIkQKzBQAEr2e3EU3NnKagDaTgDqMNVOALr3q+8tfldxwTIUW4aku-yQAElcqUYGD-hRAXwYGBuKdgjcIConA14A0nHD-looDo1ABmABMv3h8LIzFBf2p-0eDMZ-ycVG43D4ZHggkEfTwAxK2So4WqkWskHEOWlA0guUEBGiMEY4mwYGCgly2Hk6uCAFpYGRsCVxII+Bh9RboOEUdgIGahSKxfyOBFmBxBIkAGKCPCvAZkTAlJymAnwz7fcNxKmskQE2Pw8T4AjBapqbhocIwRP-KgYej01kUZnF-zsznc3lanU3DX6-3VAZWD0kAbBPh8QQAfj46KoKkE8iYCj90XlMH1DfHEFysJAYZZEa+UBW7wTYPjLLWa1jW6QgmkmF8C5AOjycEQSuUqr1IE8QA)
+
+### Additional info
+
+[Embedded content](https://mistica-web.vercel.app/playroom-desktop/preview/#?code=N4Igxg9gJgpiBcIA8AFATjAbgSxgdwBUIIAbAZwAIALbWCgMwjTBgBEYyBrAFwgAcKAegB8AHQB2SKNkwUy3AJ4kYAXmDAKeWtyrwKAdgCcABgA0FCJhhp6JCHj2iQNKLHFOKAX09jxFCkgAwgCGaBAArmQwJBL+-lo6AELhJMrcZLFx2NwwALZkKNYowQDmquoUuRAARtjKegDMXp6Z-tl5ZGoAgmhowQoAdPRhuQAUGsriJTqNXuajAPrmtAAeAJQUKsIUo61xSKzB3MEhaFB7cRTc2cpqF5cUANpOALIAt-LYYMEUgRC5uXC4myCic5icf3E3DQ2Gq4RyVwgFHen2+YIoTgASjA+ExuBQfskSk4ALqPVYk+7+Fp+B7+WBkMAwvjXCDiO60un+Z6crn+JwAKQg2D8Ly+YTIEHo+JR12+FAIMGC+QJ4igFDAVCOFGkGDA3BICk02SoFEiYKpDycXVcFBK4Vo0RFHAsaA1-1x4hgUMovGRHzlwQtvL5TgAkvQKAoIgwRergn5rGE0OYMLi0PjsoiKNhcnwwlYrlQYHIFPI8sG+f4yRTLTS+cEyFFuByqwEw7lSjBLZctFAdGoAKwANnrbYodmC0imADFgqlqsEwJw1PR51Ex22yMxW+PuT2uU4qNxuHwyPBBII+ngBiUTeE4VFmGyclCBpBcoJFcpGMDvoJcmwVFggAWgZbASnEQR8xgED82gcJ9WwNlBFve9qivDgImYDhBESGdBA-QFgUUAYyEwYkQFMA86SPE8zwvK9ghvO8dAfSJrEgKFvW4d9-i-aIYF-L5ggAoDAzAjgIKgmC4LCKBENZKC0LYjCMElcIcLIPCCK46FYXhGAyIoys9ziOjT3PS9rxUqh2KfPSeL4z9vyEtkRLE4DJLIaToIwOSEKQlDbIfTCNK0nTBDhEpjMo6iQyrGsoBWSkErpTcuREOtLThE82QAGRFFdgAPJBkjy8RCvETgaIoL1CGCao1GhcIYAyvkyE7VJaqoDB6F3PceTM8znHoqzBByZUyAGQCmQgSVpWcwQSAmpVPwARkMABSBopwAJhgBph2MfRggaA6wAAFnW9bqgADmqehLsMPanoaMAoGMegYGMMAtsu4wdAwKcBmOMBMD2wi2SsNAyCOZDxDIAB+EownCPgwygFQYD24dB2+wxDBAl7DHoEDLsHKB1pAu71sHS6QOHQnh2e4d9Eu4IAYAMlfBNuExlRDHZy7juMWCGh+hnnoOkDF2Cam9sHGAwD2imwGHeh1uMUzhoshjL2qPo1TXfUmEGHIf3c74lqgCAwHCXIeMEda7pFgBiKGoRhXKYEEKh7BA3gQL073DJ1sy9fG1i7OqJbXOE-9AK88DIMEICyFa7T6sI-35u7KjaurclktSvd2oeXw92AZ4QECLV8QSU1zSojEQGxKdKiYfPwTbnE8VJYuUvLy4kDw+FeEqorK65cust5NY1jHOfR+kTBfCokAdDyOBEHjq3ghATwgA)
+
+[ComponentsRating](/d/iSp7b1DkYygv/n-a#/components/rating)
+
+* * *
+
+[ComponentsSheet](/d/iSp7b1DkYygv/n-a#/components/sheet)

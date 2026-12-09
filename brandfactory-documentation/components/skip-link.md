@@ -1,0 +1,62 @@
+---
+title: "Skip link"
+source: https://brandfactory.telefonica.com/d/iSp7b1DkYygv/n-a#/components/skip-link
+---
+
+# Skip link
+
+# Skip link
+
+A skip link allows keyboard and screen reader users to bypass repeated blocks of content and jump directly to other content of the page.
+
+[Embedded content](https://mistica-web.vercel.app/playroom/preview/#?code=N4Igxg9gJgpiBcIA8AFATjAbgSxgdwBUIIAbAZwAIAzEiAQwBdsA7AcwoAcIzsmJmAvAB0QAIwgMGEALYBaNNlYALBiIoB6AHxDmSKNkw6KFMgwCeJGAODAjxiqLpgA1qzQQArsyjwKkWmhkAHSOLm6e3gA0dsbiaLBoADIwVAy+IgCMHAAeJqTYUCLRzPYOEPEwaADCpOW+-uXB+jgJxTGc3LzY-OkgVNjZMIUgxaUKymkUAAyj9ngFDEq9AExTyzlF7Uowiiq9GVNTmEqbJRQAvuc62mdIAEIQuRx0UPpsABrWGQBs55wvb1YAE0vr8bqU9AYTOZLNZgBRtrtJiIwHQSGAABQHI5KACUaku4NKFCQAGUGE5nCZnmArCJRDAGHgYDBmCIicSSeTKdSnFZgD9zhzOSSqtsXOJsu0RX5xc4htZWIzuQwYBiRNIPCQmBxLEVqGiyDAKAB+E0ULywfrMIa4q5nGXGfhiuhsflGhgqtUarU6vUgO3SkXMOjSOkgTXa7C6mAiIOlYUygCyvujlgoJBYzjI8fsSHUYpgEseieJSAIMGyDBM2AAXvyMgAWP4NNDWVvBVVV0lF-hQOhoMxC3OlADq2xKrLooksUEiFDoJmc0YzWYoIZwrEY3RKmdMFHmJBIC44HBgA4oGJgQVYQQoIlJy44I-sUgo0joLD8-FVzFUI3vEBHxXN8qGIVU0BEXEghffMKyrUtjHzbkXFLZCKVQ9p82aIl8webIbmwgxCIIbYwwANQHbBXQYXDmnaUwLH5WwHTmBYlkA1F0SxQ4AFIKFkChVnWbJ8RGINEQmXouMxbFjgoMTZlKUJXHcS1fCVT0KVVdUQBYTBKiNKDc3NDsQkpcJLTuNBXUKVjSnqWpAnMsI1KiIN9DIXU6DMXoaErU5OTRRRmAASVVaQyGk1kIMC4kACsPFMbAqDMGo-xi6KMsg8TWMuOxhWATSvV0yM-VjANTUvIMySfRIswAOToTBEK5Oq1wpNBNNCqBhAjT9mFkSAMr-dkAHEIAoN8eFgddmsUbd+GQ9rmGcVraujerVqmgdut6kQyCUCBTxYVghoHf9NAmqbJsO46OFOvwLuWzas3W4COC2qlOr2vrpHKGAhp-GLxsmt8Py-YbfwYF7Pre3MNrh7afsZHq+rAiRKlBm7qHAypYa+tD1A+r6mpa9pcQoXx1XstrXuR3bUf2-qWCBkbLo+nGIZKKGYoJ+HWMDNlWPLSsGAAZlLdAYDISgkGcUQoE0ClRHzBWlZxzzvLMKbtiXFdM228pbBAQD7U5UWqy+hEMCoPqVAYDgovUdRpGwZLUVkZlRCCAy0FpEggjoU91BSmywyCFRpBIE0cHwJNoCsUxyjMAAyAoBEgaQuBtP8yFkMgn0N5xZFkMq00Bwvo1kYuyFT3ayAEABibm2eh9lc1YMHbqkQdxAgZwavUeCGEJk2zaDaaWQoXgZ5KJw+GYGCReHsXJbsIjyduRjLEKgADHR1YoFjnleU7fBEihGxyABuHQVMs7xfAAEmAMybQ8BgbJIRIIDwc477MDiAkXwWRchkHyFACgr8zLAMqAA++5QEjyBeNgJK8Br7ZEAfaPe5sSTqB3jAQiw8yIwEogoGiNwRggEWDAMMCAQAJxwKYAcIBzhAA)
+
+## Usage
+
+When to use
+
+-   When a page contains repeated elements at the top (navigation bars, headers, menus) that could force keyboard users to tab through many links before reaching the main content.
+    
+-   To provide quick access to specific sections of the site, such as a footer or search panel.
+    
+
+When not to use
+
+-   On very simple pages with little or no repeated navigation where skipping isn’t necessary.
+    
+-   When focus order is already minimal and predictable.
+    
+
+## Behavior
+
+-   The skip link should be the first interactive element on the page.
+    
+-   It remains hidden visually until it receives keyboard focus.
+    
+-   On activation, it moves focus directly to the designated landmark (commonly the <main> content area).
+    
+-   Multiple skip links can be provided if needed (e.g., “Skip to search,” “Skip to footer”), but keep them minimal to avoid clutter.
+    
+
+## Accessibility
+
+Accessibility label
+
+-   You can add an accessibility label to each skip link, by default will be the displayed text
+    
+-   You can add an accessibility label to the list of links when multiple skip links are provided, by default will be provided by the system
+    
+
+### Implementation
+
+[Embedded content](https://mistica-web.vercel.app/playroom-desktop/preview/#?code=N4Igxg9gJgpiBcIA8AFATjAbgSxgdwBUIIAbAZwAIALbWCgMwjTBgBEYyBrAFwgAcKAegB8AHQB2SKNkwUy3AJ4kYAXmDAKeWtyrwKAdgCcABgA0FCJhhp6JCHj2iQNKLHFOKAX09jxFCkgAwgCGaBAArmQwJBL+-lo6AELhJMrcZLFx2NwwALZkKNYowQDmquoUuRAARtjKegCMXp6Z-tl5ZGoAgmhowQoAdPRhuQAUGsriJTqNXuajAPrmtAAeAJQUKsIUo61xSIkQKzBQAEr2e3EU3NnKagDaTgDqMNVOALr3q+8tfldxwTIUW4aku-yQAElcqUYGD-hRAXwYGBuKdgjcIConA14A0nHD-looDo1ABmABMv3h8LIzFBf2p-0eDMZ-ycVG43D4ZHggkEfTwAxK2So4WqkWskHEOWlA0guUEBGiMEY4mwYGCgly2Hk6uCAFpYGRsCVxII+Bh9RboOEUdgIGahSKxfyOBFmBxBIkAGKCPCvAZkTAlJymAnwz7fcNxKmskQE2Pw8T4AjBapqbhocIwRP-KgYej01kUZnF-zsznc3lanU3DX6-3VAZWD0kAbBPh8QQAfj46KoKkE8iYCj90XlMH1DfHEFysJAYZZEa+UBW7wTYPjLLWa1jW6QgmkmF8C5AOjycEQSuUqr1IE8QA)
+
+### Additional info
+
+[Embedded content](https://mistica-web.vercel.app/playroom-desktop/preview/#?code=N4Igxg9gJgpiBcIA8AFATjAbgSxgdwBUIIAbAZwAIALbWCgMwjTBgBEYyBrAFwgAcKAegB8AHQB2SKNkwUy3AJ4kYAXmDAKeWtyrwKAdgCcABgA0FCJhhp6JCHj2iQNKLHFOKAX09jxFCkgAwgCGaBAArmQwJBL+-lo6AELhJMrcZLFx2NwwALZkKNYowQDmquoUuRAARtjKegDMXp6Z-tl5ZGoAgmhowQoAdPRhuQAUGsriJTqNXuajAPrmtAAeAJQUKsIUo61xSKzB3MEhaFB7cRTc2cpqF5cUANpOALIAt-LYYMEUgRC5uXC4myCic5icf3E3DQ2Gq4RyVwgFHen2+YIoTgASjA+ExuBQfskSk4ALqPVYk+7+Fp+B7+WBkMAwvjXCDiO60un+Z6crn+JwAKQg2D8Ly+YTIEHo+JR12+FAIMGC+QJ4igFDAVCOFGkGDA3BICk02SoFEiYKpDycXVcFBK4Vo0RFHAsaA1-1x4hgUMovGRHzlwQtvL5TgAkvQKAoIgwRergn5rGE0OYMLi0PjsoiKNhcnwwlYrlQYHIFPI8sG+f4yRTLTS+cEyFFuByqwEw7lSjBLZctFAdGoAKwANnrbYodmC0imADFgqlqsEwJw1PR51Ex22yMxW+PuT2uU4qNxuHwyPBBII+ngBiUTeE4VFmGyclCBpBcoJFcpGMDvoJcmwVFggAWgZbASnEQR8xgED82gcJ9WwNlBFve9qivDgImYDhBESGdBA-QFgUUAYyEwYkQFMA86SPE8zwvK9ghvO8dAfSJrEgKFvW4d9-i-aIYF-L5ggAoDAzAjgIKgmC4LCKBENZKC0LYjCMElcIcLIPCCK46FYXhGAyIoys9ziOjT3PS9rxUqh2KfPSeL4z9vyEtkRLE4DJLIaToIwOSEKQlDbIfTCNK0nTBDhEpjMo6iQyrGsoBWSkErpTcuREOtLThE82QAGRFFdgAPJBkjy8RCvETgaIoL1CGCao1GhcIYAyvkyE7VJaqoDB6F3PceTM8znHoqzBByZUyAGQCmQgSVpWcwQSAmpVPwARkMABSBopwAJhgBph2MfRggaA6wAAFnW9bqgADmqehLsMPanoaMAoGMegYGMMAtsu4wdAwKcBmOMBMD2wi2SsNAyCOZDxDIAB+EownCPgwygFQYD24dB2+wxDBAl7DHoEDLsHKB1pAu71sHS6QOHQnh2e4d9Eu4IAYAMlfBNuExlRDHZy7juMWCGh+hnnoOkDF2Cam9sHGAwD2imwGHeh1uMUzhoshjL2qPo1TXfUmEGHIf3c74lqgCAwHCXIeMEda7pFgBiKGoRhXKYEEKh7BA3gQL073DJ1sy9fG1i7OqJbXOE-9AK88DIMEICyFa7T6sI-35u7KjaurclktSvd2oeXw92AZ4QECLV8QSU1zSojEQGxKdKiYfPwTbnE8VJYuUvLy4kDw+FeEqorK65cust5NY1jHOfR+kTBfCokAdDyOBEHjq3ghATwgA)
+
+[ComponentsSkeletons](/d/iSp7b1DkYygv/n-a#/components/skeletons)
+
+* * *
+
+[ComponentsSlider](/d/iSp7b1DkYygv/n-a#/components/slider)
