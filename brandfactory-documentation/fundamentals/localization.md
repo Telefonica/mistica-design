@@ -5,8 +5,6 @@ source: https://brandfactory.telefonica.com/d/iSp7b1DkYygv/n-a#/fundamentals/loc
 
 # Localization
 
-# Localization
-
 In Mística, there are certain elements that adapt based on the brand's location and the region code.
 
 The following list comprises predefined texts within Mística's components, but each product has the flexibility to customize these texts to align with their specific requirements.
@@ -23,14 +21,8 @@ Phone numbers automatically change in Mística according to the configured regio
 
 In Mística, we have defined a rule for hyphenating words that applies across all brands and languages.
 
-If the word does not fit in its container, a hyphen will appear. If the word fits in the container but does not fit on the line, it will move to the next line.
+**If the word does not fit in its container, a hyphen will appear. If the word fits in the container but does not fit on the line, it will move to the next line.**
 
 This rule cannot be modified by brand
 
 [Embedded content](https://mistica-web.vercel.app/playroom/preview/#?code=N4Igxg9gJgpiBcIA8AFATjAbgSxgdwBUIIAbAZwAIALbWCsqiPAIQjVjQoHoA+AHQB2gpFGyZBFCiQCGAgOYBeYHJgAXAMqrpqmAAo+IGfIMBKAL4T6qgJ4kYS4JcmiyABxnX4FAwDM7ADwMAGicKaRJsOQEASR0AWzIvAzAYAR00YNCAKwBXMlVsH2sAYQg01NUk8AqYDJAQgUlJPFpVKiqARgAGLoBSTMamqhhIqkrvEG6uzCoBpoo-GH8AEWwMMAKyqsgSHLihetC5aVcvABYuhskzCwF+QZExUPzbe2BHQfmWqDavFQ0tDp9CBXGgIHIMGQyMEKAAmDoANhMV3mFBc7mkngmi0Ch0+TXCkRi8USExS5TqKPmuXyhRKZR0aW2NUpoUkw1G41hAGZLqEbpZ7vMkMttNJitJ2GyKAVVHYlNLJLp-pptHoDEY5DCDKlTBQFAaJrqQBQAGSmxVNAwuSCYWrYeQUHICUEwFKwcpQGVoWQARxy2AiNj1AB8Q5blWpVUCNbItfUjQcTPrDTroSbzZbJMkZGhaNIvUtVD62KIBJLsNI4jUKK4cj7Q+H8fNIwC1cDNdqQMbkwaFBNXKoDGaLc3UQYq7JhilOA6Hek0DlB1Wa2RaqkII2IyrAerDHGuz2U-3rTBh+aJgBxEgAH7AAGsnQJnekAEZgsDDRojAQ+aSf0xpVuVEwjcN1VAAJW0bAIAUCcclUTcQFCXhLCQLhREwIUKEecR8ReeV3mldEPCqHE5lRQkoliGAEmZCkKOpPICiKUpyiZMkWUYppvl+CgAFYeipJocVWdZNgEbZSD2A5hMkY5TgoC5hIFQZsMkJBWH8CheKoJRYR6Mx1KaJB1AiDhLTiB0lCmYCQIoOJpH8JRuTObk7JAzBwhyN4d3bAxQXBSF02TAB+UK4URDzUTKYoqDjGAADVvLeNc2xjEEwQhGAoVMaLJFQ-F0K04ykCg0QIEvMEl2lctqzg8AaFcABaCEIBq5Cx1gP8chIVRkt2Xyo13DsDxAMKIp1A58ooWL4vkVLhv8-djHG6LjI06IBAiAQYHoVx-zeAAOMx9sOmyESMy0yoLGDmAQxChDHeYvMGhrjSzCgMAEDglF0YAKE-N17xgKAgikaRXxgEhoi9Mxex4Ch9Ge1EkDi7BXDCDYxDeIGH1B07aCUGQoZhqArpRkCAFF5AiBgkcvZgTE+jSuHR1wNtRcxLUK+ycPKu6HrKT7Xp89700+77fuAf7AenEGwYh0nYYoeH9UR5G+eFdmsYKO0lDxhXCagYnIeh2GKa11F1AOgRsAYFmcLZprOfmbmUd5+yboq+7VEekWUoawcDEl1Jpdlw3QfBknzbhhGkcdtGmt1nGDflgmKCJ4AY7Jy2raaFA2FUHI5B8tdE+djHXaad2+c9kDvcFv3hcpihRfsU8Q9bqXaj+gHI8VnOVbVhQNcTnX-z13H0-JzOTezs3c+rkDL1qRynvzp32eXiha-s+uTK4LadpgUquAFyrqo5tCMLEe50Mw+56hANpaLgRACGhmAfDKbAwGkEAZggA)
-
-[FundamentalsCustomization](/d/iSp7b1DkYygv/n-a#/fundamentals/customization)
-
-* * *
-
-[FundamentalsAccessibility](/d/iSp7b1DkYygv/n-a#/fundamentals/accessibility)

@@ -5,28 +5,22 @@ source: https://brandfactory.telefonica.com/d/iSp7b1DkYygv/n-a#/components/lists
 
 # Lists
 
-# Lists
-
 Lists are elements ordered vertically. Lists can contain text, images or components.
 
 ### Types of lists
 
-We provide 4 list types
+We provide **4 list types**
 
--   Row list
-    
--   Boxed row list
-    
--   Ordered list
-    
--   Unordered list
-    
+- Row list
+- Boxed row list
+- Ordered list
+- Unordered list
 
 ## Row & Boxed row list
 
-### Interactive demo
+**Embed**
 
-[Embedded content](https://mistica-web.vercel.app/playroom/preview/#?code=N4Igxg9gJgpiBcIA8AFATjAbgSxgdwBUIIAbAZwAIyALCPAIQjVjQoHoA+AHQDskpsmXhSoAXAJ4kYAXmDBhIigCMAhmADWAczQQArjyjwKkEkzIA6VRu16DAGgUilTFgBkYAM1FGuIAIwADgAeVKTYUL4OPIrKLjBoAMKkTEYmZuYCOCxRMQEQZNii2BA8PiAe2EEwESA5imjYmtTeFAAMdSJ44aLUZQBMrX3BkY4U1DCNzWV+ra2Y1CPRFAC+y7zcS0iMIQEqUAI8mrJ+AGzLGzH8gmKSMnJjE00tvmAqJGAAFDNz1BQAtBQAJytYIASl8K3OoxESAAyqI1OoqLswDJfEoYKI8DAYDxfBcYoo4QiNMi1HdTlCloSibCYFIwKJoTSKB5dCQSAB1boLakskQ8FQAWzR5TQukKZF8zJpJBUGJI0l8ADUVA0VDxRBQ9KICrBpXz+Zg3ro7ppMfCVKIYB9fMb1ZqAPK6XXhGCRCi+WAeFTspkgUFrQ0skoJaga82qkim2QfY3RmCgijSDhUC0I622kD27Aa0TO1362oUeOmwMywkQAJFEpkWQAbQrNOAJZNMDK3t9JH9dgo1qCzxAABFPF3-SsOvzFC3S+3PSAlGgNTVe-3B-QlwYIctJ1OKDO22U3ta0IKiph3cW12UAILd+JnwSXidNwkHhNlHgwTRWp8e6-zgAct+v4Xtuu5Tu+pplCKAgqP+MADmUACy1S5uBr4iAAukGe6cK+cL0jAjKYay7JcjypGCiKSogCoZBkJiBDiAEl6kXKCq0TeDGYn2LFscGNKzrI5qiJama+PRjH+kmAD8snzq0vi4Xu2o8GGEYwFGMbANJ4k2pJPEySpe5VjWPB1sAjaCSyUFzr4SlXohg6ASUz47qRIh2dMCFIfOACSkB4iAL42c2rYfvOfS+YOgUlBQ2DRGA2BoGAUgUAAVBhYVvhF0HzgAzDFZT+UKKjmhQfjwH42WqdOeX2SAAAsxUBWVFWnPAgK1XV+4NWUACsrW+KV5UwBQADs1WOaFvV9bOZQnMNIA3saCJoFKIUeTl2EmSy+E5YRDJMjtZEctyUA9FRwqiiQ2BkKIzGsQadUcfStGuPdWoSM9ICkcJwCifpWYNE8vhyQpDnKaRobhocWltrIekZgZICg804N7fyZnFBZDaefNh6KctgEqDgP7mT1dXefONVOX5viwl0ohgAsW0QfyNO+NF9ODmGxHqM4QRU6pXMgEVvNlAASnsxQi3uYstZLAU8B4TBlee7kc7Z-XzkNysjUFFBqJT7ME2LS0GytjK4-LLI4a+B17kdxEnXVbLnZRp3UaK4x7HdX4vapb2Kr4AASMD+4lAl1QDQMo1mftQAHl4Q8TIBYyG6lw5GiO6emVqo0nKeYzD1a45Z1lzWLjmrs5ZSuYHZunV5uu+HTdcMyABDOXbnNtyAPOd4OBDlX3hIOzlTtTkg-k8Cnxt3ZoPD+daQp1i8uInhCZAohSTVUnVs9Ba4EAaAkpiMVAUvfuyarGMkaCyGkG3mF+LpLiQqECLoQrLFQ2AABedwBj-2ns7HuA4CocAIIUKQSA2CQNENAgibA54pwJPyJA-MNBC1IqzAW1QRIFwkiAMguglBFFEFID0PpyCJkzjSWGmkkYkNRuQyhcDU6MMJD7WiHCqE0L+jlTBU5YQUMEe6Q6bAcGCwgEEURNJsHjFwfI-BKj1BEMBmwrMsAyBgAaOXEotC3iMXLKdZh8NWFiQTl6GA+jDGm3MXVPhdiHHYCMcFV8iiWQjncZ41BsihY+MuEEtRp0CEaC0fHQuWZVBQHNCY+hzjVKWPNNY4G6I9iJIDDwmIriFzZJjlOEJhJ6BFMCRo4JBEwnCwiRo6JOi7EImwCQJJZi8mKDSXcZGsTmkqFaaXb2N1aJ6IMR4023jSIjhaW06RtTSkwlqeowhUBiE2L6WQsqHJ2kMJhtnFh+cNmkLINstpuTro0V8Kct45ypmnVhGcypAtqmHWWfU1Z6zMkgAEGQeUUgVyslMXsixByrFHO+b8-51QhkuJGV6e60Kaj3LqkORFSgAXPNUQo182jjmo3Rj2dOSZpCkvThQBStpTrKJeeEuakTNFrLxZCzSaBdkpLqt0jJtifmsthb1ApUA+XCLqoswkQ4+XUpkVU+RYqkxGH0N6aOUAeEIMtBoUpcJmas1fAyxp+K4nyJhcWOhHTXxcohTyoWxqOUsgKQIrhQcaRiu2DCmyartXUB8Wqkk6hREIMyASBB2wNgBsEKGzICgHq3FkPIPkVgtA6EVUYD4HwSWpjjTSMgnqKAfBiaQnMeYCx6lTkmTNLJXiMXnJ2P0vh4CvgwKIXQp4H6mFfgmmwiqADcFZK3jXRJuGo9acqNubUlR+FgO1JoMBuZcPabJ9vnMeB8oFLzDr3KOltL9J2Ik7QYO8J5HwXnnfyRdvgvwUz-AgBtmIx2tvSFO2wUBgKXuPb2+i-aQCwXQtekdt6W2+GbSQD4zRRABDIPANgbAAjYDAOQoU5gAi0FEPkNgMw+hNTQ4MJqSYBqtAAKQUDw4RngEA-gYFYlaXwJ7CR7WWKCNNk5xiTEHK8d4XxZjzH+ERiaYJFgxF+QEOU4gygeCkMLWoow3iNBXmvCD85USaniPxxQAArXQD1sAeHEEkJTmoyiKe3pJvkXRLq9AU28T43xCMAgGEMII4JjMiFWOsBQSACDjBFKqB0WpC2ai+Tyvz+YXQlsxv6mWAgIAAHEk0BAoDW7s2lRRLki3Tb1kabLRqkLG81F40BiboGUag4RYDBW1p0HkZQCoTQGsMJzLIXPBk1WK5lVqjWAtNYmZMZLOsUAAGR9dzaRJAUs6CfQelQM5AXNk3J2bksVMRgA3jQEucQ5gPA6CFB8FsUhDg9CMAVCcuaAD6vZwgOeTKmKlc0YSjbwATATrLZAPcJPmglLGPRQwDN16Q6cXs0gUm93RwrwQtynEYUQ4opE3ZZApTr-3CRGHh2DmInT+RQoxfqyF6LMUXJR4oZm1B+aYB0DwabpDCXgx+-OS2FKgX0IoBDqHaOWRSUxM9-HMQgeGWkp9kAjkSVkq+3TxVnhlWM6G5zwkSAFu9Va5stnMlqftwhANhH-Iq4w9UsfEoABVRiaAbxgEgPoUQN9NB31YC-WiYBm0YE1EkNtEJODla1zCOKPBT7n0vtUc3lv71PxeHbrejumDO44K7t3Ov1IYAEKIBIaooDKkRX7uUVvH42+Dw7x+4fI83awvWc7k83fNm53RIyVPSW-e5qrwb12S9KISClNK0OG8skfYq0PT9gDbrfjAD+bxT54BZzDgowDZBNVaCPm7HeDCjXSeWtvLJNdL-5L4UD4HINsGwOYbAQoLdoHMJAIUbAACKeBAKmAGhYAIhwVOr5ZKLioX4oB54b+v0QYGINQaEyocQfwSBqBzBNBiBNApANN4ggprRNQj8IAT8ABRVwVwKWE4VKfyFAY7IUNAE4AIegJqdQAADUBFP2oHoAAGkAAxP4QUVTdQTkMODwJQAADilgAEdUQCCmoEh6AyBxB6QCoIBjtORAQhxot6IJpOQPAUBNAKh-IyBT978H9FAC8i91cpxp9RU1DOYtCpwV8lCYgn9lU38S9o9YEoldRU81QdC6prce8J0+8B8SAw5JgNCtcXdrCpxDCX9jCYcVCoAggsIPDUcgiKAEEm9UopBZc6pbUG95dSFFdK8hdxZa9Jd9DZ52pW99CyBUoOd9CYg9C8j5wN9v82ATgmpzBv0VBzAm0hQMVD9j82AmDAQMNWglBAQmo2iwAJoPAasVACoPBBhBgBoOjWhUQlATgwA+g2Aai6jjsIBAFNAlBVMlAwAw5BQ-A8A+gWIDEIA-BjsyjWhgCtMhB6tCiRAP8v8t8yiKi0IqiZiSB6i4C2ABoCpAQlBYA+imoPAmomoJp5QmCTgBo-AoAwACoYB3i+gwAmpAQVAPABppjf5ZiAg8BkomCVBHRsBlRRA-AyAmDsBWCIAJpdjjs-A+gmDDjNBjjFDCiLjN8oNrjKjqjESHjYCT8VABouiyS-AYAmCmCmoBoBolA4SComoVAmoBgmCBoJo-iBhI4CoETaiHjjsAgBocBqAeB1ABo+h-I-A0BRAMVVTiS8MKSqTTi8i-CAiQjnMrTjZd5XYZYaxaIqo6YbTmMnhZByTXC8IojVIYiS84jUYEjvsq95wlZ+s68Qj0ixobTsiwBcizjaSSiYM4Nf5ENkNUNyTWhSjZhZI98jgIQABqG0kQD4c7CgAsyqVoJMIsqXOqXwNDAYLM0k2YJ1JQr01SeiViRkB04oJ0k4LqVsh-N05oD0qfEI8BNvP0t3AMrMIMwXavEAfWcM1IpQqMxJWsqcWM+MwogovIxMrfXQITCAPYcwLodQPfW48wJgTQNgM8jxW4tgY-IUWsNgeU-otgfDPoPoFALsAhCyY7ZCVpO6NyDUjTMgT8vocwVTAITQakvckAYog8o8k8u8xk68287Ac81iOCR8uA58iyaY6gREtgDwEi0iiC5bYrTACC47WEaMfDBIAafDegeAjEHgbAZU-IE8Y7QUAIJcHAQQ0+EnQQ9AGAPiiAUQdi9QKCmCxo2YYIP4CitAKimiui3QBipilitijivIB6eIHilQPismYoY7ISnQY7US8SySzCmS2Cs0mkhCz-OktgQ80wFCzCi8uCK8tAG8u87C3MXCoUfCsgQi4imANgGAeEm8T-RECALwcYPDLwPAOAjUWytgL8kEIIP4aK31OKnoSK1oJKlKngWyuCh-C0wIjc-kdsvcTs+038CAWiKaGYQc1fUzHoUcmq-aH0vcKcrXGcnnTERIhc2nAbFch-JAVaK0KwqqlkMfO4SfLq-kRKQoXMcgfGEAMOWEPnG8KWHa1wXwCqpauanIxfPI3c-Q-cqDMgPQVKGAcwfQXeOUGgVktgCaWYIId6rM2SKACATQP4PIPUpcQoNgXM-faQCWcs4swkc7HwrXLw6oOGmHK6tgG65tVEB6iyX-F6hor6z62YUG36-6wGyHAZUQUGvM6QOmKG2auqWG6Giqm046mICchvPquaBBHqwkUHN3ds4uaObc-qnQqqecCOKOJuJGwkPoFNDw9zcqSbW5cndhJ5XJPiViWicS58-EEIvoJiigR0DwDwAAQllsQXKi5ppFBEluc3rDL35qblBEqt5oR0kVolgWoWKVHwkS4SVqzAdQ9qp0hhAHEU4QDpCgVQMDFxf3bLGUcVxkFphzL1jomVtm+yDr8XGQCXDooARoiCl3bMJ2J1J19t8Ep2DKSLDLh2BQl0h1NBjsxAGUVAGp+QbsGTTvnBmUbohAjqVWjoR3iQXzLwHtTjp18CXJ7qjuqHbOzUKFZhLrRg+3LoXOpoUmAH-gnufynoRwZSFnnrLvnKighFXvXpzsjs3pVQR1gxKHoBdBQzJzOsTqaQXrBiXr1laph1XpCMknVAAPlHpDrXnEYBWysPsrbw9yMA9wICXBoATx4EsLQGtrmrOSZ1NEQZpFnygCekalJqxrVC3jKpLx+kanflJvOTQcrB4FEoYhTXTQfgslIHutME0CzCoavmUFvuMQDHIetNmo3uVQR3bJS2KCSwTpuzL33uV2SJFTbwUkbDRlll2L5yEYgCHnnGUYlkZt4dPt7rdWdqlxKFYdEbmjzSfokfkmJUkZmgAB8rG1DxHF6D7fBLYdDKVaG16dC+GX8BGXtWapxQR2aiQ2A7txtRA5VOlm7rUOtgUD7a7xoxr69nZtgCZdh9hEojhgBKRkm9gDhNBGBP84D565zJGeY6dWgJdMnTofSth2tgmvoFaOR57ZtzlAwualtgG1sNs4DtsKBdtNB9sKBDsdwTszt-DaGEmbtqmqhr46A1ChV4Zu8dD7GX7ewvtHH+d36tdAcn65nzQ2UAwPCUHMiZH6dGIDmTmjmYcuqMcAV57rmbUurC7xhhL76lmMZX6nGj7zma7mc1DFcjGxGn6gyVn1n3mQWRcz7xcZbabQiLbIIy8gWLGQzhcxrc7mbpx4WK9QXqa1doX8jobo99d4gjcTdNR4GA9M8VsQ8c8Qp3DcXpcPcvd1AL58hfdb409yWg9KXs8ncaWI98WPcEhY9CgE9mBk8-kyXrdOX7d49qX2A+W6XsJC9-Di8lDm6imkXB4UjxmJrwiW9oaMGu9n57CSHP4h80Ws0gEFqxyFXFAMH587hoaRALr4LEKoMd88zm1Xrz9L8IBr9EM79QHCjc7uHVIUbf9-9ADgDQDwCDcoCt5XrEDkDUCwB0DMDsDcD8CiCSDyCqCaC6CGDmC2COCuCeC+CSABChCRCxCyAJCpCZDsA5CFDA2lDNGziVgbTYXqZHWKBnX9Dg3u33cgozDNELC2WZq22aRbDe8TW3hnCmhzWpxaWJ3FB+2bWYhW2ziF2YQZFm9IiQiAmYc1XMW1nIb4mbS1yLmlCtyH7zqB2iinKSiGTLz7jHiT8miWi2iOjAQuieiBo+iBi7NhilBRjwSJipiX25iFiliVi1iVANitiAgdi9iDijiPATiQ29wUan2vKX3XqXi3iPiRTvjfj-jATgTQTwSoBIToTYT4SIPkTUT0TMTsTcT8TCTiTSTyTUP0O72sPyjGTcOGj2TOSmDuTeT+TBThTRTxTWhJTpSVBZS+iFSkTVTsB1TNTtTdT9SSBDS9jjTuOCHyqlXLS1323TO6ruyGqnTqoNml9hzRBOqbTfG2aF2j3edQWwyz2bWL3obr3u2w3YN4M0yJKMyCaTgczKbCzu3Sz-DyzKzqz-OQAGyCbmzHJoat3FALOzcrP25+zuppHCj7PHObXnOS8D2bs3OhrQWlyvPCifPTO-PTOnXePHLLioNXLjyoBTyPK0KfKMKsKHynyXy3zyKvyfz2Q-yyAAKgLcZcR1AwKILSrm3LrWvnKOv3LzzevfKPL-KVBArgrQraiSKyKPyvzKLBBVL6LGLmLWLcQdKuL9LeL+KTKzKRKKMdBrLpLoKbzMyFKlKVKvzaKrvNLbv2LOK9K0ADKjKBLTKIBhKLL3uJKpKluMOpwUb1uuvULLz0K-LBu8KXyehiKThSjifPyJp4QmBxA5iPBjsVBjsMRKSeB2LDgyfjsKgSAhRweTw0r0Mmo-u+hyeUM0Aqe4raf6fvxEpmfNBWf2fOfdLufvvDPV8N3CiMuRAsuezGrfBmq0vTP2rqBivCjSu3dyvq4MX3O1nRqIzvOpr1pfPLWJ9rW22VqihTENqtqdq9rixfAbwDqQAjrfPTru3e2lCUa0a7rManr6IgDcaPqvrCa-qAamBSaQawajhIaazl2Yh6amuV2IXvCWvXXUbbqMbHrsaY+ni8b4+frE+Sbgbya0+qaovc-s--DUeaQVe8iMvjetdTftce-oi1Cur7aHXZqb23cRbw5I5k5o4le5ppbxrV85bNB6mm6y8mnMY1bRRNaIBtabXdbCMDbjbIyzbNBO3ubyHlhban6R-wYnaS8urXbfB3ahE1D-bstm73+R6g6Q7JFu7tHJ6F9DcsnU8T-M5oSdexJnScSj1hwkAuOpwwly50h+ahK+jwBvr5N76izUxg40kb6wPCn9G1t-VzC-0FQADXwEAyXB7N2+FAcBjQKHbQMicGoeBtQKaaHNqBGDLBmUBwa7w8GmoOflriIafh+8pDfgTDgMYYBqGuaWhkFBupSBzATDFhhILYZKAOGwUK2iETRaeNdGD-NQo8ywDF1m6EjDVpXS+aHMrmrdNftswsGB0O61g7OqizULD156w9GwWPX-4OCNyM9FmAb0ME4CNWK9fcCfQ8EN4d68iPen4KSIlNj6iA-PlvQ3LKMRG4-AFgalLoRCFyEsfAT21LoKMO4ajBRqo2yGRYNGxne-kvi0F50G8XVcQfYksg6ETGKQ5+m8zTirNLGEIGxlgIaFGCkizjaFq40uyBCzmSAjcu2QH7c0++waGpmNi+iy4JhOKHKH1U5oVhKu44cxi0I1ZRDF+SibYBQBSY5NjgZwGYegmjhkhUQE+Q+L1HczOQ-A5LOwm2gsBrg6QQUIVML3OAZQEESCPwFUw+E3De8Dw4iCUGeHiBzhc0R0PPHEA51GI8gEKNDHxyXCBwPw+wn8KeFqggR8Wf4UuHMi0RRcaAEuCAFhaoCEoSUXdvYhezvDnIHAKEfOFcJ4Bxg0QcQHoGNgYAKAQoSoGkx6ZfRKAhOBKBkUoDLgEoMg8wATDJEDhPhw2NBPPGjhipZhpSeVAAPPqZww0mAf1EEwUYxY9AAQINIgk8wIwfMoaNgIGl4C1AQA+VEUAgBADIQ4eX0NUBnCAA)
+![](https://brandfactory.telefonica.com/api/file-icon/file-.svg?mod=v1/contain=640x640)
 
 ## Anatomy
 
@@ -34,26 +28,7 @@ A list is divided into 3 sections: A, B and C.
 
 Every list will have a nucleus, which is Section A and Section B together. Section C is set aside for the requirements of the different product parts.
 
-.b-annotations\[data-block="69775"\] .b-annotations\_\_bubble, .b-annotations\[data-block="69775"\] .b-annotations\_\_item:before { background-color: rgb(0, 50, 69); } .b-annotations\[data-block="69775"\] .b-annotations\_\_bubble .b-annotations\_\_bubble-number, .b-annotations\[data-block="69775"\] .b-annotations\_\_item:before { color: #FFFFFF; } .b-annotations\[data-block="69775\] .b-annotations\_\_bubble { box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.8); }
-
-![lists-anatomy-01.png](https://media.ffycdn.net/eu/telefonica/99Ms5aiUyepC3GwJar5k.png?width=2000)
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-Add annotation...
-
+**Annotations**
 Possibility to adding a 24px or 40px asset (24px + circle of 40) or images. (optional)
 
 Headline. This may be a tag component or a text.
@@ -68,7 +43,7 @@ Presets
 
 Divider (optional)
 
-Hold ALT  ⌥ While dragging an annotation point to duplicate it
+![](https://media.ffycdn.net/eu/telefonica/99Ms5aiUyepC3GwJar5k.png?cid=frontify-mcp&mod=v1/contain=640x640)
 
 #### Nucleus
 
@@ -80,34 +55,24 @@ A list will always have a Title. The other blocks are optional, and the list wil
 
 The sections are groups of elements that may or may not appear.
 
--   Section A is optional
-    
--   Section B will be obligatory, because it will always have at least a Title
-    
--   Section C is a dynamic section with 3 presets
-    
+- **Section A** is optional
+- **Section B** will be obligatory, because it will always have at least a Title
+- **Section C** is a dynamic section with 3 presets
 
 #### Presets
 
 Presets are blocks of pre-established configurations. There are four types of presets.
 
--   Empty (no elements)
-    
--   Navigation (includes a chevron icon)
-    
--   Controls (checkbox, radio, switches)
-    
--   Slots (custom view)
-    
--   Detail
-    
+- Empty (no elements)
+- Navigation (includes a chevron icon)
+- Controls (checkbox, radio, switches)
+- Slots (custom view)
+- Detail
 
 In what cases is the divider not displayed?
 
--   When there is a list of rows, the last divider is not displayed.
-    
--   When only a single row is shown, it will also not display a divider.
-    
+- When there is a list of rows, the last divider is not displayed.
+- When only a single row is shown, it will also not display a divider.
 
 ## Typology
 
@@ -129,7 +94,7 @@ In what cases is the divider not displayed?
 
 #### Detail
 
-As the name suggests, the text Detail should be short and concise.  
+As the name suggests, the text Detail should be short and concise. \
 If you need to include more information use Description.
 
 [Embedded content](https://mistica-web.vercel.app/playroom/preview/#?code=N4Igxg9gJgpiBcIA8AFATjAbgSxgdwBUIIAbAZwAIALbWAPgB0A7CipKbTZ11sgFwCeJGAF5gwbj1YAjAIZgA1gHM0EAK5Mo8CpBIQ0ZAHRzFK9ZoCCJPjDRNZfTjAA0kqVRjYlVPtoYgARgAGIMwqf1cWKQoOMgAHElkBPxAAM2EADwi3HlkSLyYASRsAWzIUsBgmGzRsqKkAKzV+bFSBAGEIaqrfCn9K7tqQSOiKPFo+KhTgoIBSOqkAX0XJRnq2Di513kFhMQltnghMW3SIPBSaKFgmBdGxiam+kABmAHYAVjis4ZypE2Uqg0Wh0pH0RgBZmBI2iyxya1GSAASucADLYfgI+7I85-aLYSBMADK2AAXqJgAAWIIrQ5SRx8Pb+AjYRkwfx4qSwPiybAkET+ACczg+ADYKIAagg5dJ4sDIYDQ2Diji6ApAABEYPLFcrsF1pfcjkx0FqyJyKAB6NbmnF4c2sAldEnksTU2mG1gMpkgFlsg0e7m8-lCkXiqUge0xLUKpUqphqzXa2N624RmVWvFIC0ovDozE5LObLGFzhrLMmnD4IikMhrYYgSYwEpwRAAWWOGJ5aBAiyAA)
@@ -142,35 +107,57 @@ Do not use different types of asset in the same list unit.
 
 ## Grouped lists
 
-Although it is not a type of component list as such, given that it would be built at the atomic level, it serves as a solution in cases where you need to group lists together to better organize the information.
+Although **it is not a type of component list** as such, given that it would be built at the atomic level, it serves as a solution in cases where you need to group lists together to better organize the information.
 
-To do this, you have to build it through atoms using the boxed and row components.
+To do this, **you have to build it through atoms** using the **boxed** and row components.
 
 The following are examples of different compositions built using this method.
 
 [Embedded content](https://mistica-web.vercel.app/playroom/preview/#?code=N4Igxg9gJgpiBcIA8AFATjAbgSxgdwBUIIAbAZwAIAHCM7AF2wgDsBeAHRACMJ76IAtgFo02AOYALepwB87ZhQpIo2TPMWKy9AJ4kYrYMHUbFXAIZgA1mLQQArsyjwKkEhDRkAdOas37jgGEWejNsZhg0ABpjEx40WDQAGRgAM3pnTgBGKgAPCjJSbChOaIUTCjiEoLc0Z1d3LxUcBNKYjRo6RhYMkBTsHJhikFLyilFJdIoABhHyvCL6CR6AJgBmKdyStsUJGHEpHsypqcwJLbLFAF9L4zkLpQAhCDyqMygVZjEADQNMgDZLtQ3h8xABNX4Au6jJAAZRCVnyrzA+mA-0uUNGSgASm8mABxWx2KjbcrMMwCfScABWdmwYG0QhSaFp0hAJJMZlEZiEJDMXBgJD0UC42g4IF5-JInHZGlgKTMdhI9AAamYSHYUWIYPQ4WZ6DAABScHg5TgASgoAH5LRROFNODd7qMWAEJGZPiiyNrdfqjdxnubHZiKBjg7D4ZZERYUWjQ8HsbiIA87HwWBRMGqNWL7SAZABRHLkqh6CiZJAAehxKiTKf4zDjYarTGTqYUGfVlJAmVkBaLJeWFabNdbDfKFd1VlHikHiYJ9ioo-HEbjFaeOQxFaaG6abS0uhRRidFHmUEWzgArH8AByzEy7faTThgNVgA1HE4SChCCjngCcuTNc5RhUMhizMbQehSPRTWGEk1XEZgAEl9QEMgemRZh9TQIDyhpLRsBSbQgkwmBMPQ0isJw2ILGsQlHDqUgGm8Gi-AcKAAEElQiMlGEwGBbwoa5bjaZRVBJPc9AMQ9gxPM9bV6BghEgEjMKo8oQLAiD5KgmAYIEjkSAQ5CYFQ8iSOw2Cj0UPDGEI4j9TI+SMMoyzRiE+5FzXKclG8xRgC1HUQl9Y0A2GeScwtVgovCzgKAAMjiigjSssc12PBYJAMVYABZVkBV53jCMQDCmdEZWhNdBl8zEkDSgqQQhfLgSKp5UwEEqypS+MlAnSNQOjAwr067ruqQAhdPobKZAAWW0CgUjsOg0yRSwK3GnJJuq0b1voVYXEYtADHqDxPH1DaYRgZSoE5bRhpG7rQXsCg3T4ig9qoWwoDsMB6EoMIKG0ew0CBKxypGtaJtWO4wdGgA5GAxD1VQYC8mHwaxCA8ESbAtAoZgIESMwtAAEVUIoIi2+7sUxtGqYoImvXoAwkEQ5TpogLhsD0YmsDpGAsQRxVOQocsZCDOmRsYehJM4P4pl-N6FavZYKCvbs2S6iXFFgMgwFEKgujYThEgAW-CMxqFEZgwGwV4pQ1rXupYdAYDIMgDANSKZAoYB3MdzFRdp9Gac1rWGe1ZnWZYDGUwiAWxCF4HRfF-3RilmWQEQ8zwnoCg5amChpq4aVQ4lnW9dtw2xQAMWwflgYEMw8lAmBBhL1PMWdjA3Y9r2fb9juNED0v7qQDG8CD+7w6Z4AWeUgI1RIQnHEM8J48TkWxcnyWGAz39zze3LpgL5ZlnbweTHL-Wq84AAJQQYHPi-FC7133eAT2KFYb3fZTwfh4voOTG2MtCUzDOWeGiNeIo2eGAsc5ZepwOnOWVGI8lAoOeFVNGq5YFgzNH-UY-lvRBUNCFGCkVopZFiglJK2C0qyUysAHKeUgSFU+B1OB4YaJRmRI1JBjxMFQHHtvRQ6dOwEF3o-B2jsr6VyYEbEAPNdbX3kU-CWr8e4fz7r-beACJa1UEfw6cdVmqfB+KiSEIiNBcIRP1XhwAhpGLHJApGfFUHP2pljHGud8aExJmTBITjGwhw8RyN2EdZ5R2YOzTm3NebInXryJOW80F0zEWKOWCtVhKxVmrNRHjZEG3kWKU25tLZhBtnbfJz8NHv0-t-fuBD-5BJqsI1JVNp6R2UjHLCiThbJysd1dJnAs5YRznnY4hdi7SNCRQQpN8QC13rhQRuzcqCtyGIM+MtTe5fx-gPDxejAGVmAd4lpyCXHQPcanJcNEnE4PXNvB5WD2kGIGEIzGFBhkgAkdLKRFAdlaL2Y0zeQdbmTmwRgx5mt8EygrIuKFK5yxbmMJuVQdwKwuxwPgIgpAyB3GGCARYJk4CIHZjgLQnIQCXCAA)
 
-## Ordered & Unordered list
+## Danger action in lists
+
+Danger action lists are a variant of lists that allow destructive actions. A destructive list always anticipates an irreversible action.
+
+Depending on the product need, there may be a danger list item that will have the same structure as the default list changing the color of the icon, title and, depending on the variant, the background will also change. As a general rule, this item will be placed at the end of the list.
+
+This type of list should be used in case of:
+
+- Destructive actions or navigations that lead to a destructive action.
+- Actions of a destructive nature (delete, deactivate) and that have an "irreversible" effect.
+- Only for when that type of action makes sense within a list.
+
+We could distinguish two use cases for this typology of lists.
+
+**A list that functions as an action that triggers a confirmation modal.**
+
+(Always before an irreversible action it is important to show a confirmation)
+
+**Embed**
+
+![](https://brandfactory.telefonica.com/api/file-icon/file-.svg?mod=v1/contain=640x640)
+
+**As a previous step to a screen where we give you extra information before a destructive action.**
+
+**Embed**
+
+![](https://brandfactory.telefonica.com/api/file-icon/file-.svg?mod=v1/contain=640x640)
+
+## Ordered & unordered list
 
 Ordered and unordered lists are used mainly for textual content. They are different from the component lists described above, as they do not have sections, presets, or interactive elements.
 
-Unordered lists
+**Unordered lists**
 
--   Usually each item is preceded by a bullet.
-    
--   Used when the order of the items is not important.
-    
--   Best suited for short, related pieces of information.
-    
+- Usually each item is preceded by a bullet.
+- Used when the order of the items is not important.
+- Best suited for short, related pieces of information.
 
-Ordered lists
+**Ordered lists**
 
--   Each item is numbered or lettered.
-    
--   Used when the sequence or priority matters.
-    
--   Ideal for step-by-step instructions, rankings or hierarchies.
-    
+- Each item is numbered or lettered.
+- Used when the sequence or priority matters.
+- Ideal for step-by-step instructions, rankings or hierarchies.
 
 Avoid mixing markers or list types (ordered and unordered), as this compromises clarity, readability, and visual consistency.
 
@@ -180,10 +167,8 @@ Use them inside rich text or documentation contexts, not for structured interfac
 
 In what cases is the bottom margin not applied?
 
--   When there is a list of items, the last item does not display the bottom margin.
-    
--   When there is only a single item, it also does not display the bottom margin.
-    
+- When there is a list of items, the last item does not display the bottom margin.
+- When there is only a single item, it also does not display the bottom margin.
 
 ## Slot
 
@@ -230,9 +215,3 @@ Since slots are custom content, there is a risk of compromising accessibility. W
 ### Additional info
 
 [Embedded content](https://mistica-web.vercel.app/playroom-desktop/preview/#?code=N4Igxg9gJgpiBcIA8AFATjAbgSxgdwBUIIAbAZwAIALbWCgMwjTBgBEYyBrAFwgAcKAegB8AHQB2SKNkwUy3AJ4kYAXmDAKeWtyrwKAdgCcABgA0FCJhhp6JCHj2iQNKLHFOKAX09jxFCkgAwgCGaBAArmQwJBL+-lo6AELhJMrcZLFx2NwwALZkKNYowQDmquoUuRAARtjKegDMXp6Z-tl5ZGoAgmhowQoAdPRhuQAUGsriJTqNXuajAPrmtAAeAJQUKsIUo61xSKzB3MEhaFB7cRTc2cpqF5cUANpOALIAt-LYYMEUgRC5uXC4myCic5icf3E3DQ2Gq4RyVwgFHen2+YIoTgASjA+ExuBQfskSk4ALqPVYk+7+Fp+B7+WBkMAwvjXCDiO60un+Z6crn+JwAKQg2D8Ly+YTIEHo+JR12+FAIMGC+QJ4igFDAVCOFGkGDA3BICk02SoFEiYKpDycXVcFBK4Vo0RFHAsaA1-1x4hgUMovGRHzlwQtvL5TgAkvQKAoIgwRergn5rGE0OYMLi0PjsoiKNhcnwwlYrlQYHIFPI8sG+f4yRTLTS+cEyFFuByqwEw7lSjBLZctFAdGoAKwANnrbYodmC0imADFgqlqsEwJw1PR51Ex22yMxW+PuT2uU4qNxuHwyPBBII+ngBiUTeE4VFmGyclCBpBcoJFcpGMDvoJcmwVFggAWgZbASnEQR8xgED82gcJ9WwNlBFve9qivDgImYDhBESGdBA-QFgUUAYyEwYkQFMA86SPE8zwvK9ghvO8dAfSJrEgKFvW4d9-i-aIYF-L5ggAoDAzAjgIKgmC4LCKBENZKC0LYjCMElcIcLIPCCK46FYXhGAyIoys9ziOjT3PS9rxUqh2KfPSeL4z9vyEtkRLE4DJLIaToIwOSEKQlDbIfTCNK0nTBDhEpjMo6iQyrGsoBWSkErpTcuREOtLThE82QAGRFFdgAPJBkjy8RCvETgaIoL1CGCao1GhcIYAyvkyE7VJaqoDB6F3PceTM8znHoqzBByZUyAGQCmQgSVpWcwQSAmpVPwARkMABSBopwAJhgBph2MfRggaA6wAAFnW9bqgADmqehLsMPanoaMAoGMegYGMMAtsu4wdAwKcBmOMBMD2wi2SsNAyCOZDxDIAB+EownCPgwygFQYD24dB2+wxDBAl7DHoEDLsHKB1pAu71sHS6QOHQnh2e4d9Eu4IAYAMlfBNuExlRDHZy7juMWCGh+hnnoOkDF2Cam9sHGAwD2imwGHeh1uMUzhoshjL2qPo1TXfUmEGHIf3c74lqgCAwHCXIeMEda7pFgBiKGoRhXKYEEKh7BA3gQL073DJ1sy9fG1i7OqJbXOE-9AK88DIMEICyFa7T6sI-35u7KjaurclktSvd2oeXw92AZ4QECLV8QSU1zSojEQGxKdKiYfPwTbnE8VJYuUvLy4kDw+FeEqorK65cust5NY1jHOfR+kTBfCokAdDyOBEHjq3ghATwgA)
-
-[ComponentsInput fields](/d/iSp7b1DkYygv/n-a#/components/input-fields)
-
-* * *
-
-[ComponentsLoading bar](/d/iSp7b1DkYygv/n-a#/components/loading-bar)

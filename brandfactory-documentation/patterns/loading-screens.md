@@ -5,26 +5,21 @@ source: https://brandfactory.telefonica.com/d/iSp7b1DkYygv/n-a#/patterns/loading
 
 # Loading screens
 
-# Loading screens
-
 Lets users know content or process is in progress and the entire page needs to be blocked until the data is retrieved.
 
-## Loading Screen
+## Loading screen
 
 [Embedded content](https://mistica-web.vercel.app/playroom/preview/#?code=N4Igxg9gJgpiBcIA8AFATjAbgSxgdwBUIIAbAZwAIALbWCgegD4AdAOySm0zYorIBcAniRgBeYMB68KAIwCGYANYBzNBACurKPArMQAYgBiAVkMA2QwE49AGim88tflR16AjAAYPAUlv3qMNjKVPyuIJ4emFR+rNIUEJgwaABmJBB4YTRQsKwxcZxkAA4kcoJhqTAAHnnSciRBrACS-DAAtmRhMFo1vABW6gLYyYIAwhCsLRNhYF0taDUAvgtsLLEUSENocq0w-mRoYKJ6IfyFHfT0rdiDYHIAtHgwMgB0iQcwJM9yhYX0xaVqCCtP4YHD4ej6AD8kFgogAcgAWRrKSrKSzKABSykK2AAQmBGgBBAAchMMhIIvUJMmUAGVUVA8LiAKqNIkyQkALTwhKJAC8AKLYQkARSZUDIhIA7ISwHgILLGnyyK0Ma1CZhCbiPCLeXhlABZADiAsJABkAJq4uRwuEkC3m3HYRoQXFmQkACUqABFWrTCd6zR4IGaAGrKI3MvBGo0GvCFY0Y2MYwmtTkGuRSvn8NAWzlgdHGSy4xqFABMigAGgQy5ZkjIPcY0EbCYSUKGAEqEuEyADqFt1uIgIqdzItbJFusMikaHu9jSNAHlepOycTlIS9P5HFBnOIAMxmDzLNa8KiBYL8I4gYxmYmFaogPZCETiSSn6QyCBoWBoHQeOwP14DR+HqVgYH-QC4l4L8fySDs5E4AYwnvSoKFQigPEwnpPwgSpaSoRD0jCDwH0wsjjFItDjDItBlHkAAKADmJsDxnjLABKHDeBzORWDIZJv1aMIyFuEQGLcLiQCg6QlikJg2CQehOEwVZpJAZw2jgRADQSa5+DkNAQAWIA)
 
 ## Anatomy
 
-Both components contains the following elements:  
+Both components contains the following elements:
 
--   Spinner or brand loading animation
-    
--   Title (Optional): give the user about what the system is doing, such as “Uploading data …”.
-    
--   Description (Optional): use it to add more especific information about the background process.
-    
+- **Spinner or brand loading animation**
+- **Title** *(Optional)*: give the user about what the system is doing, such as “Uploading data …”.
+- **Description** *(Optional)*: use it to add more specific information about the background process.
 
-Content tip  
+**Content tip**\
 Be as specific as possible about what’s happening. Describe the background process in clear terms. For example, “Connecting to data …” instead of “Working on it …”. Avoid vague words, like “loading” or “authenticating.”
 
 To keep the user informed about what is happening during the process, multiple texts can be displayed.
@@ -37,7 +32,6 @@ To keep the user informed about what is happening during the process, multiple t
 
 This typology has been designed to make wait times feel shorter through the visual support of animation.
 
-  
 In addition, each brand can include its own custom animation and integrate it into its skin, making the wait shorter and the experience more distinctive.
 
 ### Usage
@@ -46,9 +40,9 @@ Unlike the loading screen, the Brand Loading Screen could be used for loads wher
 
 ## Accessibility
 
-![](https://media.ffycdn.net/eu/telefonica/1edMRreNDAXsvkmdVgu6.svg?width=20)
-
 This component fully covers all accessibility needs, so there’s nothing you need to worry about.
+
+![](https://media.ffycdn.net/eu/telefonica/1edMRreNDAXsvkmdVgu6.svg?cid=frontify-mcp&mod=v1/contain=640x640)
 
 ### Implementation
 
@@ -57,9 +51,3 @@ This component fully covers all accessibility needs, so there’s nothing you ne
 ### Additional info
 
 [Embedded content](https://mistica-web.vercel.app/playroom-desktop/preview/#?code=N4Igxg9gJgpiBcIA8AFATjAbgSxgdwBUIIAbAZwAIALbWCgMwjTBgBEYyBrAFwgAcKAegB8AHQB2SKNkwUy3AJ4kYAXmDAKeWtyrwKAdgCcABgA0FCJhhp6JCHj2iQNKLHFOKAX09jxFCkgAwgCGaBAArmQwJBL+-lo6AELhJMrcZLFx2NwwALZkKNYowQDmquoUuRAARtjKegDMXp6Z-tl5ZGoAgmhowQoAdPRhuQAUGsriJTqNXuajAPrmtAAeAJQUKsIUo61xSKzB3MEhaFB7cRTc2cpqF5cUANpOALIAt-LYYMEUgRC5uXC4myCic5icf3E3DQ2Gq4RyVwgFHen2+YIoTgASjA+ExuBQfskSk4ALqPVYk+7+Fp+B7+WBkMAwvjXCDiO60un+Z6crn+JwAKQg2D8Ly+YTIEHo+JR12+FAIMGC+QJ4igFDAVCOFGkGDA3BICk02SoFEiYKpDycXVcFBK4Vo0RFHAsaA1-1x4hgUMovGRHzlwQtvL5TgAkvQKAoIgwRergn5rGE0OYMLi0PjsoiKNhcnwwlYrlQYHIFPI8sG+f4yRTLTS+cEyFFuByqwEw7lSjBLZctFAdGoAKwANnrbYodmC0imADFgqlqsEwJw1PR51Ex22yMxW+PuT2uU4qNxuHwyPBBII+ngBiUTeE4VFmGyclCBpBcoJFcpGMDvoJcmwVFggAWgZbASnEQR8xgED82gcJ9WwNlBFve9qivDgImYDhBESGdBA-QFgUUAYyEwYkQFMA86SPE8zwvK9ghvO8dAfSJrEgKFvW4d9-i-aIYF-L5ggAoDAzAjgIKgmC4LCKBENZKC0LYjCMElcIcLIPCCK46FYXhGAyIoys9ziOjT3PS9rxUqh2KfPSeL4z9vyEtkRLE4DJLIaToIwOSEKQlDbIfTCNK0nTBDhEpjMo6iQyrGsoBWSkErpTcuREOtLThE82QAGRFFdgAPJBkjy8RCvETgaIoL1CGCao1GhcIYAyvkyE7VJaqoDB6F3PceTM8znHoqzBByZUyAGQCmQgSVpWcwQSAmpVPwARkMABSBopwAJhgBph2MfRggaA6wAAFnW9bqgADmqehLsMPanoaMAoGMegYGMMAtsu4wdAwKcBmOMBMD2wi2SsNAyCOZDxDIAB+EownCPgwygFQYD24dB2+wxDBAl7DHoEDLsHKB1pAu71sHS6QOHQnh2e4d9Eu4IAYAMlfBNuExlRDHZy7juMWCGh+hnnoOkDF2Cam9sHGAwD2imwGHeh1uMUzhoshjL2qPo1TXfUmEGHIf3c74lqgCAwHCXIeMEda7pFgBiKGoRhXKYEEKh7BA3gQL073DJ1sy9fG1i7OqJbXOE-9AK88DIMEICyFa7T6sI-35u7KjaurclktSvd2oeXw92AZ4QECLV8QSU1zSojEQGxKdKiYfPwTbnE8VJYuUvLy4kDw+FeEqorK65cust5NY1jHOfR+kTBfCokAdDyOBEHjq3ghATwgA)
-
-[PatternsForms](/d/iSp7b1DkYygv/n-a#/patterns/forms)
-
-* * *
-
-[ContributeHow to contribute](/d/iSp7b1DkYygv/n-a#/contribute/how-to-contribute)

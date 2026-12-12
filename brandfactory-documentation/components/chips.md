@@ -5,29 +5,27 @@ source: https://brandfactory.telefonica.com/d/iSp7b1DkYygv/n-a#/components/chips
 
 # Chips
 
-# Chips
-
 Chips are interactive elements that provide users with a set of options. Users can tap a chip to make selections.
 
-### Interactive demo
+**Embed**
 
-[Embedded content](https://mistica-web.vercel.app/playroom/preview/#?code=N4Igxg9gJgpiBcIA8AFATjAbgSxgdwBUIIAbAZwAIyALCPAIQjVjQoHoA+AHQDskpsmXhSoAXAJ4kYAXmDBhIigCMAhmADWAczQQArjyjwKkEkzIA6VRu16DAGgUilTFgBkYAM1FGuIAIwADgAeVKTYUL4OPIrKLjBoAMKkTEYmZuYCOCxRjhQBEGTYotgQPD4gHthBMBEgUTFo2JrU3hQADPWKeOGi1OUATG39wZG51DBNLeV+bW2Y1KPRFAC+y7zcS0iMIQEqUAI8mgAasn4AbMt5eweaAJqnFxsxSADKomrqVLtgMsDny08YhRXjApGBRLkYh5dCQSAB1HoLJZAig8FQAWxkvg8aF0RTIvkhihIKiUoOkvgAaipGioeKIKHpRIVYITkUDMCoSLpfpoYKI3ipRDAABS+Tm0+kAeV0zPCMEiFF8sA8KhhEJAAEo1uyYqUEtQ6XzqdzfiLOabNRRpBwqPzBcKxSAJdg6aIZXLWXUKBaedqiSIIAFiqUyLIANoBxTAH1cnnlFVqkgauwUYVBVq+AAiniTGpWnRRIhjvpg5SUaDptVT6czIHolYMvgLUeLsdN5S5wrQaOKmAV3tr5QAgsn4r3BAOW7qgSW42WlSAeDBNELJ4qh4uAHIrtf95vLQtFucdxeYgQqDcwDPlACyNVdB6PMQAujqUZwiUgDTANM4glGYDjBoNSyHyArvI6vhgKYZCklIiqquQMD+jOgY8AaRq-GQ9qQaK0GwfBA6oUWqIYli4CEUoCEgESgIolm2BkOiTEEjOSBsD+f4QEE9GKN+wHqP+gGCaBwDgQ6+EgNgkA8IhXI4SRRb6oahzYbhQpSTJpS+EpKJopiFLSbJbIonxMQAJImexnGCf+5nAlxQk8SJv7qGJEl4U6zFciQ8nIXpQIqVhsg4RBmneeivm6e+RYGRR2lybRM4OSILxRbCX62W59lfk5wlocYolQGBGlQSAqhQHy-mKbFKLBWpoVlVJlXVVqdVAvFRmJaZQKpRQ9B7NVNn5TxDnic1TqtQOqZIYp1rSNIaa4jAFAAPwUGKhWvO8GhfGovz-P1IhIBZ9IrvEABiuAkBEhUxAIcHUWJADUnkRb4PClFuuiYo0YA1ShHWkdCsIIlAvStooXW+AEtDLr1pEiCSZIkEZw7orYGpQyIUVBO4hy9EZ-SI0jibqiaPKleF5UYljunrRtvgAKy+MDykYapxrzk1NNSXT+gaoFH7HY5dkufdihAW5HmTZ932-fEMmA4zi5INw7U44ynMhcAYWSU6X08D9f3K5rksiDDS4K6bAPJUjFCiyIW6lAAtDwiv-VDHGjbxUYcYKGgOVaRj6Cq2DLlAHUB7t6iAhx2wbBxmRJ5kChkBIUiyPI7JWFoOhh0YIoilaNoUDnKJkN0ohAZt73lS6boeiyxFWhXRZgCoOGLuTya+PAUMYKIug9sYyRoBYec2GHADcgFd6tvgVlW-eD-yI-RGkE+WB808GA2VZz4Vnfd74XbjnuA4D5LQ8b2Ppjb1PBcGKO3YTv2R+kSfi9LrufZX2vYeo8t6T13s-KAO5Vz-0-h3BeZ4HyXgQIAu+vgR4kBFC0UQAQyDwDYGwAIMkyC-XMHDCAogChsBmP0AALJQoY1CrTMzaAAUgoEw1hX1XYYACDAIUvgYExA6ssTUJcjzjEmHWTuJAwAihmHMagFBXZsIAJzBE1IsGI3QIZ9EXFImRcjWFKMGMMII6i6i5EegEEk4hygeCkABcx7IuRNB4BZYU6IcG6JgOdNAGjFAACtdAZ2wB4cQSRzr0nKD8HxfjVjrAUEgAg4xMTUklAyRu9JqYG3FDSV00pZQtxinxU6PASAR1WmQb4FEaS2FqA5ASOUJakStkBbAARXbS24g4qMGADDxFkCKGMKNQQWSgKmTp7koArFLraLaDsBJtK1j5WEWSvK+GWX5b0c0gZaysqUWQb05bGR0lqdaFA9k8FcBIngEdNDXVhDUCgoc+mVEjuzeqGFYK8iOTBAoREGYAB8AUUG2e8oE01ZBaxEPXFqQ0ZogoUihKFigNowsNjbJWdt1EWyLBtUQK1kUxCMGis+mNBaKmZtih2KJnnh0jlrMFMQ1D-1kBMmojLFDhFkMMkgoyOVOwoAaRZksfbUDaf1YW7BilsDOmU5c8c2BJJgCk3Jbok5sBTrwOoIBejKrgIgW8EAcAZxpCAZYQA)
+![](https://brandfactory.telefonica.com/api/file-icon/file-.svg?mod=v1/contain=640x640)
 
 The chips may be composed by the following elements:
 
-Container: The chip container defines the boundary of each chip. All chip elements are wrapped
+**Container:** The chip container defines the boundary of each chip. All chip elements are wrapped
 
 in a chip container. The width of the container depends on the length of its content.
 
-Text label: Text label describes what each chip stands for. Text labels should be concise.
+**Text label:** Text label describes what each chip stands for. Text labels should be concise.
 
-Icon (optional): It may contain an asset of 16x16, such as vectorial icon or a bitmap.
+**Icon (optional):** It may contain an asset of 16x16, such as vectorial icon or a bitmap.
 
-Closable icon (optional): This area is interactive. A Closable icon to remove the chip.
+**Closable icon (optional):** This area is interactive. A Closable icon to remove the chip.
 
-Badge: A badge component can be added to the chip to describe important or new information available (Mostly oriented to the navigation chips type).
+**Badge:** A badge component can be added to the chip to describe important or new information available (Mostly oriented to the navigation chips type).
 
-Small (optional): The component change the size for small spaces.
+**Small (optional):** The component change the size for small spaces.
 
 Chips must contain at least a a container with a text label.
 
@@ -37,14 +35,10 @@ Chips allow users to make selections, filter content, organize information or tr
 
 Chips have different types of uses:
 
--   Filter chips
-    
--   Choice chips
-    
--   Input chips
-    
--   Navigation chips
-    
+- Filter chips
+- Choice chips
+- Input chips
+- Navigation chips
 
 #### Filter chips (as checkboxes)
 
@@ -66,7 +60,7 @@ A chip can also be used for cases in which a user enters information and we want
 
 [Embedded content](https://mistica-web.vercel.app/playroom/preview/#?code=N4Igxg9gJgpiBcIA8AFATjAbgSxgdwBUIIAbAZwAIALbWCsqiPAIQjVjQD4AdAOwopIo2THwECyAFwCeJGAF5gwMeIEAjAIZgA1gHM0EAK68o8CtxABiAGIBWawDZrATgsAaFary1JVMxYBGAAYggFJ3T3EqGGxdKkl-EGCgzCoI-lUKCEwYNAAzEiZEmihYXnTVAF9KlR4MgSERSIkZOUVleszs3IKi8xASsorMgQBbDTRdbF4iAAdEgBYg2YAPYZHZiDJsSWwIXkS87BWYKHXMyQh5-rDz1Tk8hP7bW5APTtU1Ng4AJQ1hQxkMwADneIwEkjQGl4ZDybFGiUh0LIJA0khgAAoALQvUJuChhACUd3EXxWAGUqP8+hZlisCasKC9GbZGZNNBigm4uTyAHQAJmJb2aFGqkTqIyQ2DyUNGMBFEjQYHkFniklmQIA9JrRtgpNgwBosXgYGpeTklTASLyNLNZprZqjpAYIKMHRgcPhNZYAPyQWDyAByCwAkroVrpnLoAFK6WbYZhgEMAQWByesyYIACtk2pdOSI1AWABVEMptTJgBaeGTKYAMmoAOoAYV0MF0ABEFsmoMmAPLSACKHe0zA7AAlk2BpN3DPzmwBpFjNgAagYA4ngIMWfgsyMn1-vMABZZPJ4vJ8m6ACOdfX1gAmunnFBizssyHmNGAGqzKiMaRj0rQc60HZgV3XHs1EpZNtCzGAH10ZMH18EMOzrZsPzwDtmCoRs6yCY8gjUawFmvZNG2-DsNGLBYYA0Y9rCoY9B20ZNBwIZMqAAUTAlZAy4gB2M8wEbax+RIaRZjrWxi35YsAC8pBDCBozUZtu0bKgQ0MZNm2PB9uO0YtMA0PBtDwBdsGBStv14QcH2PLNoxIV8AkkFBvwCclgQgRsF2jZhAxDb9dGYEh13HBxyObYsHxXGF+UkZNZhDbjdF0IJx0wZhBIElZG3Y3DiyzPsqFmXQCFI9dT24ghx1sdipl0cdtCCAK2BWZMkMA7jizrPA1DrSsYEraQ6zU4iqG-cc61mQNmFs8cFObVLbDrYEZtoawAhQENH1mB9bDwTAwDrMgV0rbQVOwJyH2bGt13JbtuOcVsQzIYsqB+Zgz2YBZS1mMAF2YQd1IupCCEbC9myfZsVgU79bBDQN7rrXQFzLZt935J9kx+JC1HHBdpF0Mg2IcjtpF+5hRgfBwUDAYTuNsXhjyQvtdGbaMIH5a9Se4qgRogH4gl0EMNEWjtyWsENJAWDtBwgGAOz7Yt9PR7jv2YXQMyra8fgIXgkIAanXEQH2YBdnG4zBByzck1AIb9sA7KAFgUsK1CgFASG4n4MAU5LMAfPsF2vJ9ixgQc8GsbR4lwgBmQcNFAhwHzIOtvyuzNx3XKhrHJbAF2bWJ8yXGPrB+GBcyfWAzyCPX+TCqBA0HXNtEE2xGzICAHG-c9eAWcdBMrcdeHJQT1RN3hkwWFdnDAL4oAgrEAl4QxE4fQTE5XKgs0MZgQ2LdcUH95MHGBROglGRPmE3ZMyAfcdK2sQdZl4NQF1rDtk3wXRAyGD7EEH4NZiyDmBOuZszBrDcTjgQVseQwBoGkGoDszhMBBz7MeCAdYQxQEHNYIIAQzyRWcIJPAjY8g-GwAEBSPxKwdkbAJH4eRmwOA7MCBcx5GyNl0HWbAeBCJZi6iuLh1ECCzEMNZDsIYqBK2-FQYEHY0DMEkGQEM2BrBaJIA+dGugUAPmwAQQc0htAKSCOSAIocyIaWLMWQMxY8grjANGFYeRAzAjOlHLWKlOKHxDD8FYJBmDjmjMCZw0ZkzfmBKMY8WI1BZkwPyY8PEFyDh+IFBwy0BLwwgCsaMVBix4DLMwKWwTrBoAfMWDQBANDWBIAsZsVABwoGYLYB8wIHwKViMwAIAlDCLg0AuTAHY8DfisqMFAeQqBBGIGePszTnDWGBMCCqh5E4EGcInFAAiiErgGumNi1hDAwH5HgU8gzNpMxAoGUC+0XGGA7GoNQmT+TaGwLMAI0ZeAhmjIYVK6UYB9m0LxQSJA+waAKdodcWYyA-BFmodEfN6FUAjOOKAKxpDXjwM4ERLjjE8PHOSZwsxRgrAfLMPAILkzHUMGgSQHYFInRrFmQcxYmX8kbKs7+7FjIhjACbMg3FkwaEEsQemBBDALhIApTyC4C6dhNrMYpSCTbhlmAuAgYAAj6T3CgFAsTsC7PHMwH4fYVwQDUNoGAEymXXl-Iohw5JbIkH5BM9cDhBzcSzJBcW3rmAOAgC1P+5lkzMGcB2JRv0VyDiQhYBUFBvBQF8IodVMBJDkkkGiTEFhmAYA0NoTY0xJAWEJBQAAPhWigicHBBBqB8KIMQ4iSBVCAWwl9VgJsbS0WQCglAUCRDCOEaAET9DIIaOQGIAhClFA2kYmoJTiCQJqYQmAl0rrXXUFd6AsC4EIMQcgdQ3ggF8DAOUCAQA4JwFICYIBKhAA)
 
-#### Navigation chips
+#### navigation chips
 
 A chip can be used as navigation entry-point.
 
@@ -80,19 +74,26 @@ The accessibility label should align with the text label of each chip. Use clear
 
 #### Chip with close button
 
-Assistive technology users should be notified when something changes visually on the screen. For example, when a user selects a dismissible chip, the screen reader announces by default: Eliminar (ES), Remover (PT-Br), or Remove (EN).
+Assistive technology users should be notified when something changes visually on the screen. For example, when a user selects a dismissible chip, the screen reader announces by default: **Eliminar** (ES), **Remover** (PT-Br), or **Remove** (EN).
 
-  
 If needed, you can provide a custom accessibility label for the dismiss action to better contextualize what it does.
 
-#### Active Chip
+#### Active chip
 
 When using chips for filtering, we recommend using a leading icon to indicate the active chip, rather than relying solely on color.
 
+**Embed**
+
+![](https://brandfactory.telefonica.com/api/file-icon/file-.svg?mod=v1/contain=640x640)
+
 ### Implementation
 
-[ComponentsCheckbox](/d/iSp7b1DkYygv/n-a#/components/checkbox)
+**Embed**
 
-* * *
+![](https://brandfactory.telefonica.com/api/file-icon/file-.svg?mod=v1/contain=640x640)
 
-[ComponentsCounter](/d/iSp7b1DkYygv/n-a#/components/counter)
+### Additional info
+
+**Embed**
+
+![](https://brandfactory.telefonica.com/api/file-icon/file-.svg?mod=v1/contain=640x640)

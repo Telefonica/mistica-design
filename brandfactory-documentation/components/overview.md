@@ -5,8 +5,6 @@ source: https://brandfactory.telefonica.com/d/iSp7b1DkYygv/n-a#/components/overv
 
 # Overview
 
-# Overview
-
 This is the state of each component in Mística
 
 [Checkout Mística Roadmap](https://github.com/Telefonica/mistica-design/milestones) →
@@ -16,9 +14,3 @@ This is the state of each component in Mística
 Do you miss any component? Complete the design system with other components.
 
 Visit [Contribute Guidelines](https://brandfactory.telefonica.com/document/1846#/contribute/how-to-contribute) for more information.
-
-[FundamentalsAccessibility](/d/iSp7b1DkYygv/n-a#/fundamentals/accessibility)
-
-* * *
-
-[ComponentsAccordion](/d/iSp7b1DkYygv/n-a#/components/accordion)

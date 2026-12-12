@@ -5,30 +5,23 @@ source: https://brandfactory.telefonica.com/d/iSp7b1DkYygv/n-a#/components/accor
 
 # Accordion
 
-# Accordion
-
 Accordions allows users to expand and collapse content, helping to lighten the interface.
 
 [Embedded content](https://mistica-web.vercel.app/playroom/preview/#?code=N4Igxg9gJgpiBcIA8AFATjAbgSxgdwBUIIAbAZwAIyALCPAIQjVjQoHoA+AHQDskpsmXhSoAXAJ4kYAXmDBhIigCMAhmADWAczQQArjyjwKkEkzIA6VRu16DAGgUilTFgBkYAM1FGuIAIwADgAeVKTYUL4OPIrKLjBoAMKkTEYmZuYCOCxRMQEQZNii2BA8PiAe2EEwESA5imjYmtTeFAAMdSJ44aLUZQBMrX3BkY4U1DCNzWV+ra2Y1CPRFAC+y7zcS0iMIQEqUAI8mrJ+AGzLGzH8gmKSMnJjE00tvmAqJGAAFDNz1BQAtBQAJytYIASl8K3OoxESAAyqI1OoqLswDJfEoYKI8DAYDxfBcYoo4QiNMi1HdTlCloSibCYFIwKJoTSKB5dCQSAB1boLakskQ8FQAWzRIGcQV8zJpJBUGJI0l8ADUVA0VDxRBQ9KICrBJXz+Zg3ro7ppMfCVKIYB8XiVLUEmSBQRQAPzOii+WAeFTsh1rfUskoJahq03KkjG2RkM0Iy3W8C2mD23ygv38mIQAJFEpkWQAbSlLOAFEN4ZgZU93pIDrsFDtzxAABFPJWHSsOmmREWS8ayko0GqajW62V6P2DBDlu2O12jWX3SA3pa0IKipgYJFa4n6wBBKvxFeCdcgNsFmkz0tlHgwTQWw8b4fzgBy19va4nU7T55785FAhU963MoAFlqmwf9j0nU9FAAXVTNNOCguF6RgRkoJENkOW5KAejQihBRFBUFzIKNRAIcQAiPXCZTlQjt2IzFa3Iyj-RpbsTWjC0rV8FR6IdJ1XXnVpfDgjtA2DQ4YDDCNgBI81Y243jkxEtMMyzHgc2AfMWMLYtZzKITak3e0ykfEojxPbSz10i95z8ADjPnABJSA8Qgj9+S-OdfD6ez62ckoKGwaIwGwNAwCkCgACp31wztrO-XwAGZfLKRyhRUU0KD8eA7Lc2KKE8soABYUqc9LMtOeBARiyzCUK+cAFZSt8NKMpgCgAHYcoMiyOxierfBOZqQG3Q0ETQMgar6ihYKghDaqQRyeBIIL2reRoeEcy0hRzF5cSXCEyBRCkiqpabFpc1wIA0BJTCjKAACVr3ZFVjGSNBZDSCbzCvXRRH7EgQIEXQhWWKhsAALzuAYwfm86CC3RKOAIQopCQNgEftJHELYJaVqvAl+SQIMUPUcVcLAcYNGqWRTVEOSuJAWAyDABpM2KVyay9cgYBTXCxJDO5ZJjRnmdZ7B2ZKJTcPw0UxbZtS9Q7Qm0ybFmFY5nGSY0cUVZpYmqbJiAJVqkRKdJmngDphm41gBFsBIDduajPnTc1Hgg0FyMOPkpnMRUB3pbd2XCLtgPHZAKC9ZZJt7cdha2G1o2gmjy4k-Jt3zepqBaZ9xmyHSjknbeF3lP5AWJO9+mRbjAu3gj13ppD3w66LyPatTwlYUL+OO3R9Pjc7mEB5N6as-US3rZrlvTGrVkS95suAw98TTSrm2Z4gPil5pZuQDIWelbTIfFFhQ+E5Hk+kAbQRwnidgr5HinDcnvPa6CzQpGLnnG76iu15km-FuH8v6Oh3oSPeBRDigKjrhbcf0IBvQ5CoAIZBZRfwvobXWBZ0bmg0J3OEXRRCUyguPV+1dOJxnFNUb+pcoL-yFkAsUxsaFgKgpA3QSgiiiBgdpE+2waHaVwUQym0dcEknUCrdGmQCTo22BsaRggFGZAUGQCQUhZDyD5FYLQOh9CGAoB8D4TppAcAKsyMgIjfgfCnpQm06otzJidFo-krwozzgrD6Xw8AoIYFELoZcSD0g6JsPogA3AWNx7V0RjhqD42qfiAnBXehYEJeiDCjgHBE7SUT5yLn3K+I88SOyJMCV9VJiJQkGF3EuA8a5smuJ4tEkAV4byriKb4zESSgnfTSbYKAz42mHgaSyXJvhfxgW8Z0-xgTfABJIB8ZoohUHwDYGwAI2AwBkBBuYAItBRD5DYDMPoRUjmDCKk6BqrQACkFArm3J4BAP4GAKIWl8CMmIylligmMe2cYkx6yvHeF8WY8x-h3I6mCRYMQBBHRlOIMoHgpASlqKMdamhNrbTIGUVEDi0DQsUAAK10Go7AHhxBJAceqHF+14gEs6DyHFbxPjfFuQCAYQwgjglRUsVY6wFBIAIOMEUypVTql0mK0QucKG+xcnWJSUiHp7GKAAcT0QECgniqxSVFP2AQEBcpiJUdpNRtxNH0LXGgJFdAyjUHCLATmUEujYV6PORKHUGrDB5fyPl-oCEnytkw6hg554-woNICNob3EADJo2GNwkgbcYBIDME1m7EQrd5SBplfnHuQdpoZpATAAA8hRHg0qN77yLfmvqJ9+rbjQP2cQ5gPA6CFB8IsUhDg9CMIlNshiAD6NZwhcvDWY606aiRJpTfqzFMAhT5RiDxEishF2Elsb7ZdmINy+AMiYyNu6IRun0Z4VaUAKBGAnQWtMSA60FuzZWrdfFw0Hv8BCWNa6OxaWvdei6JQACqUY0DTtsKIJ6mgXqsC+oRMAASMDqiSKYfFx5ODuR-frfyPAro3TutUcDkGekwbg-tRDTAISoc-X1P9HsMACFEAkFUUBFTYDQfhmUUH3pEcbSR965GOBofQyIaCuYR2zUndODdjMn3JhfdIecPljyxvjeJqjCRQrhXXCp6afT9GkY+sAcpP0YB-QBldPA4DBOKAKFDWQRVWgWcs8oSp6SoCtQAZR6a37HPTV8EslZazsDmGwEKCDaBzCQCFGwAAingR8pgGoWACIcel3m0wnoqFeKAAnUsiF86IZZ2K1kBHhX8Eg1BzCaGIJ-YzQG5X7XCxASLABRVwrgHonDCo5FAA6hRoBOAEegRV1AAA1ARReoPQAA0gAMT+IKQl6hOQAAkPBKAABwPQAI6omG0VBI9AyDiHpIlCAA7OSAgbBAFVPEOqcg8CgTQFRHJkCiylnLMRhOiY82mBz6G73oZce9mkXmgc0nS2e7LOXqMo2ptqNjKpvvXugwZlJRmTNvCW5MX7qWKNaZ-eDzLkPHOfagEEaCiOWTY9-YndTUh-t9V-jlh908iIkRkxGuTSV31xqvaDxa5VNOg6s2FVdePPMU47Hlgrqy2AnCKuYCZKhzD+KFEoEgYWItsDW4CE5rQlCAiKvrsAHUPAepUIlDwgxBgNUN60VESgThgD6GwFXau0ADogBDTQShCVKDAEtwUfg8B9HIqzA1A65etAq2SoQ3qheEil-52X8vFfK5Bm7hrkWGqJUBEoWA5uioeCKkVDqso1snAan4KAYBEowDz30MARVAQqA8A1F36f1cDoCHgEKa2VDFuwIqUQfgyBrewJtiAHVw9+D6GtqPmgY9vfj4nwryeFegSV679Xme2AqAasb2ffgYBrbW0VBqDUlCt8SkVFQRUBhrYah1UvAwYDm-b6rzvAQGo4GoDwdQDU+hHI-A0BRA1dv9w8rl59F84948ZoRNSdycxcfsJdCQeIKJGQlUsxCJspcoUCYh-knhZA58qcC04Z3tGdUtmc7FWdt1HRZN5wSpFMec8CKB+c2oWCM0RdAdYCV8ZcNktkdk9kt5Dk59WhZdZhnRgsjgIQABqDgxQD4EdCgGQrKVoJ0OQpAyXEAI5AYMQmfWYI+IXEg69NAlCMDW8CAbAk4KqQw0HAg5oIg+zFgsgnLCg7zKgzdRSOgjnRqbnZTIXNg00eQsgLg+QkQEHWA+cPzVfXQYrCAPYcwLodQYLDfcwJgTQNgJIiWDfNgCLIUbMNgRKQojwNga5PoPoFASsc2dSAdICB2FaMyP-ElMgMovocwQlAITQJfIXXgtZWI0wBIrI1PdIzI7AZIiiP8XIxrfI9SF3agdPNgEojwEo1ohtO1TAVogdM+XQa5BIBqa5egJrDEHgbALvfIJcAdQUAIfsHAU7K6TAHQAddAGAa4reE49QdozorXWYYIP4VYtAdYzY7Y3Y-Yw44404vINReIS4lBG44oAde4x454140Qd4z4romAyI3otgfo+IqARIsYlIv8NItADIrIiYsCKYoUGYsgOYhYmANgGANvbcfLRECALwcYK5LwPARrNUdEtgcokEIIP4FkiRdknoJk1obk3kngdE7o97EnMneQ4wgtUwjAiwwiLqGYWwoHZ1HoRwlUjsFw1LNwxzDwqTLw-dTnEAIaJg-wvnUaC0BHTQlkazO4OzQ0vqIKQoMCcgPMXwJbWEHdEaB6YM7cVwXwRUsTWAkIsAUXSIigCIngkAaImXMgPQMKGAcwfQOFHicrTXDqWYIIQssQ50KACATQP4PIEA-sQoNgSQkLaQZKY8DQhMmIEdInbzAnaoTsxzbE9MgJVEbM9SYrPMnfEs4s2Yes8sys6s-6AOUQesqQ6QXKZQsIwkDs9cqM5U5w+nDsU09DdGPcwkcEPHT07hDRXwFGHhZiSzeWCWNSeMxzSTW2GAdWB8zWOgt0XwNWcWSWVyC9CgbsiIM8yjFjJaH0t4UtXESjEoIgCsjRbgwTGxJhBoJ4GTASQ9bw19HqN0YxMdAqMGIwYCyjT0sOB2J8yzFCnNV8uODCt0Z2Xmeg-6Y0Cnb8xsf2QOduHLYigwU9TLUiyjOrdUSiwTF8zeOeRi-ie07zK4IQF0jNdRO4JCnLHTAwMoUk1QD4RKPoGsPoc-GsPwJ-GsKPBqblXs6aewloOzCyvqZwZgeIfoYIUIFac9TSlQbS3SigcotbQywYEy8wC5eUyzdFOdHaGlPFYKwTYlUlclSlS0alecXFA6TEnLWFUchFecJFRMKK69X1HLY8omTGUQPoDgM+LedGYq0qinRRTAQqxQJ0S9Gq4qvtZHQzOsOkFyKAFUcQM6d7K6DAIUQKVBEGTVd6cGDUYUTEGsFyKMRkLpVgZVDZFmD+FA+kQoGse6Ma+QY8YSFAwVLcVwIKJEagDADwQiQlFQQ0d8zMeATACAcID4NQ-EFgiYElfI89baas-ajGQ646jgHa+cT0mkIKEKAQKAfQDUP6CgaiJgdqBicspDdqcqQUCgdaTbXQJXGq36rGeqkQU8yzFU40-cg8wkdGEDVNEoE+V2KCc0qhFhENKS5itAY0CgJTXnPubYfKXYfYD+Y4M4bmvYA4TQRgfLRrCtFnaTbC60hTF0NoQCykXCenLYBmim2dNdTNCW6gzNGta9KBaraC8tOm4BaBI8UmmkY84ABtJtFtNtDtGG3ETQHtCgPtScQdYdUnExcdSjFWqoKANWjmLaedb7J9USyzcSmgueLCq0wSI9ICvijLaoQCjm1LW9Fg42yO9nV9Vcj9BSwkJMvnTDQDeIEDSG+HDjJDLjeDejXjFDfjdc6jbDdQW6fIPDZ6djQjF4YjBDWuh+Wy39TDBIWjQoBjZgZjVjdu16aDLu7jHupDPjfuvqKM4GwsCOqWmO7yPwlOoHYmWnQXSItSqAPTT6VHX6eckgMzFejsN02zJwvOmkQ+tzO4dc8Il+xQbEwLKQgJHfGLOLCABLXZZLVKyI4Cxe9DbEjK0rcrSrBCmreIYS0QHfFrNrDrMALrHrPrAbIbUbcbKbWbebRbFbdbLbHbPbA7I7EgE7M7C7K7G7O7B7J7F7XK1Lbc++wkK+lkPGvqFS+PAu2A0Bt+mETDGHCeOHSe-FNhjsNq0+4zc+zHJoDh6aXHNsxQARyRwkVhhMxRsmmnMKOnFg82wTDO9e+grnO07e97QI-emM0I9RmIPh5fFM-LJPOXdfYkrfDXRrLXHXOzfXQ3QEY3U3Bqc3S3DlG3JQO3OvR3Z3Dxj3L3H3P3APFQIPEPAIMPPwCPOzaPDwWPMBn9bE1x1PDxnfbPXPfPa-IvEvMvCvKvGvOvKABvJvFvNvWJ7vXvfvQfYfUfcfSfafWfKAnJ5hnLAplPVI4pzXPfA-NbI-E-M-C-K-G-O-VoB-J-FQF-N-Vp7-bAX-f-QA4A0AkgcAjJyA7J3Jt+zRyI7RmkNU8wrA3wHAnUuwx4Bw4AYg+Q4mk0q5gqNey00xkARgtm5g9Rqx9c2MsOxx1MorTZbZIUXZfZEQqck4CQ5c2Qt+xQ0nZQ1Q9Qt+3wHQqc-Qgydcr5pdI6MwzA4oKwmw7iyIqyg095rhmkQxgHH5tnaW3w8x+QkFuxqgWxlRhxnopx6XPouIwYwk4Y0k0Y8YnIvIgoooi3Uo8oyo9kaosgWo+ojmXEdQZo1ouU4B5MyFnEkV-EoY1IkY8k6V6YgonoBYpYlY8otYwQIE8MEEg4o43ECE846Eq4uEu4iAB407ZEnQVEsY-k0Q34-4wE8orY51vY118Es4qE93b1q6+ExEgNl5INtEjojEvJ69bE3E0V5I8VskwkiklQKkmkuk1XRkxk5k1kjQcUzkqUrEGU-kwU340UtkjkyU6U9KWU7NoZ4neApU7l4lxQG58lyw3wLUwl7lvU6gOl9Rj57zJln9Yx35nwwaLezlx08aUFyGd0u+hM70ooEuf0kAQMsM0MwyXwcMyM4d6MyIsFnhoXfl0HCB6FwQ+F2k0Q8Q1oBso4Z3AlvFgyXNgtNRlR3LQVpPfgmFuF4Qn9xF5Fxsoo4DglwdyzC52Asd5dxzVd86XD69AmxzFei80Ua83hbze8-88F9DCO6jxWL8+cX8jWKWY8Xiz0M9b7Fe8Ck409kgQ277OCqrRCinaiytNC5oei2OtlrClAvCr2wilAjj-iwRbzFe8irNMT+jzihuF0BiheGOli6x1Ldi2OcOR5yzFTxOkC9T77BB2jn9COg+LeWhJivC-a41IXU1RCl91LQ+jS73DynSvSgyrKYytocwMyjDgtKyowGy+Q+ylgJykIdM1yigdyzyvS2fPyryqPIKvV1LUKoO8KpK2lZDMDmkGKooOKhMRKvaSKwrqjljDKxFZFGLjsfK97Blsmqqsq2eSqrcaqvO2qnrxqmS1OlqwjFHJDCwDqlCEobqtAXqnrmIAa+dYamFsapDCatGkUUQGa7MMwhatGgQZakKZLNh9ag7qgJO8swGvathg6+0I6v-MYM6i6q6niP87we6x656kAVbwkN6guaATcIUb6p7nG0QV7yRB7kAL50G8IcISGoCjUWGjACgBG96ZGjKVG9GzG8wH6lqsb7jyjQjlkUEfD1gtgARf25NFwDmO9ORQeKCUmo8gsdd1l-TmTjekAWWjzhabYCgHm4W-mvqvuPGVaMkVEWzCXqjYqvwab9qrcTqxbnq84SKQb+0PwZWxX5X1HebrqjX484tZacQICqMeHlU57jUaR2b5XVXhbgwDXzVBb-sR8uZPitAfGI8eqzZAKIKYwPeyaFTbX0QAGiER79DPAcYaIcQPQNGzHoUSoD+NGhnym9SCgIhX4YLNqSgAcQKWaonydcP3XhNXGZaVaK+Wn1n7Scb4CpeUb0YdGJVfVNVPQAIWRDGYVSSFUMCdUBRNgGRXgWoEACUkUBAEAICP1ljcaBHoAA)
 
 ## Anatomy
 
-An Accordion is an individual component, but it is very common to display multiple Accordions stacked vertically to visually present them as a group.  
+An Accordion is an individual component, but it is very common to display multiple Accordions stacked vertically to visually present them as a group.
 
-The Accordion is made up of a header and a content panel and it has two different views: collapsed and expanded. When is expanded, the panel displays text as a paragraph or if you need it, you can include custom content.
+The Accordion is made up of a header and a content panel and it has two different views: collapsed and expanded. When is expanded, the panel displays text as a paragraph or if you need it, you can include custom content.
 
 #### Header
 
-1.  Asset (optional)
-    
-2.  Title (required): should be as brief as possible while still being clear and descriptive.
-    
-3.  Subtitle (optional): should be short and concise.
-    
-4.  Detail: Secondary text to provide brief information.
-    
-5.  Action chevron (required): indicates if the panel is expanded or collapsed.
-    
+1. Asset (optional)
+2. Title (required): should be as brief as possible while still being clear and descriptive.
+3. Subtitle (optional): should be short and concise.
+4. Detail: Secondary text to provide brief information.
+5. Action chevron (required): indicates if the panel is expanded or collapsed.
 
 #### Panel
 
@@ -38,20 +31,18 @@ An accordion must always show content associated with the header.
 
 6\. Divider (optional)
 
-![](https://media.ffycdn.net/eu/telefonica/WdWdnWoz75UUPy3kahEP.png?width=1000&format=webp&quality=80)
+![](https://media.ffycdn.net/eu/telefonica/WdWdnWoz75UUPy3kahEP.png?cid=frontify-mcp&mod=v1/contain=640x640)
 
 In what cases is the divider not displayed?
 
--   When there is a list of accordions, the last divider is not displayed.
-    
--   When only a single accordion is shown, it will also not display a divider.
-    
+- When there is a list of accordions, the last divider is not displayed.
+- When only a single accordion is shown, it will also not display a divider.
 
 ## Grouped accordions
 
-Although it is not a type of component accordion as such, given that it would be built at the atomic level, it serves as a solution in cases where you need to group accordions together to better organize the information.
+Although **it is not a type of component accordion** as such, given that it would be built at the atomic level, it serves as a solution in cases where you need to group accordions together to better organize the information.
 
-To do this, you have to build it through atoms using the boxed and accordion components.
+To do this, **you have to build it through atoms** using the **boxed** and **accordion** components.
 
 The following are examples of different compositions built using this method.
 
@@ -75,14 +66,18 @@ By default, the accordion is presented as a button (not grouped). If you want to
 
 Since slots are custom content, there is a risk of compromising accessibility. We recommend consulting the [Accessibility customization](https://brandfactory.telefonica.com/document/1846#/fundamentals/customization/accessibility) section for more details.
 
-#### Heading Hierarchy
+#### Heading hierarchy
 
 The accordion title can use any tag. By default, it has no hierarchical level, but you can include if its needed.
 
 ### Implementation
 
-[ComponentsOverview](/d/iSp7b1DkYygv/n-a#/components/overview)
+**Embed**
 
-* * *
+![](https://brandfactory.telefonica.com/api/file-icon/file-.svg?mod=v1/contain=640x640)
 
-[ComponentsAvatar](/d/iSp7b1DkYygv/n-a#/components/avatar)
+### Additional info
+
+**Embed**
+
+![](https://brandfactory.telefonica.com/api/file-icon/file-.svg?mod=v1/contain=640x640)

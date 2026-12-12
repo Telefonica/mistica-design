@@ -5,8 +5,6 @@ source: https://brandfactory.telefonica.com/d/iSp7b1DkYygv/n-a#/components/callo
 
 # Callout
 
-# Callout
-
 Callouts are a snippet of information that draws attention to important content.
 
 ## Anatomy
@@ -41,21 +39,21 @@ To highlight information to the user or to give them a tip.
 
 #### Role
 
-The callout allows its role to be changed. By default, it has a section role.
+The callout allows its role to be changed. By default, it has a **section** role.
 
 #### Content announcement options
 
-Depending on the urgency of the context, the role can be configured to announce content either in a polite or assertive manner.
+Depending on the urgency of the context, the role can be configured to announce content either in a **polite** or **assertive** manner.
 
-The title allows an accessibility label to be announced instead of the visible text to screen readers.
+The title **allows an accessibility label** to be announced instead of the visible text to screen readers.
 
 #### Accessibility label
 
-It is possible to pass an accessibility label to the dismiss action to better contextualize the action being performed. By default, it will be "Close."
+It is possible to pass an accessibility label to the dismiss action to better contextualize the action being performed. By default, it will be **"Close."**
 
 #### Heading hierarchy
 
-The heading hierarchy can be adjusted. By default, it uses an h2.
+The heading hierarchy can be adjusted. By default, it uses an **h2**.
 
 ### Implementation
 
@@ -64,9 +62,3 @@ The heading hierarchy can be adjusted. By default, it uses an h2.
 ### Additional info
 
 [Embedded content](https://mistica-web.vercel.app/playroom-desktop/preview/#?code=N4Igxg9gJgpiBcIA8AFATjAbgSxgdwBUIIAbAZwAIALbWCgMwjTBgBEYyBrAFwgAcKAegB8AHQB2SKNkwUy3AJ4kYAXmDAKeWtyrwKAdgCcABgA0FCJhhp6JCHj2iQNKLHFOKAX09jxFCkgAwgCGaBAArmQwJBL+-lo6AELhJMrcZLFx2NwwALZkKNYowQDmquoUuRAARtjKegDMXp6Z-tl5ZGoAgmhowQoAdPRhuQAUGsriJTqNXuajAPrmtAAeAJQUKsIUo61xSKzB3MEhaFB7cRTc2cpqF5cUANpOALIAt-LYYMEUgRC5uXC4myCic5icf3E3DQ2Gq4RyVwgFHen2+YIoTgASjA+ExuBQfskSk4ALqPVYk+7+Fp+B7+WBkMAwvjXCDiO60un+Z6crn+JwAKQg2D8Ly+YTIEHo+JR12+FAIMGC+QJ4igFDAVCOFGkGDA3BICk02SoFEiYKpDycXVcFBK4Vo0RFHAsaA1-1x4hgUMovGRHzlwQtvL5TgAkvQKAoIgwRergn5rGE0OYMLi0PjsoiKNhcnwwlYrlQYHIFPI8sG+f4yRTLTS+cEyFFuByqwEw7lSjBLZctFAdGoAKwANnrbYodmC0imADFgqlqsEwJw1PR51Ex22yMxW+PuT2uU4qNxuHwyPBBII+ngBiUTeE4VFmGyclCBpBcoJFcpGMDvoJcmwVFggAWgZbASnEQR8xgED82gcJ9WwNlBFve9qivDgImYDhBESGdBA-QFgUUAYyEwYkQFMA86SPE8zwvK9ghvO8dAfSJrEgKFvW4d9-i-aIYF-L5ggAoDAzAjgIKgmC4LCKBENZKC0LYjCMElcIcLIPCCK46FYXhGAyIoys9ziOjT3PS9rxUqh2KfPSeL4z9vyEtkRLE4DJLIaToIwOSEKQlDbIfTCNK0nTBDhEpjMo6iQyrGsoBWSkErpTcuREOtLThE82QAGRFFdgAPJBkjy8RCvETgaIoL1CGCao1GhcIYAyvkyE7VJaqoDB6F3PceTM8znHoqzBByZUyAGQCmQgSVpWcwQSAmpVPwARkMABSBopwAJhgBph2MfRggaA6wAAFnW9bqgADmqehLsMPanoaMAoGMegYGMMAtsu4wdAwKcBmOMBMD2wi2SsNAyCOZDxDIAB+EownCPgwygFQYD24dB2+wxDBAl7DHoEDLsHKB1pAu71sHS6QOHQnh2e4d9Eu4IAYAMlfBNuExlRDHZy7juMWCGh+hnnoOkDF2Cam9sHGAwD2imwGHeh1uMUzhoshjL2qPo1TXfUmEGHIf3c74lqgCAwHCXIeMEda7pFgBiKGoRhXKYEEKh7BA3gQL073DJ1sy9fG1i7OqJbXOE-9AK88DIMEICyFa7T6sI-35u7KjaurclktSvd2oeXw92AZ4QECLV8QSU1zSojEQGxKdKiYfPwTbnE8VJYuUvLy4kDw+FeEqorK65cust5NY1jHOfR+kTBfCokAdDyOBEHjq3ghATwgA)
-
-[ComponentsButtons](/d/iSp7b1DkYygv/n-a#/components/buttons)
-
-* * *
-
-[ComponentsCards](/d/iSp7b1DkYygv/n-a#/components/cards)

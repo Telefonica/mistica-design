@@ -5,20 +5,14 @@ source: https://brandfactory.telefonica.com/d/iSp7b1DkYygv/n-a#/components/hero
 
 # Hero
 
-# Hero
-
 A hero is a promotional section a the top of the page with a clear call to action.
 
-We have two different types of hero:  
+We have two different types of hero:
 
--   Hero
-    
--   Cover hero
-    
+- Hero
+- Cover hero
 
 ## Hero
-
-### Interactive demo
 
 [Embedded content](https://mistica-web.vercel.app/playroom/preview/#?code=N4Igxg9gJgpiBcIA8AFATjAbgSxgdwBUIIAbAZwAIB6APgB0A7JKbTRiisgFwE8SYAvMGDsOFAEYBDMAGsA5mggBXBlHgVIJCGjIA6KbIXLVAGlEdx22GgAyMAGZd1dEAEYADgA9OpbFBdmDGISVjBoAMKk2uqa2nosONaB5hTuEGTYXNgQDM4g9tieMP4ggcFo2HIAFk4UAAxlYnh+XFV5AEx17V4BKVUwlTV5rnV1mFW9QRQAvtOM9FNIAEIQ3u6SUCwMcgAaQq4AbNOpG1tyAJr7RwvBSADKXNIynOtggsAAzO3TN8EU949ZC9pO9Dj8UrcCJl+K4aABRfgAWxgDC4ZCQVChXBhvz+-3C-Vklk8EL+DEkyIELjAhJkxJcpOCsHskiUJC4BJgsmKQjkMC4D0kXBgAAoXI85AEKFw0EoYABKOZTPEcHIEyTbd5kfmC4VikASlyKxkUXEqgiSSXKv4YzlE1Zm252umrE0ccmU6m0+kgN0UZms9nOnnAPkCx56lzuDBZbEwKUyuXG614tVVDV8oTa8NC0VRmPQ+MgZMq01+9D8wsm23eh3VgCSDBI2AYMAokmbcgY9eFiLIVPAKOFaBcwLe+wALOCUzb65AGDYILJwlptVAAEowORsyRoDRRNBCWI6XStpQyjsAWWK2CUiOOGQAXu9OsdaH6kAQYJ4uB8aFj+AxL8fz-asqEbZtW0dMQkGdekZ2CD1BC9LkXRJX0ELEAM2Q5WkQzDXU8xAWAyDACp3CyHIE1lBUlVLVUGHVTUsx1CMiJIsjsAo7IGCNOiVWg4IABEYFI8jKN4zCa1Q4lBPxWsSUw90KWQ8AFIZJT-QcQNcNQ-DWNzfVvwvPi-TTDMtQMyMQGMtBJFMzC5I4OEfzssC4LrKSIJbNsO0qbte37akhzCUcyFeUEpyc-45xyRdl1XYpN23Ehd33LRD2AY89DPC8SGvFg7wfbBnyEV9qGiz9jL-ABBMAJPRTFqrkjFvKg6s7hgfh6r9ew2RIAB1FoJk0pCB2kBqNPoihUvELqBzqhrpR4dwiz9TAOzlXkrKIiaeLII0KAAfiOih82wRFdx4Fx+NLczNQANU2yyc2svacgO4tbpVCBuI+oQAG0-Q4YAKA2kg5TyaMLquhNjLydAYbQa6QBmRpptB8HIbOkBocu5GKAAahmlsZDhn8EYqfGeCJkmGDJ1HpnR+jMeeqGqau2ntXnKBYdKaV4ZxxHqa5rkcl55HRyZ4GKFZiGYDybnxc54nIIZkwBYpnHOp5lW6YZtGZbl7GXDV8nahcGxSal5m8QAXW+4J3xnDFBVkaCASeMdQWuasAJgWFIlRSQfLQIDC1hRgOq6rkuF6-qhqgVo-TGlwDHkRQVBKP1ZvmlwlieIws-S7QpvorH3gItj9XTovVEiDLDpOnHsPZG6zMY9NHueljXqI2vM-rg8HOm36GsBo2wbZlvtJw828hElk58Z22VWNhWcfEOzVHnnGlm3kpDc0kGp-lvIt41KAAFoldUPmNeFLX84PzgxbvyWV8niu8g7YdySyTARYH6CxcDVdkYR-6sCLEfaaDsTTOzxK7QEMgFikk9kCcKIIrg-CQU8D2btniYPHMAMELV-awgKtgSQ4c4yRykp1bqcdNJ9RIINYaKcVIDmRCwSQV9eCrTLqWXOJAByUMkMtARGFpoV22n3fU3CqFShcDDPkI96L3T5E9eWvdCLyJvPZL6Zk-oMH7MAIGx9ZanxNiAFRQDNYWxAPWS6qjP4WPXnkRIMAIC7xcA9PwXibZ+jgZhBBNoqAELNLg92ogMQrE8AsDECQEkJFENwPg7wRDWmaEnNoOMwAdjACKEYdQACkFAr4UE6N0Tw8pJjBH6IMBx+SSCFOKeMcpFAACsABOLwtTSgpBYOFVKPA8j2H4OhZmfkuw9hgH2PIbxUShQGdaAAVkobg2B7A8CDsKVECyQojhWcEAexg1AlxPKcrOYC-5CigY0WY8wYkpOtGk-gQhMl4mya0dQHwADsnTV4QEAWgcZEA8B5CqH4WAvFjl-CGe4EZYyJl1L+NMgKcyyAHKWUc1e6zNnbN2UObFw5UXBHGd+IS2AMD1R4gs0gd5YWr2JHcdMUBwV5DqF4eo3LOlcu8J07laA5BSBFA0cVJg6i6HaP05mjypiRLiRQb5VQhATjqH86ciCAASYRvGYSuaoWRui06F0HlABupdDGYQUZIIQfoq6GRcLapRNjnFFnlBQAQ3qca2NHKdMUFikBOMtPGCxHAGnVC4Pa8NYhHXWUjTUQ63qBA4wKEUbOsbginXjURWxurGmuuKSUo0Ms8TqCzg4Hy-hY2O3omQNAYABw1C4O4LFVAqDuGwGAMgd5dDuCqBALg6QqCuE6HUUd47BHTXbOFWO647kQBjTOv4ub9SJrjvzFwVQlCSmLF6n127d3TpXRwHNO19SSDnfVBdlFS1ZrEBW1QVbWw1tPTMGWoTSyevUIGldSA-GwH1e+jdy730UDXdugYUbk2HvyIUYoJ7T3nrkco91BaYNbrcKMEtxYy1-Cfcyat+G62livatG9i6wPvsgyADdrqd17s9SmnGjGkMrpQyakA5H52LvveBx9FBK0FFfSR-DDam3bq4K2+AHbICIkRMrR43BtCht0HIYgch+CSC7XoeTVA5BcEwFfTx6Qr7iCUNyLgVAyAUkRTAJqu4yAAHl7APBgF1XQiJ3ATnY38L9KpamYVIxQfoGxILvAdRe8UlpqJJgPamxMbYA0y0-JaCRkXuO0sATdGgAA5YFxQNhAUtNFH9Qnn0icQ8Fk00ZKxxmNdXfM9X+BxYVMdPeL8g6x3EZeSQ6EKB5HbphWM7zfFylSvuIIk2ABi2AL4UFcAAcXEH5ji4keLUZVLR9bXEJJtaCxxoWu5xHCn4BeKQqzdwaxBa-CookKA01WiQAAt2AHclAaYbDmQAQ7IMA1se4NoVHSP6bA4V0iZFYKD+cPX2V6D88EQjL7qulhC7ZO1oZos2VcgYz1p1UCpTeIOkg1gKqDZxsN0sFnpNxVJkIEUIpmM0Fln6LZFARS0feiY2DqbTbWzwxYmMSg0BBGWOeYdC5SYUByBWMgpimdepZ8AWYNA7iSDmnuREf3YkS7p-TGgABuNn9gOdc9pR9XnOM8Z6zNoLldwvRf-CWHrqX9MZcMDlwr5nstVfq81xQbXjUXe07dyg43mkuragoOzzn2PuefWY3B2+EsaaqwF4dmdjuxch8l1bd3suMDy4Zz7lXPx-dhEDzrqguf9fh79FHtssfzeTX3Sx86ItiYp75pn6a2eOf4fF6HnWysCaF9Et7pXvufiRG8ydsONfXcj-fjwaKHB5QR+mo3ig-fhPVs3yqaY8omchZp5LhniuBDK5N2b+PFuedYZtx-JPfPcYc2fzLfvf7T1D8l8LTm4+xewAl+yuqui4FAAAjkoLgIoLrqHv-sjGvhQBvg3uQE3qbnHqhllq3i-tbu-mnvrPxlnvyCLkEN-v+rXp7vgR7l7iXlPmXjQOAVATARAHAX-vgUgSgZHmgTHhgS3vtFbh3nrN3h-kLiQU7uQTOr-oXkjDTIAZPlftPowRAJAdAXqmwTIdTJwQfqWNvs3nfjgQljjCIQQXbr3vRF-oPpQcvqnjQUXgoaAT8EwWobAYvsPm-KntoagdHrvpVvviaEfifiaLzI8DVNJhUDTqJB8gLJsuclBooFLCFiRDIMOu4GIigJDhJI1k6m6qGhkRkPtlhhUJhiWCqKBp8vRLRvRlhmxm3nBrUTLKdHvqJhYuoFUdBjUAQCtB6kYdSBssOoiIjmIJxk1nRh0VwFonKK6gAByjA9D24zptHY4bpdGSIazUgFJFKjDtIVKdIHB9JEF4h1oBaxKeQcCJKsAJJUBJIiCozDalAGj9DIgIAgCXjArg6PBoAgDTBAA)
 
@@ -26,31 +20,21 @@ We have two different types of hero:
 
 ### Usage
 
--   The hero should be always positioned a the top of the main content.
-    
--   Use concise and short titles and descriptions.
-    
--   The background can either be background, backgroundBrand, backgroundBrandSecondary or backgroundAlternative.
-    
+- The hero should be always positioned a the top of the main content.
+- Use concise and short titles and descriptions.
+- The background can either be `background`, `backgroundBrand`, `backgroundBrandSecondary` or `backgroundAlternative`.
 
 ### Anatomy
 
-The hero component contains the following elements:  
+The hero component contains the following elements:
 
--   Media: Image | Video
-    
--   Tag (Optional)
-    
--   Pre-title (Optional)
-    
--   Title
-    
--   Description (Optional)
-    
--   Slot (Optional)
-    
--   Actions (Optional)
-    
+- **Media:** Image \| Video
+- **Tag** *(Optional)*
+- **Pre-title** *(Optional)*
+- **Title**
+- **Description** *(Optional)*
+- **Slot** *(Optional)*
+- **Actions**  *(Optional)*
 
 ### Sizing
 
@@ -60,10 +44,8 @@ Container
 
 The hero container width is always the 100% of the viewport width. The height supports multiple configurations:
 
--   When undefined, the container height will behave as hug, it will grow depending of the size of its contents.
-    
--   When defined, the container height will behave as fixed, the content will adapt to the height of the container.
-    
+- When **undefined**, the container height will behave as **hug**, it will grow depending of the size of its contents.
+- When **defined**, the container height will behave as **fixed**, the content will adapt to the height of the container.
 
 The container minimum height is 400px for mobile devices and 460px for desktop
 
@@ -77,7 +59,7 @@ The media width is always 100% for mobile devices. In desktop is defined as 6 co
 
 [Embedded content](https://mistica-web.vercel.app/playroom/preview/#?code=N4Igxg9gJgpiBcIA8AFATjAbgSxgdwBUIIAbAZwAIALbWCgegD4AdAOySm0zYorIBcAniRgBeYMB68KAIwCGYANYBzNBACurKPArMQAYgBiAVkMA2QwE49AGim88tflR16AjAAYPAUlv3qMNjKVPyuIJ4emFR+rNIUEJgwaABmJBB4YTRQsKwxcZxkAA4kcoJhqTAAHnnSciRBrACS-DAAtmRhYDCsLWg1vABW6gLYyYIAwhA93aG64DNJNQC+S2wssRQcXP4CwmIS-g5OLnMRviB2G7wrUutxSKNocq0wh3xoYKJ6IfyFHfT0VrYEZgOQAWjwMBkADpEh8YCRoXJCoV6MVSmoIK00RgcPh6PoAPyQWCiAByABZGspKspLMoAFLKQrYABCYEaAEEABycwycggDTkyZQAZVpUDwrIAqo0uTJOQAtPCcrkAL3GZIAsgBxTkAUQASgNGjqyJyABrjTmsvAQTn8fgATQA0pyYMpWbyABIARVZACZ9YVOZzFE65ONWY0INLOYblPqtXgADKcgDyMkEnLQ6hdnpg0tFhioADVS+nFK0A+mXW6AOqVKiGsgAR2U3NZ-Bdik5otL6jQ2rJHmIgnT2C1vu9AydAcFDIpvulhjIMjc3OzABEIJYtYoKf2CI0YIatVQZMuKTBrRTOfXPXqt06bcp76GKYJE3fS1QUzrWkKVtOQZbAXVbVtWTrMhBDQEpMDQANlG9YxzR5UUZB1aUtzJLD1EqRo0H1ZQdRfLVlFYABqTkpUVMACEqSo0BfNADUMEh2xfRpDVbfgzAtHVuVLf1KhgCA4INblRUwG0yU5b1pQgfVsAgGRAOlGA7zJQ0PEVDx1DBABmHUyVLetjGUClWSoCA5EEmRDHrUsdTwBUtSdb1FFYRyYE5LUGV9TkAHZDGlcDzUaCkdR1CBSzkNVsFVVktxdMAdVZZQyTfBlS2lTC8H1VlxgZC1GVFQoyQZfUss5TBZxgLdWVLFNLDIdNGidcYKV7X1klZX0A3GSwzGLNwdTVLVvSXLUuW9RpfVM30tVLebRUENUCHGRoLWlbBsDARqBGURQXQEsBjFiggzHGN8nV9Y6yEVdsIHrNxpQpNxjG5NBDTJQpJiZMxfQgRQdUKCAXydfhJsNX1pKgEhvSCp0dTPKAqHTHVBEM0V9TCwo5zwX01U5ANOTMNxOTAMAVUjKheKjdNRUPZRMDADwqGUcZDJfMgdWBywHK1VcDXTcd625YxwIssBKLVF1GmMaUqE5QQdQGMgGSoBkAx1QzfUEXWU0XRQwRJdNDC1XlFHTMAyUYyp00sgZWDMAMnXrRqVaVa1pX1RR+K3bMAyCtUwG9fhWQj2r9Q8AMUGaiAgrLME0EwLVBHZJ1WWMesnTJRQIG9LmqAGVlDFPIV7VLAhRWlRUyUGikUw88YwEMVkddYAgyQGQxkgIX1HEKVJKlZTlpTIX1n31Usgs5X19QdKg3AVCYLTkwLDC5PQ3kcKBnC+cIvHON4qECYJ+CPikzApQpqhAN5dhEcRgAofgnlYMhknE1owjIUEIgAAUHhoSWA8AASj0BQG4VwGB3E2PQTgmB1hICQVwdYFwQDODaHARAWoEjAn4HINAIAlhAA)
 
-The media fit ([object-fit](https://developer.mozilla.org/en-US/docs/Web/CSS/object-fit)) is set to fill the entire available space and its alignment ([object-position](https://developer.mozilla.org/en-US/docs/Web/CSS/object-position)) is centered in the container by default.
+The media fit ([`object-fit`](https://developer.mozilla.org/en-US/docs/Web/CSS/object-fit)) is set to fill the entire available space and its alignment ([`object-position`](https://developer.mozilla.org/en-US/docs/Web/CSS/object-position)) is centered in the container by default.
 
 #### Image positioning (Desktop)
 
@@ -93,24 +75,16 @@ It has been designed to capture the attention of your users when you want them t
 
 ### Anatomy
 
-The hero component contains the following elements:  
+The hero component contains the following elements:
 
--   Media: Image | Video
-    
--   Tag (Optional)
-    
--   Pre-title (Optional)
-    
--   Title
-    
--   Description (Optional)
-    
--   Slot (Optional)
-    
--   Side slot (Optional)
-    
--   Actions (Optional)
-    
+- **Media:** Image \| Video
+- **Tag** *(Optional)*
+- **Pre-title** *(Optional)*
+- **Title**
+- **Description** *(Optional)*
+- **Slot** (Optional)
+- **Side slot** *(Optional)*
+- **Actions** *(Optional)*
 
 #### Background
 
@@ -122,19 +96,19 @@ Be careful using custom colors, since potentially can create a color contrast pr
 
 #### Content alignment
 
-The Cover hero allows to configure the horizontal alignment of its contents between two values: left (default), and center
+The Cover hero allows to configure the horizontal alignment of its contents between two values: left *(default)*, and center
 
 [Embedded content](https://mistica-web.vercel.app/playroom-desktop/preview/#?code=N4Igxg9gJgpiBcIA8AFATjAbgSxgdwBUIIAbAZwAIAzCNMGAERjIGsAXCABwoHoA+ADoA7JFGyZhFCmTYBPEjAC8wYJKkUAFjGwBzDW3gUB4AIYkwACgCMABhuYNFALQUArAE5OADwCUxgDRqUmJknCQmsobGVApeAUHUsQzYGGBs2BBCUeCkAK4AtkLxQuoUAFa5MthUsgDCmWwwQgZGIKEm9E4ARjBseDBNxaVdHSw6aBC5QlD1JLSGkHNoZAB0I2BjE1NQAIIkjWhCJumYMIElFAC+l8KCF6LiCTLySioJUlq6+tm2NgCkQ1KFAgpzQMQgeGyGmwUFgRRA5yBFBCYQi2RiMDiCPeFDMuiEAElGvkyNl6M0YGhAaUKlUavUKc0yU0DtT1BivMlUulMmS8oU2dc1HdSg8JBdSs8FMpVBKgXgYWwND87ADsXLSmw0CYhGQaGh8tkyGAzDALDYVgB2Vx+dVIqRdCBeADKGhMUAh2Rs3go3q8bj9bh9aB0I3N-hsEYjKwATLbEUChXKRUCkPVQQAJSkQCjkg4wKDKHS9Z1sY5m4x4nTwnwURT11pWYwUAD8FC1uRgFEM2xgVGwQgLNw16kwJjQ2B1bCLJbLjQsxjHE6nAVasCoJly+2MPmH9oo602k2mBPyJmLimM+jYnFJPB4nGwYDIBRWnA0EA4ZB4Vhjdh-f42MYOIfDA7okAOrxIAQ57trInBKJWaTiDAxh8AAciCBbukgPAwTofB7vanAYOkbDSsYDIwGkJgUAAsiYWIge22DkYhIAAGqduEuaZBQPEAGLYF02oUFYADiXTASOwTMGAE6cDyQiXiAKDjrRjQKFqJgjGU47+BQoLSJSuCULIFAISQAC3YBbiYZm4rA+QAIdkAZjSDmghnjhklAohAZCseIAW8YONEeqs0n7l0uRsBwynAEgABCsXxeg2Bnmg5kbiwMB8AAMjmACOuS4BMuEpXFmTpZlsiETi-AJLhYiYCmzXiHcahik8cjSm8I6HuMx5QAspC0Ksg1bNMCbDLQsBoEQnA-D6ZCkDCbIOnNlKzPMvFLKsLUwpSM3qAqUBKiq9h4IKREplIyVOhZ7piEIOgABrKFYABslxPbCA46AAmsoMYACyXHd6hIASQgQYO0icB0rzfb9VaEsSZAqXmlJocxSAAEruhk4lbNwRz5OxYDQpwThDbknDNuum77BxZidipQEgMCQi1G6r2vGQs7lguIBozuEPMfdMNw127T0MoAAcEsyamhNiBAlXxZLQJjiQ7PGJz2ulBg0yUsoFjALmWgbAWBnhD0JAElAVy1oofAUAuKv7mm1O4shpzKFT1G5VAv0wso9swI7oeQ-uSJ7Pi-F9mwRupjwvPYJwsdx7uqeNV7UNqxkmuZKnUi6-rIBNiAZcUCb83m5bQc21Ads6VHTsu3W7ue3H9o+5nfsnK8zch2HhbAJH0fK33+4J9WuYsjjBdIrhGdZ7Xucr7w2eijw0uQbvFC4UXEAk5MG8jrhB+DpDFVOm1PAtXc7WtcICIgEqMAUwgIB0SC2AZDjhAJcIAA)
 
 ## Hero slideshow
 
-A hero can be placed inside a [slideshow](/r/YU6a1elbRGR_AQyCE4ZQ-cWba7tw66dG1lZ2wTof_uI) in order to show different elements.  
+A hero can be placed inside a [slideshow](/r/YU6a1elbRGR_AQyCE4ZQ-cWba7tw66dG1lZ2wTof_uI) in order to show different elements.
 
 [Embedded content](https://mistica-web.vercel.app/playroom/preview/#?code=N4Igxg9gJgpiBcIA8AFATjAbgSxgdwBUIIAbAZwAIB6APgB0A7RpKbTRiisgFwE8SYAXmDAOnCgCMAhmADWAczQQArgyjwKkEhDRkAdNLmKVagDRjOEnbDQAZGADNuGuiACMABwAeXUtiiu5gziktYwaADCpDoaWjr6rDg2QRYUHhBk2NzYEAwuIA7YXjABIEEhaNjyABbOFAAM5eJ4-tzV+QBM9R3eganVMFW1+W719ZjVfcEUAL4zjPTTSABCED4eUlCsDPIAGsJuAGwzaZvb8gCaB8eLISxsXHwCwsAUA0N1rmBSJGAAFKNxtUKABaCgATnq3gAlK5ZjNbiEKEgAMrcGSyLgbMBCVwSGDcPAwGBMECIpHItEYrEyITAADMHQRqQpqPRchpOOuzOmFLuBCyAjcNBRJH8MDI1QgeCQVAF3CF5L5nCQAEkGGKGDAKD8qgxVdwYABbMiCL4kw1oOFkbG4kD4wnE0lK5UqggwLzcDou12cYDyAlUw1-VxkMWwSXSwIUbhoZQwaEUQTJmNxmAs33iAD8FFcovFkbwFFyrgzmYo+XzEalRYgDgcrnmvMzsvdnu9jDLfNRLW4YEmzfLuQi1SkOzpZED6ODofDEprrmhTfLIVgDikyhI3BHMDkJWEAe4QZgIZAYYLC7KqfjS67yoYUiNdrIvf7pcHrtod-EsvVmpgPp3FQVJyIBP4gZiNq0tyYH8oKMDClEDDotgWpoK28HCp2H6siiMACGA3DfiEDibiQADqrQDiuFAPk+Zr2hixiqKUxHiCQUj4iQDHLExSgsZo0RWiAbGcJgPzxgeU5SDOjFGPxahRNowmJlmOauGuG5bo2onFgwI5jgGABqEkTtJsmGAoClQEpOiLsuK4QB42S5KawAANq6X6FDiSQ8b5Jpm5EVehqevkAAijhacFsxNDRry+f5ub2mgY6lKYMYep8IDLKlahwjMcUrglpn5BIeVQCCk6QGoUhoLw0ahdluVpVwu65FAdUNSAsVeRQJV+TA+Q-JaD7ZJg6YhVl+QAIJbuEY1sJNvU4XyAC6Dm+l+q0qsB7KyGBsoQYdf6odqUFcsAAAcPK+isaynFsqHyEQHjCEysE-qqNXqg4OhGjJOQMAASjA8ibnVgnKcIcS6AYFUnJkABedJHCc213VQqxeJ9SBttwbhQzoMNCfoTV4TVnX1bdmYzWgShFjVsakJQrBkFIHgeDAkOoTGKj9hQsA4DiZDfq2WVYatv4amdPpHftSqyokiKytjixK2w6uJGIPD8HSojNi0UBtPk3y-ACYwAKSghQXQ9F4sJlP0gw1NlZv-ICEw2wArOCMJTKu2A2hxvD5A4AheAH4i6vI+qGiapsWuEUecAAVsoPDYA4vBIYayGJ8hydO82lnMWosSkwYfEmFAc2jYDE1NHMCxiPc7DNrrzwiBmRsmxQ9IAOze0VnAQBNaDh9K+TVP4sCkiPgtBx4IdhxHKfR2KscGsaZAF5a69pxn2TZ7nFp70XC-hx64XYBghFA6bpDKEa88ZlYXgoqOUBT8lUI+H-FBvYAO9t4CgaB5DSD+I0aBph6h6A6I7IqzdpiK2xhQXu1RhAABZ6gDxpiEf05kTyzgvFGEKaZEzJkENebUOYQxSyrPOKMO10FZGqMsMiBJRYsNQuPScHCSACG4G5P4fxKE0H6mxLOFA-iHmPKeUu1lbLCQyhpKKQVFxJhTGo9cGiQCJgNjRDA3BlBoGCOucgMAADcbETj4UnBQaRsiiEKOrixZRmiqHJRGgtBuk0DG6WMaY8xPxJw2JYZwOxliwEEmCTQ8JvoZjQjEZtPkWQd7CDpqlXgegHBKCNH8V4Agdh93pLFGRAB9DK-gHZJgkfQ8sSAAAS4QIC6UUTXKSR5pzELklZGuHj9GpN9E+VgUhhB9TVADAMfVOBkDQGACZETXSeWWb6VwtRuAeF3lQKgHhsBgDIM-PQHgpTcAyFQNwXR6iXOuQfGi4gNncC2TsqgZAVALJgHoVQwcpCSj0JAI0lzDhjC8JCG5WZ1ySiBvch5yVNnbPgLs95picTfIYL8-5gLgWgvBVQLMkYJSwpXGtdyNS1qzNmJSv5XNCLA0BhABiRx4DgnfHCzg7xXZLPZeIORPTTyctqJ47RBQiglDZTy7MFA+UyV6dgaZMAWkfGjK4QEltFyUpCBoFijgzoBDWUiYZmYMYriNcqAYmx-zCDxlIeQMZeBcwmSAGQ41JoIhaZas6rZbU0DNXyDwxj4JOvQASeCcIADUyUo2RrJVAHwka3AbV0tkBUdJXDygEBGqNWbY3xooImv1FIIxgEqM5IG3KHkytksW0tLl540NhAakI6kQAEBnpQIOOoKDaB2ILCUJbsBltyKwtoXae12qanzNq2oawxnbegnQshRYiSbeIfIEryyFqRFlVKXT5GuB3VITROZUAcRxFKEgNhqASPXSALdIQJDKGebka1HDn0MHQPKrqFB1yyAAjNe+uRVZPvOR+yoAN6q+vaSB3IthUKyFfTBhgcGGCYmqBgBwDEADErgaAodkMB99+GoMGs6uiGazzKiPsNG5V4NHsjqHha0gq97r3fmhLeVaJqQiJg0A07sLSlDfg6SxPd-K8RuMUkJey35RnYHGYYlsqoFW6XmYs0QIAEWvP2Yc45pyIDnLILcsYxn6g6QNTS3c3B6UuSZYcFlG7MyCu4BWmiVbenOeFdQ1whRiisVXZwHM7nTxfoDEq12Kr3BWw1QFisFAdWFC1PqmirHuN8i3RaqAVrgA2onQ6tNzr74TUbDQD1WWvVyh9VugNobU3BsDam8zvoU1d3TWGu934a2Drra510wW1FkAHUO+tsYby6RbW2ztnapDdtyHarrw2R3Ahm+OzKnop2ThndKOdna8CLuXbpW934t2HrE7K08h7j3IhQGemAF6r20Di6WDrLDqOgcQ++z9EHeA-qkH+mgAG62EdA19rqJHfRvdg-Bj7oH8NvAw9h3D+HgdQ9Q+D10ZGpAUdjNgajEoXiZUzoxjZzGerIOVGlzgnGgJq1blQZWzB6ea0YGUEAbRjRwEQAAWTHkHdEaA71AA)
 
 We recommend the usage of media fixed heights in hero slideshows to keep always the content in the same vertical position across the slides.
 
-#### Content behaviour
+#### Content behavior
 
 In mobile devices, the content inside a slideshow will behave as space-between in the vertical axis, placing the actions always at the bottom of the container no matter the height of the latter.
 
@@ -154,17 +128,14 @@ Do not abuse and take care making Slots. They are areas that are the responsibil
 
 #### Heading hierarchy
 
-The heading hierarchy can adopt any level between h1 and h6. By default, it is an h1.  
-The pretitle's hierarchy is also adjustable; by default, it is a span.
+The heading hierarchy can adopt any level between **h1** and **h6**. By default, it is an **h1**.\
+The pretitle's hierarchy is also adjustable; by default, it is a **span**.
 
 If you change the default levels, keep the following in mind:
 
--   If there is only one heading, it will be read first.
-    
--   If both pretitle and title are headings, the heading with the highest hierarchy will be read first.
-    
--   Pretitle and title cannot share the same heading level.
-    
+- If there is only one heading, it will be read first.
+- If both pretitle and title are headings, the heading with the highest hierarchy will be read first.
+- Pretitle and title cannot share the same heading level.
 
 #### Accessibility label
 
@@ -172,30 +143,25 @@ An accessibility label can be assigned to each of the Hero’s actions to provid
 
 #### Images and videos
 
-Images
+**Images**
 
 If the Hero includes an image:
 
--   Ensure you provide a descriptive alt text explaining the content and purpose of the image.
-    
+- Ensure you provide a descriptive **alt text** explaining the content and purpose of the image.
 
-If the image is used as a background:
+If the image is used as a **background**:
 
--   It will be considered decorative and will be ignored by screen readers.
-    
+- It will be considered decorative and will be ignored by screen readers.
 
-Videos
+**Videos**
 
 If the Hero includes a video:
 
--   If the duration exceeds 5 seconds, accessible playback controls (play, pause, volume, etc.) must be provided so that users can stop or control the playback.
-    
--   Subtitles: Ensure accurate subtitles are available if the video contains audio.
-    
--   Avoid distractions: Consider pausing the video automatically if the user scrolls out of the visible Hero area.
-    
+- If the duration exceeds **5 seconds**, accessible playback controls (play, pause, volume, etc.) must be provided so that users can stop or control the playback.
+- **Subtitles:** Ensure accurate subtitles are available if the video contains audio.
+- **Avoid distractions:** Consider pausing the video automatically if the user scrolls out of the visible Hero area.
 
-For more information on how to make images and videos accessible, refer to the Accessibility (meter link) section in Fundamentals, Customization, and Primitives.
+For more information on how to make images and videos accessible, refer to the **Accessibility (meter link)** section in *Fundamentals*, Customization, and Primitives.
 
 #### Text limitation
 
@@ -212,9 +178,3 @@ Since this involves custom content, there is a risk of compromising accessibilit
 ### Additional info
 
 [Embedded content](https://mistica-web.vercel.app/playroom-desktop/preview/#?code=N4Igxg9gJgpiBcIA8AFATjAbgSxgdwBUIIAbAZwAIALbWCgMwjTBgBEYyBrAFwgAcKAegB8AHQB2SKNkwUy3AJ4kYAXmDAKeWtyrwKAdgCcABgA0FCJhhp6JCHj2iQNKLHFOKAX09jxFCkgAwgCGaBAArmQwJBL+-lo6AELhJMrcZLFx2NwwALZkKNYowQDmquoUuRAARtjKegDMXp6Z-tl5ZGoAgmhowQoAdPRhuQAUGsriJTqNXuajAPrmtAAeAJQUKsIUo61xSKzB3MEhaFB7cRTc2cpqF5cUANpOALIAt-LYYMEUgRC5uXC4myCic5icf3E3DQ2Gq4RyVwgFHen2+YIoTgASjA+ExuBQfskSk4ALqPVYk+7+Fp+B7+WBkMAwvjXCDiO60un+Z6crn+JwAKQg2D8Ly+YTIEHo+JR12+FAIMGC+QJ4igFDAVCOFGkGDA3BICk02SoFEiYKpDycXVcFBK4Vo0RFHAsaA1-1x4hgUMovGRHzlwQtvL5TgAkvQKAoIgwRergn5rGE0OYMLi0PjsoiKNhcnwwlYrlQYHIFPI8sG+f4yRTLTS+cEyFFuByqwEw7lSjBLZctFAdGoAKwANnrbYodmC0imADFgqlqsEwJw1PR51Ex22yMxW+PuT2uU4qNxuHwyPBBII+ngBiUTeE4VFmGyclCBpBcoJFcpGMDvoJcmwVFggAWgZbASnEQR8xgED82gcJ9WwNlBFve9qivDgImYDhBESGdBA-QFgUUAYyEwYkQFMA86SPE8zwvK9ghvO8dAfSJrEgKFvW4d9-i-aIYF-L5ggAoDAzAjgIKgmC4LCKBENZKC0LYjCMElcIcLIPCCK46FYXhGAyIoys9ziOjT3PS9rxUqh2KfPSeL4z9vyEtkRLE4DJLIaToIwOSEKQlDbIfTCNK0nTBDhEpjMo6iQyrGsoBWSkErpTcuREOtLThE82QAGRFFdgAPJBkjy8RCvETgaIoL1CGCao1GhcIYAyvkyE7VJaqoDB6F3PceTM8znHoqzBByZUyAGQCmQgSVpWcwQSAmpVPwARkMABSBopwAJhgBph2MfRggaA6wAAFnW9bqgADmqehLsMPanoaMAoGMegYGMMAtsu4wdAwKcBmOMBMD2wi2SsNAyCOZDxDIAB+EownCPgwygFQYD24dB2+wxDBAl7DHoEDLsHKB1pAu71sHS6QOHQnh2e4d9Eu4IAYAMlfBNuExlRDHZy7juMWCGh+hnnoOkDF2Cam9sHGAwD2imwGHeh1uMUzhoshjL2qPo1TXfUmEGHIf3c74lqgCAwHCXIeMEda7pFgBiKGoRhXKYEEKh7BA3gQL073DJ1sy9fG1i7OqJbXOE-9AK88DIMEICyFa7T6sI-35u7KjaurclktSvd2oeXw92AZ4QECLV8QSU1zSojEQGxKdKiYfPwTbnE8VJYuUvLy4kDw+FeEqorK65cust5NY1jHOfR+kTBfCokAdDyOBEHjq3ghATwgA)
-
-[ComponentsHeader](/d/iSp7b1DkYygv/n-a#/components/header)
-
-* * *
-
-[ComponentsInput fields](/d/iSp7b1DkYygv/n-a#/components/input-fields)

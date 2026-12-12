@@ -5,11 +5,7 @@ source: https://brandfactory.telefonica.com/d/iSp7b1DkYygv/n-a#/components/tag
 
 # Tag
 
-# Tag
-
 Tags are compact elements with color codes to manage states.
-
-### Interactive demo
 
 [Embedded content](https://mistica-web.vercel.app/playroom/preview/#?code=N4Igxg9gJgpiBcIA8AFATjAbgSxgdwBUIIAbAZwAIyALCPAIQjVjQoHoA+AHQDskpsmXhSoAXAJ4kYAXmDBhIigCMAhmADWAczQQArjyjwKkEkzIA6VRu16DAGgUilTFgBkYAM1FGuIAIwADgAeVKTYUL4OPIrKLjBoAMKkTEYmZuYCOCxRjhQBEGTYotgQPD4gHthBMBEgUTFo2JrU3hQADPWKeOGi1OUATG39wZG51DBNLeV+bW2Y1KPRFAC+y7zcS0iMIQEqUAI8mgAasn4AbMt5eweaAJqnFxsxSADKomrqVLtgMsAAzP1lk8YhRXu8NF81L9zkDcs8XjApGBRHCQR5dCQSAB1HoLJYgxQ8FQAWxkvg8aF0RTIvlRMRIKiUiOkvgAaipGioeKIKHpRIVYLT8QSKJgVCRdL9NDBRG8VKIYAAKXxizncgDyun54RgkQovlgHhUGJRIAAlGthQTSglqFzpeyJb9FWKnWaKNIOFQZXKFcqQKrsFzRJrtYK6qLxZKLXTFBAAsVSmRZABtWMxYCRp3lQ3GkimuwUBVBVq+AAinjzppWnRFikzrsl5SUaC5tULxdLIHorYMvhr6frWab+pA4oVaCJxUwuojnfKAEF8-Ep4JZwOrSKG1GYOUeDBNPK13r56OAHIHo8z-vLWt1ijb7Oj0kCFQnmAl8oAWRqQZvd4JABdS0604WNXkRGBkUHdFMRxKBekHIlSRZEBnCCIV7woBkmRIVCCHEfJTE0cRMPvRspR9d4-V8MhqNnd0AH5GNHNRp1nED7xtO1DhgR1JVkMgqPlJVaPo3wY03GJ40THhk2ANMpJBR8R18NjjznD8uwXZENI3LCRBU3dRwCHRiQgd9P1HdAIHM-9B0M4djN8bAeA8CzNKs3wAEk3I8-SDKM8pXPU69PK7XzQvXW8HIfJzyjIXQwB+MgaXC8oXiSlK0oCrCgtHPAOR4VzNEsrssSKkr7KUjN4tHeIdDQMrygAUTQRrqqw4DYzApSkFtKD1HQwcwHGDQalkaVZXo-0yGJcUSD1I1yBgChmIofRDVcmpJKw7j7V+ITppE2b5sxCTOLrZCyRAOaFrIglgTrF4zsWvq2AGjR0KekF+rGoaIAwmrjH+ibgCm31RJAbBIB4JbxSE3auJ4W0DsE4SaOh2GLqQkkbph0oHpBH6CW87H3s+gGghJxQ-sG4bgdGwawYhmbfFUKBpXhla1pYzbPG2qAkbrfbePR47MY5rnzUukVrtQqXZ1jGmYnoPYuYp-7vtjcGMahxXucRj1pGkItKVWljlWBsEPkhH4HlhYGRCQXyFWlNAADFcBICIncUAQyEZKQoFkABqVmTt8HhSjPXRSUaMBDZgYWDNg7FcVikR5d8AJaH3ImsJw5lfAXcz9FNTOKHmoJ3EOXpUP6Av71zE1+MoiWoZJWxTSYljfAAVl8WW9pRniHR3cXIf9Lvy5xv3eoM0FKYZxeRCZ8aQ91jv-WjnhY-jmGk950ckG4GXK9F6VJ7ZkBd-3+JD-Pv2s7x1C77jh-E5AWKVZFM9SgALQ8A-gnWKSAPpa0Br-Z2bA5QaF-u6Iw-NKj7igMPUEsDwTqB+uAuB2CFDgO2BscBmRiGZAUHRSQvx5DCisFoHQm0jCKkVO6T0D5URkG6KIUaFBFQR0xoGYMoYBQMXdDQusYAVBCVHC3fMvh4CDgwKIXQk5jDJDQBYOhNhNoAG5YySOkezXstQFHAyUSo6IaQNGWA+NogwPY2x6KUgY1aallyTivLOUxWFzGqKsZo2xDCDBLgnKuGcTiJFSNcbfS87F5GKJlBYtRphrFaKCVAC8h52IRJFC458v43wIASco1RvgVEkEVC0UQAQyDwDYGwAIMNErEnMLnCAogChsBmP0AALF0oYPT3T9zaAAUgoMMsZ0cAEYACDAeUvgckxFlssM0LC7zjEmF2SRJAwCKhmHMagFAAHjIAJzBDNIsGI3QEJ9FHNs3Z+yxnHMGMMIIFy6i5ADgEBk4hygeCkBhD5wpxRNB4N5BUxJal3JgNyeIlzFAACtdB0WwB4cQSRYXcnKD8WFTUgUiFWOsAhvkSDbTtjdDkthag4IIOMUk7I1Q8kEdySaet-TMpDFqERF0aZIAICoUqSk7qYlZdvWir0k4pxiBIWZoqp5iREhJCgAAfZVrFdJhXQSIMmpQw78KhgTOG5o1oUB1TwOUntsCYhqBQJBBgBaoK1codWvxBz6v9Abc0sUWLuqjjHEBj8LnPxNaIc2lcjC+rHGXbkeoB4SVinaraqDYzoN-vyzQ2FGSIlROA9NOC2C0pgPSjkQZuTAnASS7axC2CkN4HUEAvQi1wEQF+CAOA6IchAMsIAA)
 
@@ -21,27 +17,20 @@ Try to use short labels for easy scanning of the various tag states. In addition
 
 The categorization is established as follows:
 
--   Active  
-    Use brand color, for this reason is the best choice to use this component for neutral cases. Also used to set in progress states.
-    
--   Inactive  
-    Commonly used for showing deleted, inactive or closed cases.
-    
--   Promo  
-    Exclusively to highlight promotional content
-    
--   Info  
-    For informative content
-    
--   Success  
-    Commonly used for success and completed states
-    
--   Warning  
-    Commonly used for showing alert state or pending processes
-    
--   Error  
-    Commonly used for error, danger, or emergency cases where the user needs to make an important action
-    
+- **Active**\
+  Use brand color, for this reason is the best choice to use this component for neutral cases. Also used to set in progress states.
+- **Inactive**\
+  Commonly used for showing deleted, inactive or closed cases.
+- **Promo**\
+  Exclusively to highlight promotional content
+- **Info**\
+  For informative content
+- **Success**\
+  Commonly used for success and completed states
+- **Warning**\
+  Commonly used for showing alert state or pending processes
+- **Error**\
+  Commonly used for error, danger, or emergency cases where the user needs to make an important action
 
 [Embedded content](https://mistica-web.vercel.app/playroom/preview/#?code=N4Igxg9gJgpiBcIA8AFATjAbgSxgdwBUIIAbAZwAIAzEiAQwBdsA7AcwoAcIzsmJmAvAB0QAIwgMGEALYBaNNlYALBiIoB6AHxDmSAIIlFzCgA9h4GMwYw0agJ7mwl67ZAUlMRSvMBGAAx+mEoi2sYUSACSzIbMMBRkHHROAsA+AGwAvqEUOeEEdOwMdhww5klMmDAhAGIArjz8FADUSOr5rKE6uXkFFEUl5hxoMhBqEZCCwOP8APJUVDYoNk5W1dgkJDBQWV3dFABMAKwApBQQ8za7Oa3t2blI7X3FpSIsVKMgd90AcvhkV+E2gUvj1Cs9zGRamAnGR-m5ppMEQBhDxgADWACUYKxaiQ6GgdmFugARGCGSoYKAAm7A6mPfovEB4fHMFisNSiOhQVilYAAZkJewoS2YUDZ1KBHTpvQZ5hsw1cmiR+KgFAwVHqWxpUqJoKeA1ezHK2EqYwmKQR1VIsDQaw2W0Fez0aDAShNWwlt12rSiMRgoVaBiMoRAABoQAwPNI4IgALIQHBkBj4kAZIA)
 
@@ -64,9 +53,3 @@ Be careful when generating tags with custom colors because this is an open door 
 ### Additional info
 
 [Embedded content](https://mistica-web.vercel.app/playroom-desktop/preview/#?code=N4Igxg9gJgpiBcIA8AFATjAbgSxgdwBUIIAbAZwAIALbWCgMwjTBgBEYyBrAFwgAcKAegB8AHQB2SKNkwUy3AJ4kYAXmDAKeWtyrwKAdgCcABgA0FCJhhp6JCHj2iQNKLHFOKAX09jxFCkgAwgCGaBAArmQwJBL+-lo6AELhJMrcZLFx2NwwALZkKNYowQDmquoUuRAARtjKegDMXp6Z-tl5ZGoAgmhowQoAdPRhuQAUGsriJTqNXuajAPrmtAAeAJQUKsIUo61xSKzB3MEhaFB7cRTc2cpqF5cUANpOALIAt-LYYMEUgRC5uXC4myCic5icf3E3DQ2Gq4RyVwgFHen2+YIoTgASjA+ExuBQfskSk4ALqPVYk+7+Fp+B7+WBkMAwvjXCDiO60un+Z6crn+JwAKQg2D8Ly+YTIEHo+JR12+FAIMGC+QJ4igFDAVCOFGkGDA3BICk02SoFEiYKpDycXVcFBK4Vo0RFHAsaA1-1x4hgUMovGRHzlwQtvL5TgAkvQKAoIgwRergn5rGE0OYMLi0PjsoiKNhcnwwlYrlQYHIFPI8sG+f4yRTLTS+cEyFFuByqwEw7lSjBLZctFAdGoAKwANnrbYodmC0imADFgqlqsEwJw1PR51Ex22yMxW+PuT2uU4qNxuHwyPBBII+ngBiUTeE4VFmGyclCBpBcoJFcpGMDvoJcmwVFggAWgZbASnEQR8xgED82gcJ9WwNlBFve9qivDgImYDhBESGdBA-QFgUUAYyEwYkQFMA86SPE8zwvK9ghvO8dAfSJrEgKFvW4d9-i-aIYF-L5ggAoDAzAjgIKgmC4LCKBENZKC0LYjCMElcIcLIPCCK46FYXhGAyIoys9ziOjT3PS9rxUqh2KfPSeL4z9vyEtkRLE4DJLIaToIwOSEKQlDbIfTCNK0nTBDhEpjMo6iQyrGsoBWSkErpTcuREOtLThE82QAGRFFdgAPJBkjy8RCvETgaIoL1CGCao1GhcIYAyvkyE7VJaqoDB6F3PceTM8znHoqzBByZUyAGQCmQgSVpWcwQSAmpVPwARkMABSBopwAJhgBph2MfRggaA6wAAFnW9bqgADmqehLsMPanoaMAoGMegYGMMAtsu4wdAwKcBmOMBMD2wi2SsNAyCOZDxDIAB+EownCPgwygFQYD24dB2+wxDBAl7DHoEDLsHKB1pAu71sHS6QOHQnh2e4d9Eu4IAYAMlfBNuExlRDHZy7juMWCGh+hnnoOkDF2Cam9sHGAwD2imwGHeh1uMUzhoshjL2qPo1TXfUmEGHIf3c74lqgCAwHCXIeMEda7pFgBiKGoRhXKYEEKh7BA3gQL073DJ1sy9fG1i7OqJbXOE-9AK88DIMEICyFa7T6sI-35u7KjaurclktSvd2oeXw92AZ4QECLV8QSU1zSojEQGxKdKiYfPwTbnE8VJYuUvLy4kDw+FeEqorK65cust5NY1jHOfR+kTBfCokAdDyOBEHjq3ghATwgA)
-
-[ComponentsTab bars](/d/iSp7b1DkYygv/n-a#/components/tab-bars)
-
-* * *
-
-[ComponentsTextLink](/d/iSp7b1DkYygv/n-a#/components/textlink)

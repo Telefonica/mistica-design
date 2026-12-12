@@ -5,8 +5,6 @@ source: https://brandfactory.telefonica.com/d/iSp7b1DkYygv/n-a#/components/progr
 
 # Progress bar
 
-# Progress bar
-
 Provide feedback about progress of a task or process.
 
 ## Determinated
@@ -17,21 +15,15 @@ Provide feedback about progress of a task or process.
 
 The progress bar can be used in different contexts:
 
--   To display the progress status where uploading or downloading information is known.
-    
--   As a Stepper, where the number of steps can change during the flow (indeterminate stepper).
-    
+- To display the progress status where uploading or downloading information is known.
+- As a Stepper, where the number of steps can change during the flow (indeterminate stepper).
 
 Some cases where the progress bar is best avoided:
 
--   In an upload where the percentage or estimated time until completion is not known. In this case, it is best to use a [Spinner](/r/YduaIhOs9nb_ZO-Ai76d3vcyebMDQUMGB_qSh_vGOCw).
-    
--   To represent data or a progress within a determined range, use the [meter](/r/a_LADcv77_PfOmPKusfJvogB1KiyyjS6ZVaSuuibuo4) instead.
-    
--   For the pre-loading of a module. Skeletons are used for these cases (to be added to Mística).
-    
--   As an interactive element. In this case, it is best to use a Slider (to be added to Mística).
-    
+- In an upload where the percentage or estimated time until completion is not known. In this case, it is best to use a [Spinner](/r/YduaIhOs9nb_ZO-Ai76d3vcyebMDQUMGB_qSh_vGOCw).
+- To represent data or a progress within a determined range, use the [meter](/r/a_LADcv77_PfOmPKusfJvogB1KiyyjS6ZVaSuuibuo4) instead.
+- For the pre-loading of a module. Skeletons are used for these cases (to be added to Mística).
+- As an interactive element. In this case, it is best to use a Slider (to be added to Mística).
 
 [Embedded content](https://mistica-web.vercel.app/playroom/preview/#?code=N4Igxg9gJgpiBcIA8AFATjAbgSxgdwBUIIAbAZwAIAzEiAQwBdsA7AcwoAcIzsmJmAvAB0QAIwgMGEALYBaNNlYALBiIoB6AHxDmSKNkw6KFMgwCeJGAODAjxivrIcSdM-AoiaMAB4iANHbGdCSKzACSDDDSZO4iYDDMkWj+gRQAVgCupthUZgDC-JGJseAJSSnM9hRKMIoqJWDBYAAUAIwADO2YSgCUFVWsdBzuAEwALAGVFAC+0zraU0gAQhDeFHjYUAxK1gDMY7vTC1VIACKMdHl0aFCpxkwMlsIgALKFSiRmFFl0rDAidwcMDIYAUHD4ghEADkfAwKGBsGBLBQWBQAJwOVxkAFTKp0MhkGAMayA4xIPLYNBImAUUR0MAAa1YaAgGWYUAKtDQ1kgXLIADpRGg6OyADIQPDTEzYABeVmAY3aR1J9iQYUg4USMDQzCJACUYKwMi40PDSBBucBeRaBUKRVApVoVUh1BSqZZjlUZoCyLRibZcV7lqtOHQoPo2EQONZWgA2ZWBr0UJAAZQY9IZJg49PlcYTSaTauYIV1WZzz1ERLwMASamCoQiUTIFfxMBL-xAnoLQYIsIArJpdgB2Px9igAcSWLt73gYA5VhZnDBGZq5PPNaAFkVnKZgGqg1zMRwgVAoffaE6n6iXIy73eT6jCxZYMDv3dQLOZwLIS2unE-GAEig2rxIk1hDn2jpvkG6hphm0FkuoKzeNBcyBk6ixIasnrBmsGxbDswCtOe+aquc6ZXDcPqylYIhkMwQw4kmDxPCIbyJB8Xw-H8TFemQGSiCxtEgBiB5mNiIA+n6JKJqqyGhuGLCsFGMbxghqpwYyZbxNYAAcpH3smS4DsOo6XtO-bqSc6AQF+BK-qaGCYNqhL-rZgFkMBVJlOBkEaFZD6aQy6kushqGpBhiFhToLr6JgCwgH4IDbFEcCIG8OCmNcIDTEAA)
 
@@ -43,12 +35,10 @@ Stepped progress bars help the users to track the progress through a set of pred
 
 ### Usage
 
-The progress bar stepped can be used in different contexts:
+The progress bar  stepped can be used in different contexts:
 
--   To display the progress status where a list of clear milestones is present.
-    
--   As a simplified Stepper, where the number of steps is determinate.
-    
+- To display the progress status where a list of clear milestones is present.
+- As a simplified Stepper, where the number of steps is determinate.
 
 ## Dynamic color
 
@@ -60,14 +50,12 @@ You can control the color of the progress bar, this is an example of how can you
 
 #### Accessibility label
 
-By default, the Progress Bar includes an accessibility label that describes its current state. For example: "Step 5 of 10," or "Loading, 35% complete."
+By default, the Progress Bar includes an accessibility label that describes its current state. For example: *"Step 5 of 10,"* or *"Loading, 35% complete."*
 
 Accessibility tip
 
--   Whenever possible, provide clearer context about the ongoing process. For instance: "Loading images, 10% complete," or "Order in warehouse, step 2 of 5." This helps users understand what specific tasks are being performed.
-    
--   Avoid using vague or non-descriptive accessibility labels like "Loading."
-    
+- Whenever possible, provide clearer context about the ongoing process. For instance: *"Loading images, 10% complete,"* or *"Order in warehouse, step 2 of 5."* This helps users understand what specific tasks are being performed.
+- Avoid using vague or non-descriptive accessibility labels like *"Loading."*
 
 #### Hide to screen readers
 
@@ -86,9 +74,3 @@ For example, if the Progress Bar represents the download of a file, you can prov
 ### Additional info
 
 [Embedded content](https://mistica-web.vercel.app/playroom-desktop/preview/#?code=N4Igxg9gJgpiBcIA8AFATjAbgSxgdwBUIIAbAZwAIALbWCgMwjTBgBEYyBrAFwgAcKAegB8AHQB2SKNkwUy3AJ4kYAXmDAKeWtyrwKAdgCcABgA0FCJhhp6JCHj2iQNKLHFOKAX09jxFCkgAwgCGaBAArmQwJBL+-lo6AELhJMrcZLFx2NwwALZkKNYowQDmquoUuRAARtjKegDMXp6Z-tl5ZGoAgmhowQoAdPRhuQAUGsriJTqNXuajAPrmtAAeAJQUKsIUo61xSKzB3MEhaFB7cRTc2cpqF5cUANpOALIAt-LYYMEUgRC5uXC4myCic5icf3E3DQ2Gq4RyVwgFHen2+YIoTgASjA+ExuBQfskSk4ALqPVYk+7+Fp+B7+WBkMAwvjXCDiO60un+Z6crn+JwAKQg2D8Ly+YTIEHo+JR12+FAIMGC+QJ4igFDAVCOFGkGDA3BICk02SoFEiYKpDycXVcFBK4Vo0RFHAsaA1-1x4hgUMovGRHzlwQtvL5TgAkvQKAoIgwRergn5rGE0OYMLi0PjsoiKNhcnwwlYrlQYHIFPI8sG+f4yRTLTS+cEyFFuByqwEw7lSjBLZctFAdGoAKwANnrbYodmC0imADFgqlqsEwJw1PR51Ex22yMxW+PuT2uU4qNxuHwyPBBII+ngBiUTeE4VFmGyclCBpBcoJFcpGMDvoJcmwVFggAWgZbASnEQR8xgED82gcJ9WwNlBFve9qivDgImYDhBESGdBA-QFgUUAYyEwYkQFMA86SPE8zwvK9ghvO8dAfSJrEgKFvW4d9-i-aIYF-L5ggAoDAzAjgIKgmC4LCKBENZKC0LYjCMElcIcLIPCCK46FYXhGAyIoys9ziOjT3PS9rxUqh2KfPSeL4z9vyEtkRLE4DJLIaToIwOSEKQlDbIfTCNK0nTBDhEpjMo6iQyrGsoBWSkErpTcuREOtLThE82QAGRFFdgAPJBkjy8RCvETgaIoL1CGCao1GhcIYAyvkyE7VJaqoDB6F3PceTM8znHoqzBByZUyAGQCmQgSVpWcwQSAmpVPwARkMABSBopwAJhgBph2MfRggaA6wAAFnW9bqgADmqehLsMPanoaMAoGMegYGMMAtsu4wdAwKcBmOMBMD2wi2SsNAyCOZDxDIAB+EownCPgwygFQYD24dB2+wxDBAl7DHoEDLsHKB1pAu71sHS6QOHQnh2e4d9Eu4IAYAMlfBNuExlRDHZy7juMWCGh+hnnoOkDF2Cam9sHGAwD2imwGHeh1uMUzhoshjL2qPo1TXfUmEGHIf3c74lqgCAwHCXIeMEda7pFgBiKGoRhXKYEEKh7BA3gQL073DJ1sy9fG1i7OqJbXOE-9AK88DIMEICyFa7T6sI-35u7KjaurclktSvd2oeXw92AZ4QECLV8QSU1zSojEQGxKdKiYfPwTbnE8VJYuUvLy4kDw+FeEqorK65cust5NY1jHOfR+kTBfCokAdDyOBEHjq3ghATwgA)
-
-[ComponentsPopover](/d/iSp7b1DkYygv/n-a#/components/popover)
-
-* * *
-
-[ComponentsRadio button](/d/iSp7b1DkYygv/n-a#/components/radio-button)

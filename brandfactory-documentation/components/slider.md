@@ -5,11 +5,24 @@ source: https://brandfactory.telefonica.com/d/iSp7b1DkYygv/n-a#/components/slide
 
 # Slider
 
-# Slider
-
 Allows users to choose a value by sliding a control horizontally
 
 [Embedded content](https://mistica-web.vercel.app/playroom/preview/#?code=N4Igxg9gJgpiBcIA8AFATjAbgSxgdwBUIIAbAZwAIB6APgB0A7JKbTRiisgFwE8SYAvMGDsOFAEYBDMAGsA5mggBXBlHgVIJCGjIA6KbIXLVAYQgMuk7AxhoANKI7jtsNABkYAMy7q6IAIwADgAenKTYUH4ODGISLrZmWmjqmtp6LDiu0Y4UgRBk2FzY5r4gntjBMJEg0bFo2HIAFj4UAAy1YngRXI2lAEytfSFROY0wDc2l-q2tmI0jMRQAvkuM9ItIAEIQoYGSUCwMcgAaQv4AbEu5+4dyAJpnl+uxzKycvPxCwBRjEy1+YEkJDAAApprNGhQALQUACc5xCAEo-Msls9YhQkABlSyyTh7MCCPziGBcPAwGAMPzojGYnHSGT46SCYAXNE5WnYmD8MBcDm0iieJQkEgAdW680WArEDEkAFsiWU0EpCmQ-PzaSRJCSSAI-AA1ST1SQWCjKLgFWDqqXSiiYIFKFlyUn0rgwEF+e3GiwAeSUFoiMCiFD8sE8kmFfJAiNWNul5hMjRNzsNJEdQhB9rTMERFAENE4Lssbo9IC92BNXD9AatNTtDpzsdtYgggSK5jIQgA2hqBd8s47SmGIyQo3YKG7gv8QAARLwjqPLDrNjj9hulcRoE3VceT6ebLeqFFLZcrtfZ0pAt1oWVFTBBut70oAQVHtlvrAfS97tPPg5DIA2HIkh3g+u4wFOpQAHIwMBoHHqezZ-jApQKiwkjBk+AEALJVBWCE-mIAC6Ta2rQjCEUgACSFiwbYABiuAkJEcYCkKIrilAPSERwsoKnqIBytYqaOtaK4UFqOoCdh1i6BQIkPjxFDDpGClCM6XCuu6fhCQwCl+LmAD8hkAa0fikc2CZJkcMBqcAZBFiB2mCcJDYGRZArkaxLw0W6zpoIx3IseJ7FihKSl8YqcqSME+kgEpknctJMVyXFSkqaOdkaVppbRbFbnRhQxkAeC5lKVZya2Q2QgOZpxbOXlcUxoRXnNtRtH+YFzFKaFnHcd5GKRQJ3AwIEarxQNsSJbqfg4qN43pfOqnVcA2X1aWI1jQZRUmX4-hlZNLYMImlV2bVOV+Jt43NYdXmUYmMCyM4wRKWAYyyFU6mOSWfhcMQo7YIEmHKo25XHdZzo1d9zl-aQRRA9GHnSkNfgkNYMhibaNK2kQcOA5RVAPU9OzYy8VD0rIpOYuTuIyNjSBUBk6IM9swTrAzTOMK8bCLNwfAsiINoGPIigqGoFAgiCub5hQgu0mQXRcG9EtrU5pblpW1aWg+iK5nLAqAg5AEZVG8CERgXBKDeGikGk+gMkYYsANy9obMAAZu25+Gbh0W1bMSpDo9uGKLqgHtuLsDW7AFXu+IGft75ukv7NtJHowuO6or7Xh+96R9K0d+EB8f3onvvJ9bgfpw7odQDBcGfvnBuSEbOl4RhCBJ5b1t+FbJAgs0XBjfAVBUIE2BgGQShyrogSNBAf1kFQ0x9AALMvgyr7mACsrQAKQULvB8MBAUIYIEMAgX4TexB5SyIlLp4sGQgRajwpSePwL01DkXRcb0AFATAjBDMA+MIBhDGCMiH+NpfhNGnEA0E4I5jQkPgAdiRAsWIQIGgMCom6OUZBSiElomgLBYgABWShuDYE8DwMwtELDEMpNechKw1iiCQAQMYCpDTei4PWfhX06pq09EaCsvp-Ta3cvTVmFA-49CEAAZhmOyVi2I0auF7LDAGgRhEXRADo+GwNHQ3WlDIGAPAhAAAMAAkq1oa5VctmYMrQYwUHsarH6h0dIxTiohDEZkBruM8Y4y6botp1jcVcUJIifogBNv4toMZrFIzEIklaXjnIZJcVEsxApdJCAANRZKcXpAq45om9jysU0pvj8q5PHOCfJ8sIm1LCSAK6wZ-AtLEK1MQLMSacKoNwmAvDxGVnZozVg6waiGJ4XARA2EIA4G4EaAA+jBPAIAlhAA)
+
+## Anatomy
+
+The basic structure of the slider consists of:
+
+- A track that displays the selected amount and the remaining amount with a color difference.
+- A handle that allows the user to interact with the component by sliding it left or right.
+
+Our slider also provides the option of using a tooltip to display information about the slider value.
+
+Alternatively, you can also retrieve the slider value and use it in text outside of the component.
+
+**Embed**
+
+![](https://brandfactory.telefonica.com/api/file-icon/file-.svg?mod=v1/contain=640x640)
 
 ## Custom values
 
@@ -27,21 +40,13 @@ If no accessibility label is provided, the component will default to being annou
 
 #### Accessibility tip
 
-Slider with interger field
+Slider with integer field
 
 It is a good accessibility practice to display the integer field when a slider represents a wide range of values (e.g., from 0 to 100). This allows users to input a specific value by typing.
 
 Example:
 
--   Accessibility label provided: Number of items slider
-    
--   With Integer Field: The user can either drag the slider or type a value directly, such as entering "45" for precise selection.
-    
+- **Accessibility label provided:** *Number of items slider*
+- **With Integer Field:** The user can either drag the slider or type a value directly, such as entering "45" for precise selection.
 
 [Embedded content](https://mistica-web.vercel.app/playroom/preview/#?code=N4Igxg9gJgpiBcIA8AFATjAbgSxgdwBUIIAbAZwAIAzEiAQwBdsA7AcwoAcIzsmJmAvAB0QAIwgMGEALYBaNNlYALBiIoB6AHxDmOpFGyYdFCmQYBPEjAHBgxkxQNkOJOufgURNGAA8RAGnsTPGwoBiUPEQBGAAYYgFIAoIolGEUVSPA6EjAACliYzCUASiTmBwpsxWYASQYYaTJMsBhmerQyioArAFczbCpzAGF+erbm1vbOigBfGZ1tcookAGUGOjAAa1MODetgKIA2GcWKpAJfBgBmClDhEDISUJg0ABk6URgSEU0AOR7pJ80BQIFRbvVGkh1BcfNdTg59IZkiYzJZ9nYlhVgqFwpkACxxDh+ECBTFYpwuNyZbzE0lYhxVVi1CFNTzgSYvab01h0DgeI50rFzZLws4GTCmCxWGzACghMIRNkFRIgWYnZEIlZPWAdMn0ugKOiyVyfEhWKCicz3R7PN4fL4iDUVfhDJR0NgwABq2R6+1ymB9MGKFAEmlMMAYa0YMFyIhtOu9JF9AQoAaTQfmeqxad9NlYEaj9VjD21L0TyZAwYA-FWKDEZhp1BQAKpkGCOGBUOg9EgMVOB25gnrMWBUFgwKBOhzMOjSaxx0sdEBTkxSUhMDhTrQaqHi0UI8WStEyuU4xXRAAcMSJajm+7ONTaMHzaAAYrgSJOsxUqD2SAB1M8VwoGc53uHMYEdb8HBNL57n+QEXhBMFeAaMgoPpZ1mFdd183LP0IODUNgJRAt1iLBdbXwlNdjQNtHwYf1A38ChYmDAAfdi61KaCTAbdQmwAUWYMgegwECARebAwElaNgIgmxcnzSNyJjSiE0DERq1rGJigAOikNYFDYXJin4pt0AgHBYA7Lsez7CCt3vZZ1D3ZJd0MeEoSjLZFg8zBFh0EkQHCBo4EQABZKzsDMA0QBmIA)
-
-[ComponentsSkip link](/d/iSp7b1DkYygv/n-a#/components/skip-link)
-
-* * *
-
-[ComponentsSnackbar](/d/iSp7b1DkYygv/n-a#/components/snackbar)

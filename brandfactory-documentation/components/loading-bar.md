@@ -5,27 +5,24 @@ source: https://brandfactory.telefonica.com/d/iSp7b1DkYygv/n-a#/components/loadi
 
 # Loading bar
 
-# Loading bar
-
 Show users when a background loading is running.
+
+**Personal note**
+(no readable text)
 
 [Embedded content](https://mistica-web.vercel.app/playroom/preview/#?code=N4Igxg9gJgpiBcIAESA8UCWA3JBnALgJ4A2MAvMMEgEYCGYA1gOYBOEArgHZTxIA6IAMQAxAKzCAbMICcAgDRIA7hij4AFrwEBGAAw6ApPKRqYGJmvyaQunVjVGIWGCwBmxCIqtqVsTgKQAvgEAfHx+4Sgo6NhhkZEEJOSUsXGRjs5uHl4+MH4gcimpSAAOtFCYnEwAKhDFVgAsOsUAHvKFqcUQuBj4GBCcVi4YzTBQbZxFKPi1Vgbjk0ikLpb8IKJz+e1x+Cy0nLguECwAtlY7e7jEtPgwABQAtOv6CgYAlPOpQe2hE6moGC5dscYFt4iwwGQBBZ8MVcPAAPTw44YAgYMC0e6KGDUAB0TnBMGIONoxWK8OKV0IbAgx3JLBgWAwMEU8MEAH5ILAyAA5eoASSYzSY0iYACkmMUMAAhMB8gCCAA45cI5VUAFZy6hMADKQqgiilAFU+fLqHKAFqKOXygBeAFEMHKAIoGqC4OUAdjlYEUEG9fJtuGOouOcqwcqlOid1sUTAAsgBxO1ygAyAE0pbRudziGnU1KMHypQqnaI1E7ivK41htUx8AB1a1VToAaQA8gAJACOor5ihbcpgTAAzNmAEzFOVyhhpqD1hPEXRyzhqCMADQAatqtPgAMLHRSEOV24jHKpSpg6ONqNScQ0tw0ABRTimETAAStzd+UdNI02q40IFtxTTag03fOVd3NPkIG1Ns1T5BM4zbQtqAAESlahZQgCQqjQ2FtXYXA7QYNCbTjNVBV3epijtQhRHYWgJF3NRRGKNCLDbOUoHqag7Q3D0PXfHQjzXHRtQ7KptSdD0oF3ZowCdYNCHfZopwTVcE3NNsGHqCCpXNXc7VwJDmilDc-QEUEUGUVQ1AoABqJgYHwbV8GuO4BClelaAYToME4fABFeJAAB9QqQYcJB0AJrOMUxzHwSEQGHPQWis34igSUgKCoc59kOE4rFwdFSFuLR3mQL5MsieEfjiVB4UwLB6rQJrsGCfIQHUGBgQQEA40cFF3JYEAAiAA)
 
 ## Usage
 
-Use a loading bar when:  
+Use a loading bar when:
 
--   You need to load data in the background.
-    
--   Some content from the initial load was unable to complete or was unsuccessful.
-    
+- You need to load data in the background.
+- Some content from the initial load was unable to complete or was unsuccessful.
 
 Don't use a loading bar when:
 
--   Loads triggered by user action. Use the [spinner](/r/G01ygAcyOcnBKJrSvB_QyYzAUcNo7pRlGgYTtfs-6iw) component instead.
-    
--   Initial load of content. Use the skeleton component instead.
-    
+- Loads triggered by user action. Use the [spinner](/r/G01ygAcyOcnBKJrSvB_QyYzAUcNo7pRlGgYTtfs-6iw) component instead.
+- Initial load of content. Use the skeleton component instead.
 
 ### Implementation
 
@@ -34,9 +31,3 @@ Don't use a loading bar when:
 ### Additional info
 
 [Embedded content](https://mistica-web.vercel.app/playroom-desktop/preview/#?code=N4Igxg9gJgpiBcIA8AFATjAbgSxgdwBUIIAbAZwAIALbWCgMwjTBgBEYyBrAFwgAcKAegB8AHQB2SKNkwUy3AJ4kYAXmDAKeWtyrwKAdgCcABgA0FCJhhp6JCHj2iQNKLHFOKAX09jxFCkgAwgCGaBAArmQwJBL+-lo6AELhJMrcZLFx2NwwALZkKNYowQDmquoUuRAARtjKegDMXp6Z-tl5ZGoAgmhowQoAdPRhuQAUGsriJTqNXuajAPrmtAAeAJQUKsIUo61xSKzB3MEhaFB7cRTc2cpqF5cUANpOALIAt-LYYMEUgRC5uXC4myCic5icf3E3DQ2Gq4RyVwgFHen2+YIoTgASjA+ExuBQfskSk4ALqPVYk+7+Fp+B7+WBkMAwvjXCDiO60un+Z6crn+JwAKQg2D8Ly+YTIEHo+JR12+FAIMGC+QJ4igFDAVCOFGkGDA3BICk02SoFEiYKpDycXVcFBK4Vo0RFHAsaA1-1x4hgUMovGRHzlwQtvL5TgAkvQKAoIgwRergn5rGE0OYMLi0PjsoiKNhcnwwlYrlQYHIFPI8sG+f4yRTLTS+cEyFFuByqwEw7lSjBLZctFAdGoAKwANnrbYodmC0imADFgqlqsEwJw1PR51Ex22yMxW+PuT2uU4qNxuHwyPBBII+ngBiUTeE4VFmGyclCBpBcoJFcpGMDvoJcmwVFggAWgZbASnEQR8xgED82gcJ9WwNlBFve9qivDgImYDhBESGdBA-QFgUUAYyEwYkQFMA86SPE8zwvK9ghvO8dAfSJrEgKFvW4d9-i-aIYF-L5ggAoDAzAjgIKgmC4LCKBENZKC0LYjCMElcIcLIPCCK46FYXhGAyIoys9ziOjT3PS9rxUqh2KfPSeL4z9vyEtkRLE4DJLIaToIwOSEKQlDbIfTCNK0nTBDhEpjMo6iQyrGsoBWSkErpTcuREOtLThE82QAGRFFdgAPJBkjy8RCvETgaIoL1CGCao1GhcIYAyvkyE7VJaqoDB6F3PceTM8znHoqzBByZUyAGQCmQgSVpWcwQSAmpVPwARkMABSBopwAJhgBph2MfRggaA6wAAFnW9bqgADmqehLsMPanoaMAoGMegYGMMAtsu4wdAwKcBmOMBMD2wi2SsNAyCOZDxDIAB+EownCPgwygFQYD24dB2+wxDBAl7DHoEDLsHKB1pAu71sHS6QOHQnh2e4d9Eu4IAYAMlfBNuExlRDHZy7juMWCGh+hnnoOkDF2Cam9sHGAwD2imwGHeh1uMUzhoshjL2qPo1TXfUmEGHIf3c74lqgCAwHCXIeMEda7pFgBiKGoRhXKYEEKh7BA3gQL073DJ1sy9fG1i7OqJbXOE-9AK88DIMEICyFa7T6sI-35u7KjaurclktSvd2oeXw92AZ4QECLV8QSU1zSojEQGxKdKiYfPwTbnE8VJYuUvLy4kDw+FeEqorK65cust5NY1jHOfR+kTBfCokAdDyOBEHjq3ghATwgA)
-
-[ComponentsLists](/d/iSp7b1DkYygv/n-a#/components/lists)
-
-* * *
-
-[ComponentsLogo](/d/iSp7b1DkYygv/n-a#/components/logo)

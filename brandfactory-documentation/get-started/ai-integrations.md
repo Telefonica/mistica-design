@@ -5,8 +5,6 @@ source: https://brandfactory.telefonica.com/d/iSp7b1DkYygv/n-a#/get-started/ai-i
 
 # AI Integrations
 
-# AI Integrations
-
 Tools, workflows and resources to bring AI into your Mística workflow and help you build better products, more efficiently.
 
 #### Available tools
@@ -17,78 +15,66 @@ Tools, workflows and resources to bring AI into your Mística workflow and help 
 
 Create prototypes using Mística components and Figma Make
 
-Mística Scaffold is a pre-configured template for Figma Make that bundles the entire Mística design system. It enables designers and product managers to quickly build prototypes aligned with Telefónica's standards, featuring production-ready components, layouts, and design tokens out of the box.
+**Mística Scaffold** is a pre-configured template for Figma Make that bundles the entire Mística design system. It enables designers and product managers to quickly build prototypes aligned with Telefónica's standards, featuring production-ready components, layouts, and design tokens out of the box.
 
 #### Key benefits
 
--   Design consistencyAll components follow Telefónica's brand guidelines and accessibility standards.
-    
--   Fast prototypingPre-built components let you focus on functionality rather than styling.
-    
--   Production readyGenerate React code ready to use in real applications from the first prototype.
-    
--   Accessibility firstWCAG 2.0 compliant components with built-in a11y features.
-    
+- **Design consistency**\
+  All components follow Telefónica's brand guidelines and accessibility standards.
+- **Fast prototyping**\
+  Pre-built components let you focus on functionality rather than styling.
+- **Production ready**\
+  Generate React code ready to use in real applications from the first prototype.
+- **Accessibility first**\
+  WCAG 2.0 compliant components with built-in a11y features.
 
 #### Workflow
 
-1.  Find Mística ScaffoldOpen Figma Make and look for Mística under Start from an example in the Telefónica organization.
-    
-2.  Start with the ScaffoldThe scaffold includes theme setup, component library and example pages to get started quickly.
-    
-3.  Import Figma Frames (optional)Import your Figma designs directly into Figma Make to use as reference.
-    
-4.  Use AI to BuildDescribe your UI in natural language using Mística component names. The AI builds with the correct components.
-    
-5.  Refine & ExportFine-tune the prototype and export production-ready React code.
-    
+1. **Find Mística Scaffold**\
+   Open Figma Make and look for Mística under Start from an example in the Telefónica organization.
+2. **Start with the Scaffold**\
+   The scaffold includes theme setup, component library and example pages to get started quickly.
+3. **Import Figma Frames** *(optional)*\
+   Import your Figma designs directly into Figma Make to use as reference.
+4. **Use AI to Build**\
+   Describe your UI in natural language using Mística component names. The AI builds with the correct components.
+5. **Refine & Export**\
+   Fine-tune the prototype and export production-ready React code.
 
 #### Best practices for AI prompts
 
--   Be specific with component names  
-    Instead of "add a card", write add a DataCard or add a MediaCard. Exact names ensure the AI uses the correct component.
-    
--   Reference layout patterns  
-    Mention layout components explicitly: wrap this in a ResponsiveLayout, use Stack with 24px spacing, organize in a Grid with 2 columns.
-    
--   Specify variants and props  
-    Include variant information: create a ButtonPrimary with small size, add a DataCard with brand variant, use Title1 for the heading.
-    
+- **Be specific with component names**\
+  Instead of "add a card", write `add a DataCard` or `add a MediaCard`. Exact names ensure the AI uses the correct component.
+- **Reference layout patterns**\
+  Mention layout components explicitly: `wrap this in a ResponsiveLayout`, `use Stack with 24px spacing`, `organize in a Grid with 2 columns`.
+- **Specify variants and props**\
+  Include variant information: `create a ButtonPrimary with small size`, `add a DataCard with brand variant`, `use Title1 for the heading`.
 
 ## Figma MCP
 
 Model Context Protocol: your AI assistant connected in real time with Figma
 
-Figma MCP is a separate workflow that enables AI assistants to directly access design context from your Figma files. Mística is natively synchronized to work seamlessly with Figma MCP, so any design that leverages Mística components translates directly into production-ready code, faster and with less development effort.
+**Figma MCP** is a separate workflow that enables AI assistants to directly access design context from your Figma files. Mística is natively synchronized to work seamlessly with Figma MCP, so any design that leverages Mística components translates directly into production-ready code, faster and with less development effort.
 
 #### Key benefits
 
--   Real-time design sync: The AI always works with the latest changes from your Figma file, no manual updates needed.
-    
--   Component awareness: Understands your Mística components and how they are being used in real designs.
-    
--   Token intelligence: Automatic access to design tokens, colors and spacing directly from Figma.
-    
--   Consistency enforcement: Generated code matches your actual design files, reducing inconsistencies.
-    
+- **Real-time design sync:** The AI always works with the latest changes from your Figma file, no manual updates needed.
+- **Component awareness:** Understands your Mística components and how they are being used in real designs.
+- **Token intelligence:** Automatic access to design tokens, colors and spacing directly from Figma.
+- **Consistency enforcement:** Generated code matches your actual design files, reducing inconsistencies.
 
-#### What You Can Do with Figma MCP
+#### What you can do with Figma MCP
 
--   For designers: Extract design tokens, component structure, and layout information directly from your Figma files to power AI workflows.
-    
--   For developers: Generate accurate Mística code based on real designs, reducing manual implementation work and minimizing inconsistencies.
-    
+- **For designers**: Extract design tokens, component structure, and layout information directly from your Figma files to power AI workflows.
+- **For developers**: Generate accurate Mística code based on real designs, reducing manual implementation work and minimizing inconsistencies.
 
 #### Tips for better results
 
 How to structure your Figma files so the agent understands them better
 
--   Use auto layout in your frames so the agent can replicate your structure faithfully.
-    
--   Name your layers clearly, descriptive layer names help the AI understand the hierarchy and intent of each element.
-    
--   Leverage Mística components from the kit instead of custom elements whenever possible.
-    
+- **Use auto layout** in your frames so the agent can replicate your structure faithfully.
+- **Name your layers clearly**, descriptive layer names help the AI understand the hierarchy and intent of each element.
+- **Leverage Mística components** from the kit instead of custom elements whenever possible.
 
 Learn more about [Figma MCP.](https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Figma-MCP-server)
 
@@ -100,8 +86,27 @@ Skills provide front-end developers with quick access to Mística component prop
 
 #### Install mistica-react skill
 
-[Get startedStart to develop](/d/iSp7b1DkYygv/n-a#/get-started/start-to-develop)
+You can install Mística skill following the instructions included in our mistica-web repository:
 
-* * *
+[Install AI / LLM Integration](https://github.com/Telefonica/mistica-web?tab=readme-ov-file#ai--llm-integration)
 
-[FundamentalsDesign Values](/d/iSp7b1DkYygv/n-a#/fundamentals/design-values)
+#### Skill contents
+
+The skill provides your AI assistant the following context:
+
+- **Token usage**\
+  How to correctly use Mística design tokens: colors, spacing, borders and shadows.
+- **Typography**\
+  Type scale, text components and when to use each variant.
+- **Icons**\
+  Available icon catalog and correct usage with Mística's Icon component.
+- **Layout**\
+  Layout components (Stack, Grid, ResponsiveLayout) and recommended composition patterns.
+- **Theme variants**\
+  How to apply and switch between themes for Telefónica's different brands.
+
+#### Questions or feedback?
+
+Reach out via [Teams](https://teams.microsoft.com/l/team/19%3ad2e3607a32ec411b8bf492f43cd0fe0c%40thread.tacv2/conversations?groupId=e265fe99-929f-45d1-8154-699649674a40&tenantId=9744600e-3e04-492e-baa1-25ec245c6f10) if you have questions, find something missing, or want to share how you're using AI with Mística. We're always looking to improve.
+
+This is just the beginning. We're actively working to make AI a real accelerator across all Mística workflows. New integrations, Skills improvements and more tools are on the way.

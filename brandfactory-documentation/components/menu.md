@@ -5,11 +5,7 @@ source: https://brandfactory.telefonica.com/d/iSp7b1DkYygv/n-a#/components/menu
 
 # Menu
 
-# Menu
-
 Displays a list of options when clicked, allowing users to select from a hidden set of choices.
-
-### Interactive Demo
 
 [Embedded content](https://mistica-web.vercel.app/playroom/preview/#?code=N4Igxg9gJgpiBcIA8A+AOgOwARaQBQCcYA3ASxgHcAVCCAGwGcsGALCCgIQgNgKwHp02XFFLFMOHAwAuATzowAvMGATJOAEYBDMAGsA5gQgBXDFHhZIdbgwB02vYZNmANGvUbuvADIwAZtIWaCAAjAAOAB7M9KRQwW7CHl4wBADC9NwWVja2omS8Ceo4YRAMpNKkEBhBIH6kETBxIIVFBKT6LIFYAAwt6hSx0iw1AEzdI5Hx7pIsMO2dNSHd3cQsU4mSEMQpftYUAJo1WsbSEOvqAL4XakLqSFxRYVpQohj6ABrKIQBsF1hPL1Ib32X1+tyKSAAytIdLpmE8wEpgD8LuCirhITAFGBpNN0X5jHQ6AB1QZrDbojBaAC2SmCYToOhgtIwuJAeKKjI0WMUwTwjMRLLZHPUxC0dGMSP0MGk0K00hgAAp6QLmTBWfEsMFTmFggBKa4UopVVIsLRvGAANXFkuUDBlcoVypADKZQv1hvR6ggYQqVQYygA2iKisAsGKJTAajrNQqIl1gjRdSAsBc+l6cGGI5Kam0OmyXFg4wmQAAleZs1PpjNZm1RrUgTzSU7U2MweM1LjNiCtlNpkPqWuRmoKAJtjsN3xjvvVooAXU9XsEIahWJgOIHWAJRNJUCGm6ptN5IHF7Qw7vZRvUXJ5wQAgnQzxfN9mpQ6YU7gqf9Of1QWG9SsRQAoHqbiaZoWtakZ2u+8pKl+j4-heBpgb6lQYAGwDBleobhnWNQyFoBD-sWNRysRwRVpumZ4cOAFASBzRFu2JYALIMTAlH9jhg60TmDbqk0hakQ2ACiZhcbO6gLiGy44au2K4jxW6EiSZIHjSdIngw9rCspN50Med46TKRayGEnGXhmOCvso0qyh+8HabpmrBBgVSWShyngea0pQbawC6Y6TlaCZbJedZWA+n6GFBtRWBDvxbkeeOJYAHIpTO8WJfWwSkJAGCpTUACSBWSdlfG5SApDUlo0pFQ2xW1fVWXKTRr5HGKMIEA195dUR5XKTJOFyRmSCmuuuieBEm5gLMeiNHZsGfiAsAMGAbRoVUmp+OK9oRdZPkWjBDlwc6a0baQW2FSAB0ZoeWkXZtMXBCGaJegAIjA63PehK78BNejTe9dyA1NEAzcpc2TYtwD2cF52kAwWgaAoQlbntMB3V6R3SidCPBKIyOo40oHKQ9x5EyjaOvThINFB9SPUzAWDlMy-1g8DK6cxDs3zbosPw45zr2jif1MdIBCStj6K40iQXC8Eosvbdi73Zpx7K+Lb2bpiYvbfJAP81z8k85DkXQwtUBLadK2W+DM1MbtjBY2rOMYKavny8tTn29NZORRTwR+7zVlevT6hmxzxsQxHuBR1D-OCz751ez1EtS67YEexBeOBSnhNpwH1lB6tRdh+icc4F9MhS2L2zR5NJvokg-Byno72tw84Kt3kPd5NMMjyEiqhGkTrqyDUuztucRTfhgxUKtSDA1IirIpLP6gAFbGDIpB+LI6Tr6yq9-hvzQcrMFar+KYCKksKwsFgAC0WAAKwAOyRHqm+SAMe7DAbGAW+99lgAFIX5YDGBMCIP8L4bCuDcaYSBWLqmMByV0go-w2wJi6VUF5Czah9MXdQ88hQ4MVieRCv4NRMWCIBF4jEZZYCIGYFIVAiL2WUIqMMRA-CFiqIQb6TALh6iwIoFAWBlTyQeP8Z4rx9CglRJuJApUqgcBOKcQqbUWH+GUHwt2GZBFEB0soYxwjDFegcAYIwpgoBUHMlpSW5oGBPFYXpSKOA1EYGUN41B8ptBEgAGKkCJI0Sx6IiKkC0M-Ayx4ADyFlsAsnQRXJcccu6xw5Mw1hvBUEYGMNw3h-hCxgEZDpNKmlSnWHtKmMREiEohgKjILAoVdIOIsuIrAQszpfjCq5EA7kMCeQANxNP9NIZgbAKA10utdLpPSVpPSuirQszt9pjJws0yZSNGbEzRgsguq0mYk3RusrGmyMzbKwGaBgZtDm219jHR2azMZ6kuV6a5ty9YxQebgrW20M7Sw+eia5uy04mCYIobpRyoDl2Epnd5mBxkYUmfZbxXTFTePSNSEowzWT1Krq0sKHSWaKHJQ2fKgKsAAH4sDYp7Hiv8WALB2P8ECRomyUUtPssZXSmKap1RgDiplrJCxAnKNExghYtD9QIMVKAhLGnKX3lItpMpSXiIpXlZqnldHSGMAQbAgrpQio8qyEFXpVWKnVdITV5LoVfjlfqeKRADVGqkfFHASA7zOp0eoMoAAvJEAAWboETrISoqHtZQUapUMAjRmBgBAwDKAAAadGkGEFe-B+BhHygwYw1JbBhDYKcBg-BYj8AACTAFlfKIiCqLj8AABzdFbd0NNiaiijU8Ui5SbrDXYDZXUYZUBLWXC5VsiZrMl6EB9FCz1KqCpmvxdIKSkg417Q3TgE1wrGXmvXZuet3UFU7qwMs66G6lU8M3N4iw6KCqKipR7A9a69TnttQ+mUfKZTPt1auv84qMCSu3a0uVCqP2bkvTFCwrB2CzN+lUWlF7vpzN+aytho7GjnoKpLegpKLC3PuXS4OzzKKYdgNhqAG7RFTquTO2ACgFSL2ZPO7NXS2bUnYwwaRkVvFUAIKFFgqRzSlhgPoQkRFz3BA+sVX+LcmpCvism1NwRM3ZvgLm-NYBC3FtLRAct-B7SNH4ExmUMB+AhDGFZsYtNPHEosjiUs8pKjHhCPAEI9nPFX3zMoMN3bBDnoAMzBZbTJkAVAWBI1afrbAwCMDuUmdyLAdjMrXvo58xja4FTxIwEInSXTiPkeUnSxUSqFa9PAM8r6zHLKFgAISLKeU3CGtWLM7TeT-ZSWQakwEy+iQdHq+PWSQHkXRfh9H+D+GUtplSjzAFmxUzSyidEoLQT89CRK7j5OMKx1s-rJDAFsCdrjPGRsOfUN4tKMoKDcF0AACUM64wz4nJOMgIOejMwRUgfQU5d1RuqvVelU8eDTOa80FqLSWstpRjMwFMwVYZOJbPtus90bzl256uPXNIFzfp3Oecx1jmYcw-PAAC8D9QQWqeSG+CGr7XpgiQlkBgMAWBZAmD4HCmE-3IrMItkna2o8SczFCiRmFjznQhwiEfZH-5zliMo+ysdtPu3ojiT9qo8uiwQFQ2QRExOHNU1ObGhgezmZQHV8afLJjMLlfEdtkHBdDvojI612X2vcd88u01o5Mu5fe6dm8xn6Juui+tzgXtDn1sFP27T47p251GGzRdkn3iFWiZ4G9qTn3ac4GCKxPAPvIqA+U67oooP1PNk09pqH+nYcVpM1APNRg6gKFR6jo3JPQpObx65iAhOvNpNF75zo-nw354ECgUPRQACcIRZ-qGCOJsglAOdc9ZhgPwZx4Gi4F9Ze2sMp-FY9yh5r0vnnzvb-VjGLslepawxyuIFfI+SE1yAVish-ht9CZZWn5ipiwADuEiU+lWn4Fey+1WHu1+f+JenifuUu7uQMEMsBjEry9+S+kg4eJOb+0enisee2S8CeJ2tgZ2KevGU+3i3g+8EmxgREUAQS1g8oOeH2WBBeIAD2QS8BY0Sm9UkBkgVeIA4OWmkOum0OBmRmze-AswdAYQne6O3eWOveuO+ObmwQHmw+U+OAY+0gE+b+1OM+U+IQH87BDYkI9A2wP+EAJMy8PBRQB+VyQuygJ+4uzy5+-uzyD2WIyYGB+0LKj+VGz+autOH+3hchWAAAZFgEEgjlANYkoYdLbsItwoSmAZ4R7uEb4VgIgbgjLlkZ1vfjgVjngU7pmA1t8rjuhFEdEWnjHrtvHgIYnrkDljAPtjxgYZIEfsLtoTcm4WfnShfsgQ7O1gqIUf4crtRlPp0TgB-qMSzFxokZFGtJLMYPXEiOChaLYgmlPoAZhOZrlskTpJ0fgfztbq3LtptlUE7sAJUXFjUUuljoQVcRgGUZIIQY0aLpmKQQcW0cngujMZYM4SLl8Tof0SgVEIMRkRCfMeMVjAESOsEQIYCXMa0bOuzCPpdisXXBUNsGbh9BCrvICXscoL8XlgVjsRXqcaNvwJcVUdcfFI4bgGZmIHHP2uiIghsL2r3KyZgK3CgM0CAEMGqAgJ-lsEjN1CABcEAA)
 
@@ -17,20 +13,23 @@ This component only exists in web implementation
 
 ## Usage
 
+The use of a menu component is an effective strategy in user interface design for organizing options neatly. This interactive element is triggered when a user clicks over a specific button or link, revealing a list of related choices.
+
+This technique is commonly employed on websites to group content categories, enabling users to access additional information or perform specific actions without overwhelming the screen with a large number of permanently visible links. Help to simplify and organize options is crucial for enhancing the user experience.
+
 ## Anatomy
 
-![](https://media.ffycdn.net/eu/telefonica/iNKtWaAJsT71wvs64wbe.png?width=1000&format=webp&quality=80)
+![](https://media.ffycdn.net/eu/telefonica/iNKtWaAJsT71wvs64wbe.png?cid=frontify-mcp&mod=v1/contain=640x640)
 
-1.  Trigger: wraps the item that will open the menu. The trigger can be a button or an icon.
-    
-2.  Item: describes the action or option the user may select. The text should be short, concise and easy to understand.  
-    Item can displays an icon and a checkbox (both are optional).Icon: provides a visual representation of the action.  
-    Checkbox: allows the user to select one or more options simultaneously.
-    
-3.  Divider (optional): visually separate a items group (section).
-    
-4.  Destructive item (optional): if you include a destructive action, we recommend placing it on the bottom. Only one destructive action is allowed.
-    
+The Dropdown Menu component contains the following possibilities:
+
+1. **Trigger:** wraps the item that will open the menu. The trigger can be a button or an icon.
+2. **Item:** describes the action or option the user may select. The text should be short, concise and easy to understand.\
+   Item can displays an icon and a checkbox (both are optional).\
+   **Icon**: provides a visual representation of the action.\
+   **Checkbox**: allows the user to select one or more options simultaneously.
+3. **Divider** (optional): visually separate a items group (section).
+4. **Destructive item** (optional): if you include a destructive action, we recommend placing it on the bottom. Only one destructive action is allowed.
 
 ## Positioning
 
@@ -38,14 +37,8 @@ The separation between the trigger item and the menu is 8px.
 
 Its placement depends on where the menu appears within the user interface. It can be aligned to the left or right, top or bottom to ensure the menu is clearly visible.
 
-![](https://media.ffycdn.net/eu/telefonica/Nbjs5GrQR9tPtJD2ANWy.png?width=1000&format=webp&quality=80)
+![](https://media.ffycdn.net/eu/telefonica/Nbjs5GrQR9tPtJD2ANWy.png?cid=frontify-mcp&mod=v1/contain=640x640)
 
 ### Additional info
 
 [Embedded content](https://mistica-web.vercel.app/playroom-desktop/preview/#?code=N4Igxg9gJgpiBcIA8AFATjAbgSxgdwBUIIAbAZwAIALbWCgMwjTBgBEYyBrAFwgAcKAegB8AHQB2SKNkwUy3AJ4kYAXmDAKeWtyrwKAdgCcABgA0FCJhhp6JCHj2iQNKLHFOKAX09jxFCkgAwgCGaBAArmQwJBL+-lo6AELhJMrcZLFx2NwwALZkKNYowQDmquoUuRAARtjKegDMXp6Z-tl5ZGoAgmhowQoAdPRhuQAUGsriJTqNXuajAPrmtAAeAJQUKsIUo61xSKzB3MEhaFB7cRTc2cpqF5cUANpOALIAt-LYYMEUgRC5uXC4myCic5icf3E3DQ2Gq4RyVwgFHen2+YIoTgASjA+ExuBQfskSk4ALqPVYk+7+Fp+B7+WBkMAwvjXCDiO60un+Z6crn+JwAKQg2D8Ly+YTIEHo+JR12+FAIMGC+QJ4igFDAVCOFGkGDA3BICk02SoFEiYKpDycXVcFBK4Vo0RFHAsaA1-1x4hgUMovGRHzlwQtvL5TgAkvQKAoIgwRergn5rGE0OYMLi0PjsoiKNhcnwwlYrlQYHIFPI8sG+f4yRTLTS+cEyFFuByqwEw7lSjBLZctFAdGoAKwANnrbYodmC0imADFgqlqsEwJw1PR51Ex22yMxW+PuT2uU4qNxuHwyPBBII+ngBiUTeE4VFmGyclCBpBcoJFcpGMDvoJcmwVFggAWgZbASnEQR8xgED82gcJ9WwNlBFve9qivDgImYDhBESGdBA-QFgUUAYyEwYkQFMA86SPE8zwvK9ghvO8dAfSJrEgKFvW4d9-i-aIYF-L5ggAoDAzAjgIKgmC4LCKBENZKC0LYjCMElcIcLIPCCK46FYXhGAyIoys9ziOjT3PS9rxUqh2KfPSeL4z9vyEtkRLE4DJLIaToIwOSEKQlDbIfTCNK0nTBDhEpjMo6iQyrGsoBWSkErpTcuREOtLThE82QAGRFFdgAPJBkjy8RCvETgaIoL1CGCao1GhcIYAyvkyE7VJaqoDB6F3PceTM8znHoqzBByZUyAGQCmQgSVpWcwQSAmpVPwARkMABSBopwAJhgBph2MfRggaA6wAAFnW9bqgADmqehLsMPanoaMAoGMegYGMMAtsu4wdAwKcBmOMBMD2wi2SsNAyCOZDxDIAB+EownCPgwygFQYD24dB2+wxDBAl7DHoEDLsHKB1pAu71sHS6QOHQnh2e4d9Eu4IAYAMlfBNuExlRDHZy7juMWCGh+hnnoOkDF2Cam9sHGAwD2imwGHeh1uMUzhoshjL2qPo1TXfUmEGHIf3c74lqgCAwHCXIeMEda7pFgBiKGoRhXKYEEKh7BA3gQL073DJ1sy9fG1i7OqJbXOE-9AK88DIMEICyFa7T6sI-35u7KjaurclktSvd2oeXw92AZ4QECLV8QSU1zSojEQGxKdKiYfPwTbnE8VJYuUvLy4kDw+FeEqorK65cust5NY1jHOfR+kTBfCokAdDyOBEHjq3ghATwgA)
-
-[ComponentsLogo](/d/iSp7b1DkYygv/n-a#/components/logo)
-
-* * *
-
-[ComponentsMessage](/d/iSp7b1DkYygv/n-a#/components/message-1)

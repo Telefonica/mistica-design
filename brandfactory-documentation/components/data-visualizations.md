@@ -5,8 +5,6 @@ source: https://brandfactory.telefonica.com/d/iSp7b1DkYygv/n-a#/components/data-
 
 # Data Visualizations
 
-# Data Visualizations
-
 They are a set of visual resources that allow us to represent data graphically, making it easier to understand, analyze, and quickly interpret information.
 
 ## Meter
@@ -21,63 +19,59 @@ A meter chart is a representation of quantitative values within a predetermined 
 
 ### Anatomy
 
-.b-annotations\[data-block="208796"\] .b-annotations\_\_bubble, .b-annotations\[data-block="208796"\] .b-annotations\_\_item:before { background-color: rgb(0, 50, 69); } .b-annotations\[data-block="208796"\] .b-annotations\_\_bubble .b-annotations\_\_bubble-number, .b-annotations\[data-block="208796"\] .b-annotations\_\_item:before { color: #FFFFFF; } .b-annotations\[data-block="208796\] .b-annotations\_\_bubble { box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.8); }
-
-![angular](https://media.ffycdn.net/eu/telefonica/ZC1wdUbHk9p5LFa9Wj9U.png?width=800)
-
-1
-
-2
-
-Add annotation...
-
+**Annotations**
 Segments
 
 Bar track
 
-Hold ALT  ⌥ While dragging an annotation point to duplicate it
+![](https://media.ffycdn.net/eu/telefonica/ZC1wdUbHk9p5LFa9Wj9U.png?cid=frontify-mcp&mod=v1/contain=640x640)
 
--   Bar track: This is the visual base where the values of the chart are distributed.
-    
--   Segments: These are the individual divisions or parts of the chart that represent different categories or specific values.
-    
--   Total value: This is the sum of all the values that make up the chart, providing a complete reference for the entire set.
-    
+- **Bar track**: This is the visual base where the values of the chart are distributed.
+- **Segments**: These are the individual divisions or parts of the chart that represent different categories or specific values.
+- **Total value**: This is the sum of all the values that make up the chart, providing a complete reference for the entire set.
 
 ### Usage
 
-When to use
+**When to use**
 
-1.  The meter is useful for displaying the progress of a value within a defined range.
-    
-2.  It is a good tool for indicating the consumption level of limited resources, such as data usage, battery level, or available storage.
-    
+1. The meter is useful for displaying **the progress of a value within a defined range**.
+2. It is a good tool for indicating **the consumption level of limited resources**, such as data usage, battery level, or available storage.
 
-When NOT to use
+**Embed**
+(no readable text)
 
-1.  When you need to compare multiple data points, show trends, or don't have bounded values, it's better to use more complex data visualizations, like bar or line charts, which allow for clearer interpretation of relationships and changes.
-    
-2.  When aiming to display interface loading processes (such as page or file loading), it's more advisable to use a [progress bar component](https://brandfactory.telefonica.com/document/1846#/components/progress-bar) or other progress indicators, as they are specifically designed for this purpose.
-    
+**Personal note**
+(no readable text)
+
+**When NOT to use**
+
+1. When you need to **compare multiple data points, show trends, or don't have bounded values**, it's better to use more complex data visualizations, like bar or line charts, which allow for clearer interpretation of relationships and changes.
+2. When aiming to display **interface loading processes** (such as page or file loading), it's more advisable to use a [progress bar component](https://brandfactory.telefonica.com/document/1846#/components/progress-bar) or other progress indicators, as they are specifically designed for this purpose.
+
+**Embed**
+(no readable text)
 
 ### Behavior
 
-Bar direction
+**Bar direction**
 
--   Default: The segment always starts from the value 0 up to the defined value.
-    
--   Reverse: The segment always starts from 100% down to the defined value.
-    
+- **Default:** The segment always starts from the value 0 up to the defined value.
+- **Reverse:** The segment always starts from 100% down to the defined value.
 
-[Embedded content](https://mistica-web.vercel.app/playroom/preview/#?code=N4Igxg9gJgpiBcIA8AFATjAbgSxgdwBUIIAbAZwAIAzEiAQwBdsA7AcwoAcIzsmJmAvAB0QAIwgMGEALYBaNNlYALBiIoB6AHxDmSKNkw6KFMgwCeJGAODAjxiqLpgA1qzQQArsyjwKkWmhkAHSOLm6e3gA0dsbiaLBoADIwVAy+IgCMHAAeJqTYUCLRzPYOEPEwaADCpOW+-uXB+jgJxaVcPHzM6SBU2NkwhSBt9grKaRQADCPGeAUMSj0ATJNLOUUxFEowiio9YHQkYAAUGZOTmEoAlBslFAC+9zrad0gAQhC5HHRQ+mwAGtYMgA2e6cH5-VgATSBoJepT0BhM5ks1mAWx2432hxOZwuSgosgoAE5JjkbiAHvd4aUKEgAMoMJzOEzfMBWESiGAMPAwGDMEQ02l0xnM1lOKzAEHUzbCpAAJR+2AgAHF3B4OLLhRRmHRpByQAArDzYMBmWRUNAm1QgLXCugKOiyEh0LkkSxQURmYQgF1ukR22mwKh0DwkBgANUOHklrG5ooYMGOnM+IiuFAA-BmKCJJiInndtfZ+FUlHQ2JKyPGmYnk2JUyArgWi8YhS2GUyXOL2bCZYWW8YFUqIG8PJJ+BRMNGDXmQJoAKLZPUcSwUDJIdSK-QjsdSZhtgdD7ej8clKckGM+jKCxfL1dLDdb5UnvcH9tPnenyfTn1LG9L6QVxgCgAGZH2HF9+DfOV1FFFxoPscDtzVTwOAQjc4OcN8MM7LDNg3ZoaQ3D5sheAiDDI5o7FMCxJVsft9DIFc6DMHoaBgbJblKQ5FGYABJRNpDINjLGyWR+SGGYKGNUxsCoMwamYRMlP2flEzQLj7GkFgAAlMT2HNwBxU5zkuCkpLmKAFmxI4TMmABSQkKBWNZsnMzZQlcdVvHqWpAhCZlwi8KAAEFw0qXUmEwGApIgaK0BoCA8B6JQClgAVhjsR5njsRFDH7GjURsLVtl2CYRD6BhZEgJS1M00pPKCny-D84JGu8qApNicoEifDxhMMkEcjXYFhsmKZ6vscRsnpMsoCSnoyVyJaKAAVhW1bhrQVhHGOaZ9siSYgiWdz+2yu423eT5wV+FhWGsJYABYwUshZrBA4FVrBb5brYIgOAe56bshD5x2kaxJj7YVgDjBgEyTFNOOGQzZ3TAR0ZRtQADIsYoZN+wRZpkVotEMTK3xPvGx4EMHTDu0lR7IZpxC6aYiVAahgdEIIXhLEezQQrAKLeDMCgVXoEgNx5hg+eZhE+OYEgWGAtme05bleX5QVAyLDsxVVyUmZ19sFaV5gVbZBmwR41h+MEsgfUcKszZgbWCa5hECA4hhiU0AB2Vape933jcPL3sgYVaWoCawGn8xMI-pGAaqgB0zGpeyg4j1a5e1DdTeV3O5XDhgQOj8pY9aoIE7h5P+FTtB080cXDgoGpAMsLos9LovENg3De9p3D6YhzmPflxXlZH4AgZtu2YCEx26Gd5W3fHvOS99pZ13UTfB9pJAS6juPK4CYIa6TlO0+pdRnL97uc9DvP1AL8398HEuy5P4A4-P73L-rtfZuEs24yCAl3Xe3sQL7xwsyXu+dJ5vyfrA+CyCiaFTomTLEzlzhUngWFXiFBsg+nZLVDSlJvQiFIepNe686ToJRJgjovBlTdEMq6MgpAxyu0pNTJ+coACy3JKj8O1OYDgBowDYDQGAMMDoAzu3XueGMDtgAAG1PoAF1mx0NKK9JQD1zg6N0cYX+1g1G-xCGgcsUBtGiNKFoexdJ1CER0E4vKxMiromYV0HoHCuGJjUHwxRXMkBCJoSEj24jJHSNkS6chTjSjKJgKotRAAOSYdjIlc30UCDJxiTFmPUZYvADpmB3SySYjQMCXEUXcQwkmNhODcBYfwPxohOEXkCbwsedCwnCI0tkgc0SSGxLkQkoZLZkmpOJEsSpVSKC5KlMCSGiT7BFIsVXSo7g0DzN0Y4yZCJamYHgeoAhttc7kROcggAcjAVgjADAwBIvA+USVEjYFMDAt5eA1lMBlgaL2zBymUAEYwMA2wyAKKqWMFQ1g1mDnOSUYhVC1IiIoSQtF5D34H1fhbdmyzrZK1tgJBeDtUVkNoQsxC4SRGHPHiMkQLt5G2npR7aZ5itEFOpbMeYBiZ6rLZVzDZljRDWO8HsnlByeXc29ksTQn1M6QIjvKhFfc8U4sHGc4l+41ncq5tKvpPy-m8wNCqMw0gKBJzIDwfgULWUwrKvCoVCIkVEMxZSjFFKaFzjVYOPF09pQUDnqSxe3r0WaoPrSwZMrSiMt9MrFlfraQcvURkyVMqlmM31dSkVVdSloHKWwDNCzDUysPnKzQGSlUl1VS6g+L9EEwEjRuJFOKc0tjLePBUSUTUAp9OLEgVArUpNtcwe1azYUMGddSpAbqUXgCxWoShi7PWRv9U2wNoJg06tDeS1dPr100oGcmuNZgJE+mZRM2N9hU1qNmSW6lWbBU3tMa1cxljtnlEfSYrts7a2aFmTWytyaEEuxbdq3i7anF-vbJud5nyGCXPUHch5UVnmfGZigvCISrlvibFqGG1ZGAI3rEjSImNGwUHRgIQa2Ncb411g0rxWCDKUzwcbK6XwIR3VBlIcGwAQJLF6brVmlsObwLEwSp6InQnS1lgI0W5seTlGcFLU1-NRHYZeFpkiwM7owkE8J-TbA+MyGsGk2Th550esPWsvWXYDZAmEy26NFAMDxSrBQeN5ZWDjLUHetJj1tGLL5Q9M4YJYPrznTq914byEUBXRJNQpVxhXnOPZKlCyPEYNJj41h7TOncKCVZkxDmWROZnqVqpMXCELuoeixLPpku+vrWHb2ftvPeyRbZiNgdlUMD9keo5bbT2yojteNrLYGDirIFQco4MRAagkTI5ePCxulG-pYi+ddvDXw2xQYbtJSzlnNiQA73cMhHe06B45EHRtTdq7bOLB6I2gYDZV2eu77a9exWNpAfEaqlmTs4eU9zxkmGwAAL0lEGrbVcxU2Mi9d2tXWI49fi4KAA8hwJg2kYdQB1BrVT3c63lsbeBtVradU4pu0K6nUGtPqBeW4+lOXGGk2kA6VgLBFqEiE+sHpMCAAiBgCiVGqUz1xbOpM9iM9VvOsvJSWdpwBgA6tgAAYtgUnqvTXQLedwtAsgsdvGF-OdTALoH2c-uXNAp9GjV3-rthuTc1Vq+AhgSA0h9TeG82WBgiXPCcEqMqfQBx3SiwgLj7A+PgJmE8GgCgGvtdquU3gVT3mIAUH5GQDwGB-eMCDx4HdpSzCUDzwlCgE4FjAWkNwQP0e8eHDVRC07MASBBHswN639P+5wPcUr3seuAVXb4sOhP+eWrAuTl0CgnzkTYHdCYWgeBLeWCu-ZkigwfkfK+VT7fUBjVTeMMvKs07gAA5qjpGQMANd9DB35+JduHf+UR94ZHHb17-NRCIFP2AWp4o6A4wKAudNQHUeVYAyAwAFAY9+AfQhFl589gJa9k8tcADIAgCQCIBh1UD3AZBKAWBi8k8lBb9g0-c+g-dPBA9SC8B59A8pwFAUku8IDqV+B0BR1rBjg0ZNAKBgBzpqUotQlmdPgd8EN98+9MJTkpDkF+9UFsliJMNAw8MtQCN3YiM4YaxSNpoihKM0YMYRA-xKQcY8ZlDmNMFUs2N1oOMFCh8BUFch59ZxNgAZN4F5MYB+ZBZhZzAxYJZ18PDkMZCBRJkkAb8FAod+AmQSB6QYDSASAdQIAYj3B3RHA0B4EPtnCVcnFgAQo0BrEzAghLQZBjh0RLA2BrIKBgQHgKNjgAB9CjAoNyajXgxjMrYXRgOgKoB0QoKbH-A0do5SCgU2GxcgwnecAAVWhQWSgJgOwDgMEBEBuQgAhWcgyAoAIGAOAljwoDBwhWYC8FYDIHr0iimKqW9msRnR5S4xM2hHemMx+hBgkH4wswcO7Rs0x1a1fRFGHkqyNhPzzmjQOzPQvREF8381YK+O-AvBSXMRAkegoyegozSR-UzTCylDSUsyBMl3+LlHeNewSyS28BS30mnUyAyyyy+PZ0aW8RaV8XYQ6QCR4RsMhIPjsOlCO0PAyIJS+14j3SXhXnNgpJZPG0G00Cem7iGyxN1iPmbjeAfg5Lgw1SlL7iCOFOcWlxZIZwuSxKe2RV+yFJvQrRVTRwYAx3xINNfUwAnAyBWDFjeEnEqERw8AhVUBxOfgAx1Mg21LdK1VVNjS1N1X+MUNIjVS-07X3iuDUOiwp0LlkLCOh0iMOCSLiJ02COi0P130QxgQzN7XrT6J9CBRBQoDBQYAhRSVOLoSnUuJqzxIawJP1M+KuK5LlyDRDR+w+Ou0BJ9O83PQNCvQrJlTvS5QO2fTDN0TzTPisRsRRLoSEN0SNIYHlUVV11uyVMey9MDKqTHNpDnLzhzN+TzNNQHQtRHRtVYQnXrSrPolnVrKXS9XNMbNnWbNh23TbLJQbM7JPW7PjX7IhMHOnFSXTW3PXlHIOwnMdwLSLVYBnPXl3OiwA2rRXKDJjKQXXIey3Jg2zNEKP1zKqXzJEEHWHWtTHQvMdTS2vOy1vM9Saw7Pe03Uq1bO+3fNordP6QiS+J-MTWvUtIAvMQfWAvHlAu7PAv8i-V2QEoHDgu7QAyAyQvJzXNnQ3OgyFSkq1UzIkM4zkJw11ju1UIKWDKIl0t0CMuGBAFr31AQBAAETikQwdBAHuCAA)
+**Embed**
+(no readable text)
+
+**Embed**
+
+![](https://brandfactory.telefonica.com/api/file-icon/file-.svg?mod=v1/contain=640x640)
 
 ### Color
 
-Default Colors
+**Default Colors**
 
-We currently have five predefined default colors, and when using a larger number of segments, the colors repeat in the same order.
+We currently have **five predefined default colors**, and when using a larger number of segments, the colors repeat in the same order.
 
-Custom Colors
+**Custom Colors**
 
 It is possible to configure custom colors. Make sure the colors are consistent with the theme and the content they represent, ensuring they remain cohesive and accessible within that environment.
 
@@ -103,19 +97,23 @@ The Meter can be configured to be ignored by screen readers. This helps avoid re
 
 Accessibility Tip
 
-Since the screen reader will completely ignore the Meter, it is essential to ensure that the surrounding content (e.g., a legend or title) provides the necessary information about the Meter’s value and context. For example, if a Meter represents data usage percentage:
+Since the screen reader will completely ignore the Meter, it is essential to ensure that the surrounding content (e.g., a **legend** or **title**) provides the necessary information about the Meter’s value and context. For example, if a Meter represents **data usage percentage**:
 
--   Title: "Data Usage"
-    
--   Legend: "You have used 75% of your 100 GB monthly limit"
-    
+- **Title:** "Data Usage"
+- **Legend:** "You have used 75% of your 100 GB monthly limit"
 
 #### Accessibility label
 
 By default, the Meter is read by screen readers as "Progress indicator, 75% of 100%," using percentage values. If needed, the label can be customized to use other units of measurement, such as "GB," "steps," or "tasks completed."
 
-[ComponentsCounter](/d/iSp7b1DkYygv/n-a#/components/counter)
+### Implementation
 
-* * *
+**Embed**
 
-[ComponentsHeader](/d/iSp7b1DkYygv/n-a#/components/header)
+![](https://brandfactory.telefonica.com/api/file-icon/file-.svg?mod=v1/contain=640x640)
+
+### Additional info
+
+**Embed**
+
+![](https://brandfactory.telefonica.com/api/file-icon/file-.svg?mod=v1/contain=640x640)

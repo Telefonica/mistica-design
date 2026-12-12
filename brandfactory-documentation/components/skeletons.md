@@ -5,33 +5,25 @@ source: https://brandfactory.telefonica.com/d/iSp7b1DkYygv/n-a#/components/skele
 
 # Skeletons
 
-# Skeletons
-
 Skeleton gives users a low fidelity representation of the content in the process of loading. This improves the user's perceived loading time.
 
 [Embedded content](https://mistica-web.vercel.app/playroom/preview/#?code=N4Igxg9gJgpiBcIA8AFATjAbgSxgdwBUIIAbAZwAIB6APgB0A7JKbTRiisgFwE8SYAvMGDsOFAEYBDMAGsA5mggBXBlHgVIJCGjIA6KbIXLVAGlEdx22GgAyMAGZd1dEAEYADgA9OpbFBdmDGISVjBoAMKk2uqa2nosONaB5hTuEGTYXNgQDM4g9tieMP4ggcFo2HIAFk4UAAxlYnh+XFV5AEx17V4BKVUwlTV5rnV1mFW9QRQAvtOM9FNIAEIQ3u6SUCwMcgAaQq4AbNOpG1tyAJr7RwvBzKycvPxCwBT9g7UuYJIkYAAUI2MqhQALQUAAcYK8AEoXDNpjdghQkABlLjSGScdZgQQucQwLh4GAwBguBGIpGo9GY6SCYCHeEpckomD8MBcRnkij2JQkEgAdRaEymnLEDEkAFscfk0EpMmQXBzySRJHiSAIXAA1SQVSQMLgUZRcDKwBXCkUUTDfJS0uT4ylcGC-FyWnV6gDySiNfhgAQoLlg9kkPPZIChczNIpy4SquttWpI1qEv0tCZgUIoAhonDtaIdTpALuwuq4Hq9JtKFqtafD5rEEHcWRyZCEAG1FZyXinrXkA0GSCGTBQHZ4PiAACIOPshmaNWscTtVvLiNC6kqD4ejpYr1Sw6azucL1N5b4OtBirKYH0Vjd5ACC-bC59YV5n7fJh+7fpADBgckkF6vdcYBHPIADlf3-Z9d33WsPxgPJJRYSRfRvL8AFliiLaC3zEABdGtzVoHDmVZdkI05MVJXVaVZSNU05woZVVWoggeHcK8cI4LsbRzf9HRcMgZBZfEcl9FwNxcMNOINBho1jGB40TYBkyrdNM2zLh7X4kBBOErhRIrbipPI8l60bBhm2ANsTI7Ssjy-CTr2A0cCGc7CbPfOzPxcEhsB-FDnLyGw-JfPdpPnLz4K-RQ8ACkCvwAJQgPBGOwbh3IYiLuLyDA2Vjfg4tHBKYDy7YCpAV8PMROC8jAbA0DAcqgPilxwnqxrQpgzl8JwoiSSq4BbU03NtN0-h9JJCtxLc0MKAAQgEARopKtEypfAB+CgVADEKoAodQnSqjgkGjEqZEsTxwo0fpZGKIQhq0-NLDQawEo2bAlHlCtA3IasrqjGNtlpMheLzXFQjQN6WE+ySCIYyipT8y8dA4o6KDJOdQIgCgVhesIKBXaH5TRpAqFO2QLox8ljJFUnKVkKmkSoemZAx0mEgRUmVk8BZ2dYXmCH6SUtVdfVC2Le7Qe08X3U9Y0rzDTmEhSbg+FpERyOaKBWlq74-gBABSEEKE6bpPBhUoOTeapRy+H5-lGcZjYAVgATmhSZyQMeRFG2g7fjUrMNZFMhmi4MAgV+B6RvzGWSzl71JPTYPzS+EGv17YMXHgaSMC4JQzw0KIdH0dEjG2gBuHC05gL9l1XbPc-xAugliEvvfL1Qt1XKuqprr8T0fSDL0btG85boutHbsvfdUe9TyfS9e9rfuXB-P8ANHhjx8Ltu9A72eoHAjfn2X1PJHTlxEKwhAm-zwuXALkhfhqLh3DIeAqCodxsDAMglHFLodwVQID6TIFQEY7QAAsECuhQPTM7OoRtEFGwYBAYEGB2L-hcGfckcMxDTChAHLqLAyDuGVDwPI9h+CXUtuRb4lQGAAEkHTig-l+bEeowie0RAAK0+lkewPBIhcL1LVYkp4eEcFmKINm3MKBa1aJLYafF8xjREpNQc00RySXmotDh7VyoUE2gAZigSY-aFAoF1AZORQaUs1FCXGgZLRIBHJqX0do6cAAybxFBDq02RE4jRrkRwUG1EWRSMBQlcGolod62xYR9Wpvg+c0dVECWCRNXRi0lo+RCrCXx-j2woiyTkYKP5wk6iiTEuJEAElyCSYzGm1V0lgx0mUyaHi8kgBioUvxATOSlL0jkJKKUImSBqc5OpDSmkchacEexKj2nqOybNXJy1SpyCMUUwZTIgkjIYMVLZBUqoTKmSOGZZx6LmjQbjV671PrKMeuDPGkNHlfQWZya2NR9iINSWIZJiIvlpIcZkw5OTPHgEMS+XZJSDnONkjCqpkSqy1J8vU65FUMgAC9aTWOOEC4IXyuarE5lQDmjBSaCxgMLCZeoFilDcULOAiA0IQBwNwbUAB9cCeAQDTCAA)
 
-The main purpose of a skeleton is to communicate that the content is in the process of loading. A low fidelity representation of the user interface is enough to achieve the purpose. Adding more detail could be confusing.
+**The main purpose of a skeleton is to communicate that the content is in the process of loading.** A low fidelity representation of the user interface is enough to achieve the purpose. Adding more detail could be confusing.
 
 ## Usage
 
-When to use
+**When to use**
 
--   When display content takes an extended amount of time to appear on-screen.
-    
--   When loading data for the first time.
-    
--   When the content being loaded is predictable.
-    
+- When display content takes an extended amount of time to appear on-screen.
+- When loading data for the first time.
+- When the content being loaded is predictable.
 
-When not to use
+**When not to use**
 
--   Don’t use skeleton loading if the content can be loaded very quickly. This can cause a flickering sensation.
-    
--   To loads triggered by user action. Instead, use the [Spinner](https://brandfactory.telefonica.com/document/1846#/components/spinner) component.
-    
--   If you need to load data in the background, use [Loading bar](https://brandfactory.telefonica.com/document/1846#/components/loading-bar) component.
-    
+- Don’t use skeleton loading if the content can be loaded very quickly. This can cause a flickering sensation.
+- To loads triggered by user action. Instead, use the [Spinner](https://brandfactory.telefonica.com/document/1846#/components/spinner) component.
+- If you need to load data in the background, use [Loading bar](https://brandfactory.telefonica.com/document/1846#/components/loading-bar) component.
 
 Considering what type of content will load will help you to choose the right solution to provide a better user experience.
 
@@ -45,7 +37,7 @@ Skeleton text should be used where text elements like headings, paragraphs, or l
 
 #### Skeleton Line
 
-Skeleton text should be used where text elements like Title.  
+Skeleton text should be used where text elements like Title.  
 
 #### Skeleton Row
 
@@ -59,7 +51,7 @@ It is a more atomic type of skeleton to create compositions that do not fit with
 
 You can use this type for more visual elements such as images, videos, charts...
 
-These five types enable to creation any more complex combinations based on what will be loaded in the area.
+**These five types enable to creation any more complex combinations based on what will be loaded in the area.**
 
 [Embedded content](https://mistica-web.vercel.app/playroom/preview/#?code=N4Igxg9gJgpiBcIA8AFATjAbgSxgdwBUIIAbAZwAIAzEiAQwBdsA7AcwoAcIzsmJmAvAB0QAIwgMGEALYBaNNlYALBiIoB6AHxDmSKNkw6KFMgwCeJGAODAjxiqLpgA1qzQQArsyjwKkWmhkAHSOLm6e3gA0dsbiaLBoADIwVAy+IgCMHAAeJqTYUCLRzPYOEPEwaADCpOW+-uXB+jgJxTGc3LzY-OkgVNjZMIUgxaUKymkUAAyj9ngFDEq9AExTyzlF7Uowiiq9GVNTmEqbJRQAvuc62mdIAEIQuRx0UPpsABrWGQBs55wvb1YAE0vr8bqU9AYTOZLNZgBRtrtJiIwHQSGAABQHI5KCiyCgADgJOQAlGpLuDShQkABlBhOZwmZ5gKwiUQwBh4GAwZgiSlU6l0hlMpxWYA-c78gXUgBKL26AHF3B4OO1pRRmHRpKyQAArDzYMBmWRUNAG1QgNXSugKOiyEh0dkkSxQURmYQgB1OkRWgWwKh0DwkBgANTRHjFrA5QoYMAxbMeIhJFAA-CmKCIpiIrmd1cZ+FUlHQ2GKyNH6bH42JEyASTm8xQperafSXCKWaDJb7pUg5foIHcPJJ+BRMOGdVmQJoAKLZLUcSwUDJIdR97qD4fMJt53vygdDqQlMckCMejJ82fzxfLFdr-eb7fNu8bw+j8ce5YXufSBcwCgAZlvPcX34R8e2fA8R2PU8RH-L8rz-AAWID+xArduwFXdUMgo93xERD4J-RcAFYUPXHCwIhdQhRcSjqVXPclU8DgwJXGjnG3NjWw49oV2aSkVwebIbj4gwROaOxTAsMVbFzCh9DIBc6DMXoaBgbJTlKNFFGYABJWNpDIVTLGyWQeWGWZjH1UxsCoMwamYWNHN6FlHMqTT7ERCYXLRTFsWOMkRnaeYoEWHz0SxQ4AFI8QoVZ1myQLLIcBlwi8Hw-FqQIQlS5VvAAQWDSpNSYTAYFmS5rjsSFDDkqTYRsK0vL2DMQEQgBOKYNiCuTYlyiIoBqAJfCjBgYzjEQWDKwIYCTbt0wabLQlcPKoDuNBi0KXr7HqLLgmWtKoitOIEjXDwjNa4lciu6Zpg80pxGyGkiygCA8F6Lrck+ihiO+4icgoNBWEcDEZjByIpiCZYkqtCBppoN7eiUApYF5HrSkqs4pXuR4KBCxZrH-b4pi7bbgFG8aq0eopWsnZMBAZ2m1AAMmZih4224wcaeAEWFYTs8YWJRCeJv5nlePmHmHaRrGWRCxd5tgiA4WX5bolthUU0VCeWUmGy53TmBIFg-y1js2Q5LkeT5DCqVpZwYEsQ8qmwNAwEXG1sDoMMTxgAh1IYD1aHlNg1B4AAvMVEJJjQ6IhGkHadgtXfdv9Pe98d-eyQORGDwEw+wSPrGjv4tFt+PE45ZO3Y920fYjLOc89eh85AExC6jmOy85nsE8dqvmBdmu07rzOA6Dlu+YLovgBL2Py-ow3jeYGA48FSvDxlGAwHpNha69+u-fH3PJ9DtvmsD8VftLteNbbM2xTlvX9a5vuk+YGU3oodPD8bieQ9YGobuL9X4b34J-PA39R6+z-ifABQC16gP7pvL+P8x7Z3-q3eePcqLsXVtRbirF1BCW3HWK05NyyMAmtWDSIwma1goAzAQrVzxt1Zuzbsd9GQPx1s-Zsb8B5bx3sWVglgF7MAHOUU68pzoLzQTA4+zd4GWhwZ5HYEwvgEhJrbYBO4hL-AlmwAW+NhbACJjHcWgIpZSBlsAJ+BjATK2sCTW+7F2xin-LrRB69kH8EblAg+6Cm55ynm3XRL8uHuNVnwkB9tfEf1QdAhuiiQln2wSA+wcT34QICRnBRGC4FYPCbEgRKDIHyOSQUpRRTvFcQZLfAh9TbaCUeEQvBVoyFkwphWah1M6GZiTIwxmIhPxsLZhzZs+jLF82MULEWFjFasGsTIaJDi+ZOLsWrZpbieFmK8QvSJuyn61NKeAxJgT8nBNPoAsJJywEJPKUko+VTUk3PSSU+5OSKnPKuco95ETTkPNyb-FJ1yEELyQdk85eTKm-JqRCnxULHkXNhZg0J-z9ZZMEdCkFLywW3IOY02izSiU8R7i04SHT6xUgoWNHpVMayRHofTYZIA4JjI4eSqZizZmhVMeYhWhilkSBsas6ZSsIAq02TEzCOzmQeP2ao1+3EonSrufE-x3zYHVPRcUhsWLDyaqedq154KlWZKXibVVEpqBBhIAAdSFt4yFgjt671ESPFFPy0VpIvl8a+GKAWfLdSI-eMLvWFPRX6q+XdanqEtSvdV78jVepNfiwNPZSX4PaeS4hrSqXkO6VQhltCmUDIYUw1qBEOUTN7iq3ZLjmnNGhNJOEKUwirV2gEfa-V0rrU2hcGVPZuVCt5QTMxos1lsGWbY+x4rWAbOOQi7mU7gTROddSAg2xtRhltI5Cg2AyCG2mmWawDAzQwCHQC+t8reEbvjje7WaqEX8PuSm8Naa-l6oyZkwF77cVwt1TcF9vdg3CL3rNc1L8TH+u0VB-WWrQXKJA+qaNiECTUp-VSb9GS6nEvg7gwhIGVxbpgDu9Ojk40kMJdR1RolMDqxHYCMd-LJ3zpnWKxZGyMO3yY3zEEz74OHNvXsq9O45VPqXQR39b6A7AqCT6t5OHMWAqEe6sNAHFNqGjdiG+xGs3LoM+ail+DaPNiMwKTpVEzP0X4joejNwRggEWGRuAiAACycND30jQCAc4QA)
 
@@ -82,9 +74,3 @@ Skeleton have Pulse Animation Effect to further decrease perceived duration time
 ### Additional info
 
 [Embedded content](https://mistica-web.vercel.app/playroom-desktop/preview/#?code=N4Igxg9gJgpiBcIA8AFATjAbgSxgdwBUIIAbAZwAIALbWCgMwjTBgBEYyBrAFwgAcKAegB8AHQB2SKNkwUy3AJ4kYAXmDAKeWtyrwKAdgCcABgA0FCJhhp6JCHj2iQNKLHFOKAX09jxFCkgAwgCGaBAArmQwJBL+-lo6AELhJMrcZLFx2NwwALZkKNYowQDmquoUuRAARtjKegDMXp6Z-tl5ZGoAgmhowQoAdPRhuQAUGsriJTqNXuajAPrmtAAeAJQUKsIUo61xSKzB3MEhaFB7cRTc2cpqF5cUANpOALIAt-LYYMEUgRC5uXC4myCic5icf3E3DQ2Gq4RyVwgFHen2+YIoTgASjA+ExuBQfskSk4ALqPVYk+7+Fp+B7+WBkMAwvjXCDiO60un+Z6crn+JwAKQg2D8Ly+YTIEHo+JR12+FAIMGC+QJ4igFDAVCOFGkGDA3BICk02SoFEiYKpDycXVcFBK4Vo0RFHAsaA1-1x4hgUMovGRHzlwQtvL5TgAkvQKAoIgwRergn5rGE0OYMLi0PjsoiKNhcnwwlYrlQYHIFPI8sG+f4yRTLTS+cEyFFuByqwEw7lSjBLZctFAdGoAKwANnrbYodmC0imADFgqlqsEwJw1PR51Ex22yMxW+PuT2uU4qNxuHwyPBBII+ngBiUTeE4VFmGyclCBpBcoJFcpGMDvoJcmwVFggAWgZbASnEQR8xgED82gcJ9WwNlBFve9qivDgImYDhBESGdBA-QFgUUAYyEwYkQFMA86SPE8zwvK9ghvO8dAfSJrEgKFvW4d9-i-aIYF-L5ggAoDAzAjgIKgmC4LCKBENZKC0LYjCMElcIcLIPCCK46FYXhGAyIoys9ziOjT3PS9rxUqh2KfPSeL4z9vyEtkRLE4DJLIaToIwOSEKQlDbIfTCNK0nTBDhEpjMo6iQyrGsoBWSkErpTcuREOtLThE82QAGRFFdgAPJBkjy8RCvETgaIoL1CGCao1GhcIYAyvkyE7VJaqoDB6F3PceTM8znHoqzBByZUyAGQCmQgSVpWcwQSAmpVPwARkMABSBopwAJhgBph2MfRggaA6wAAFnW9bqgADmqehLsMPanoaMAoGMegYGMMAtsu4wdAwKcBmOMBMD2wi2SsNAyCOZDxDIAB+EownCPgwygFQYD24dB2+wxDBAl7DHoEDLsHKB1pAu71sHS6QOHQnh2e4d9Eu4IAYAMlfBNuExlRDHZy7juMWCGh+hnnoOkDF2Cam9sHGAwD2imwGHeh1uMUzhoshjL2qPo1TXfUmEGHIf3c74lqgCAwHCXIeMEda7pFgBiKGoRhXKYEEKh7BA3gQL073DJ1sy9fG1i7OqJbXOE-9AK88DIMEICyFa7T6sI-35u7KjaurclktSvd2oeXw92AZ4QECLV8QSU1zSojEQGxKdKiYfPwTbnE8VJYuUvLy4kDw+FeEqorK65cust5NY1jHOfR+kTBfCokAdDyOBEHjq3ghATwgA)
-
-[ComponentsSidenav](/d/iSp7b1DkYygv/n-a#/components/sidenav)
-
-* * *
-
-[ComponentsSkip link](/d/iSp7b1DkYygv/n-a#/components/skip-link)

@@ -5,50 +5,45 @@ source: https://brandfactory.telefonica.com/d/iSp7b1DkYygv/n-a#/components/carou
 
 # Carousels
 
-# Carousels
-
 Carousels allow several elements to be grouped together in a reduced space with the help of a horizontal scroll.
 
 The carousel is understood as a container that distributes the elements within it horizontally.
 
-We recommend do not use more than 5 pages within a carousel.
+**We recommend do not use more than 5 pages within a carousel.**
 
 There are three types of carousels:
 
--   Carousel (the standard one)
-    
--   Centered carousel
-    
--   Slideshow
-    
+- Carousel (the standard one)
+- Centered carousel
+- Slideshow
 
 ## Carousel
 
 [Embedded content](https://mistica-web.vercel.app/playroom/preview/#?code=N4Igxg9gJgpiBcIA8AFATjAbgSxgdwBUIIAbAZwAIyALCPAIQjVjQoHoA+AHQDskpsmXhSoAXAJ4kYAXmDBhIigCMAhmADWAczQQArjyjwKkEkzIA6VRu16DAGgUilTFgBkYAM1FGuIAIwADgAeVKTYUL4OPIrKLjBoAMKkTEYmZuYCOCxRjhQBEGTYotgQPD4gHthBMBEgUTFo2JrU3hQADPWKeOGi1OUATG39wZG51DBNLeV+bW2Y1KPRFAC+y7zcS0iMIQEqUAI8mgAasn4AbMt5eweaAJqnFxsx-IJikjJyFOOTrb5gKiQwAAKGZzagUAC0FAAnG1ggBKXwrZZPGIUJAAZVEanUVF2YBkviUMFEeBgMB4vlRaPRWJxeLUH3OKNyNMxMCkYFErJpFA8uhIJAA6j0FkteYoeCoALaEipoXRFMi+Hk0kgqYkkaS+ABqKkaKh4ogoelEhVgKvFEoomABug+mhJdNEMCBvltBqNAHldGbwjBIhRfLAPCoBdyQPC1laJaUEtRDY69SR7bIgbaUzB4RRpBwqE7sS63SAPdhDaIfX6LXUbXas9HrYoIAFiqUyLIANqq3nAWuZ8ohsMkCN2CguoK-EAAEU8Q4jK06jZEvYz9vKSjQhtqo-Hk-om4MSOWi6XK7r5QBLrQUuKmADNd35QAgsP4jfBPeF92aWf+0GQDwMCaCot73juMATuUAByQEgR+R4no2v5rv+soCCogaPv+ACyNRlgh36KAAug21qcIRSAAJJGkB8QAGK4CQEQxry-KCiKUC9IRIhSrK2ogEUMDSlBujSpaS4UOqmr8ZRLrSpQPCicSaDiUug7hsmqbAI6ojOq6viCcJom+NmAD8pn-ucvikY2cYJocMCaR8ZAFiB+kCXJIliZGNm8uRLHPNRLqOmgDEcsxElscKorcRQvFyoZKAqI6qmNlJHIyXJeTxFcKUgLF6nDk5sg6XpxaJcl95mRZvj9NZsV2Ymjl1rILm6YW7kVXlUaEf5jbspy3IBWiUUcVxw0xPF-G7I6XoeB4bWpda6Var4SWOhQc0LSSFBAthEBKNgUgmjwJDiIi+UTYoq4Oq5Ra+DNMBbYtkYUOZ-4YJoAr6vVV0iI1DnFcAbVlQ9lXPSSJm+bGLYlDw7bAF2f2KMhMDlJ930qQ+EGTgASkBmMEcjy59ihvjqmgeXgZB-6uPqeVfsjJG9dSvJIPGMAaM4QSxWA4waDUJV3e5kBGjo5CYQqMBvRZ+ghtggFQD1yMA46rXC8WouiOLyo+bFU1-KU2ukLrhGsxKSRiybFFsBzXMQEE5touz-PqNzvOu4L2ka0SApSGakv2jLFBy54Cs1MrEmq85PsgEofskrrkdLgbccJwHl2Nk7NLrdL8eConNt227DvZ4oLucyXPPI3zlde6VHXFmGojNuq4iB9L72+Eg3B6yrPDxk16vtW5Te+q3Kjt33Emp83E9T2bsVPuPARt+iBA4-0xjJGgshpGgFi7hinOlFA+riCiQIAKxkPCSBsBvE79GXIj38X3MbBR78OwV2BkBqUgoCyAAIQN1Hr4Oeq9J4d2To2WuAsgHexHvdEAphmwd2Dt3XusDrTR2HqDVBxAAhQ31jKOUaDiGZ2tC-RQrgiFF1dh-L+jCf4109ogsBKCPAYDAnyAELkcGxgHvZNWwNY7cPJCQ5GqcJH3kXsjOiPD16b23qYXewB96HxxsfUWZ80AXw4HtA6R1palDOnfB+m8aFvxYY7bs986QaDLsAUBsctY6xgW9XaFFqIkHDgyAksgAAcLJkZbAdlcfYCtNBEACLIfooSJKv0oqLaiHgmDSjgqUfGX0KaqKYHvHeFgNxbkuIUAAXkyC47AaGvzYNsWpyiJx+HyeozR5gj4nwMOfRJSShTjGiL0aW7iTYUH1NLag-oxzjAoBgMg+R4bYCUMdF0MoKDSl0GQY0FIyC6AwNMgMxMxlgAJGQQoh0-ESBNB4aZf8xkt2lNgMAyhFRMXMLFe+j9RB+GsWwXx4cy7ZiMKHSoitobojYI49QrN76ZFRPfBpvBYWCA2C8IQSwtnvFkPIK0VgtA6DlkYIEQJsy5goDimkZBuiiD5rtTh7lSzlkrOaKq2YKW8n+C5f8hUIzwEIhgUQezojtLxTYOWABubsnLpZEgPLUPlV0BVCtacUnEYqDD7i3JK4a0r-yXjfHBO8vgFWNiVdeFVlg1UEoMC+K8747zaolLq3wgFgKgWNfykkyqRVWtsFAGCbqPyOo5SoLlvg0L4QQJ6wV5rfB7JIECFoogAhkHgGwNgAQnm7OlOYAItAW5kDYDMfoAAWItQwS3Zivm0AApBQatdaeAQAhBgAIMAQK+GDTEXyyx4QkpPN0TifR-z-EBCCWYdaoSDGGEEC6J5vjNEnKO4EoJ5iQnrQAdgRIsGIAh5lt3KB4KQPM6i5AAFabOKB4cQlsXRGnKASGiWMTwAiaDwWSQlU0jopFeHdTY7xoCPXQcokz9gUj-asdYCgkAEHGLKPUnpjSMqNELZBDL9Rlm9L6FlUMYX43mW2D8dNxCmidpibEGgAlVN6WyBI+o9AuRIIRaUxipC5whqIVDBDHocakY2WRXHG6+FkXx60kC26yFivSseLcoFT2qmOKWsURAWXZUkxQxRZRGGrbMRCSSKFGGk+Tehr13quLQzJ+eJk9ONnBRKIwoZyCHNs4RQyZAUDxFzpJ5GRmAKlC8vEJ5JkvEgvDlACgRgADUvmuq8NqiZQidmuhFGoLenWgnwHgCNh40zFltb2iSyIal1B6DpwRr5-O-sk7B3yzAQrFA3OyCfGgTc4hzDcIgNKN0yNexSEOL0QzsdDJeWC+9c4jMJJAgAPqjnCLOnMeZuvqaQLhdCdHmDKY00UKQkmQDrfC0iSLu05sUCO34QRakYBkDAI0WGpRvPqZiEjR7aJfB0MOBQWA13butkGTjaZIE+GCkoArMceAICSXDrrGzSTfAzm+9gO7f2Jx-peyIOHV2buI9+2OHGqO0cY4R0j3HKPT1HJpITrHxPdz45e5Tn7cMScjk2zEIiHY5tERZysLnEaVAPbR1RTJKVydojIGgMA-O0eKGe1L17IAk0prTRmrNolc35oKGwIJsw2BnFmKZbA0pNDSDqiAU7DWoBBBh3T+Xohk2pvTZmsA2a1cQALZr7Xuu2j68N9IEth3zeW65xKXwCv7fK6d6rvNruNda7aDrvXBujdnH93Nq3j2Q+28Vw7lXOao9u9j-Hr3ifpBBJTxbtP6mM926V4753eeY8e4Tz7mYZfA8i+Dzb6v2eI+5-V4WgvnvvdG78Cbs3qeg9ojZydutZxOft8UPVxsoa21clxlk-i5x4DQiWupvqj3F9onjrb0orgFbqEl49rYvoW48FPzwXEZBMmChOugK7CMSULfJasRpEp9r7NgNiEdMqPPgitfifmfj-gvptnvo2IiFdBdiIDAeXJChRtCrkPfPhgsoUHeMRqRtBg-HBs1IhqimwHCrwHUCAEMrKAgCAPtDgFsvqCAMsEAA)
 
-A carousel has a wide range of configurations that allow you to adapt the component to different needs. Remember to provide these configurations to your development team!
+A carousel has a wide range of configurations that allow you to adapt the component to different needs. **Remember to provide these configurations to your development team!**
 
-Free
+**Free**
 
 The user will be able to scroll freely, i.e. the elements do not conform to an anchor point.
 
-Paged
+**Paged**
 
 Makes the scroll of the carousel 'paged'. This causes the items to be anchored to a certain position on the screen and for there to be some friction when moving to the next item.
 
-Autoplay
+**Autoplay**
 
 Causes the carousel to change items automatically (5 seconds by default).
 
-Loop
+**Loop**
 
 Means that the carousel has no start and no end; when you scroll past the last item you will return to the first one. This option is only available when the carousel is in autoplay mode to prevent it from stopping at the last item.
 
-Page Offset
+**Page Offset**
 
 Manages the quantity displayed by the next item. There are two possibilities Regular and Large.
 
-Bullet points
+**Bullet points**
 
 You can show or hide the circles in the carousel navigation.
 
@@ -60,25 +55,25 @@ Full-width image carousel.
 
 [Embedded content](https://mistica-web.vercel.app/playroom/preview/#?code=N4Igxg9gJgpiBcIA8AFATjAbgSxgdwBUIIAbAZwAIyALCPAIQjVjQD4AdAOwoqSm0xcePMgBcAniRgBeYMCHCeAIwCGYANYBzNBACunKPAqQSTMgDpVG7XoMAaBYqVMWAGRgAzUUfYgAjAAOAB5UpNhQvg7cihTOzDBoAMKkTEYmZub8OCxRjsIBEGTYotgQnD4gHthBMBEgUTEUaNia1N4UAAwNMXjhotQVAEwdg8GReTzUMC1tFX4dHZjU49E8AL5rChyrvIwhASpQ-JyaABqyfgBsaxQHR9gnAJoX19uNfAJUElKywBRTM3avjAKhIYAAFPNFtQKABaCgATg6wQAlL4KBs3o1eABlURqdRUA5gGS+JQwUR4GAwTi+LHY3H4jREtQyYBXNb0hm8RJTDTOIITblgPnqWqyTQUvEqUQwcHAsqiHTkSIUJW6GAUAD8Woo+lgVU4tRRmx23IoZV5KhObLIUvxsvl4EVyrIvhNQoZnBUAFtSc7OErSG6QJ6YlzzclA66w4okAB6XkwfkQIIR7FIJMpwVm4Wi8XASWiaWOsm6EhSUQhuxqtAa7W63xIDggD25hmW6jWyWyO3Fh1yssVikhtvmxTev3SXwqXSiCABEgqcS+WPCdMMlAqSWxcuVt3tmIJrPqAUbo8ngVrxQi5NiqAS+0ywcgWfzxfL1XqzU6ihNltjuOPCdt2tpPqWr5zguS4rq2ppATwk7+m+0GfqGh6KOejQAIJQR+4i8AQMBBKIADMxgpGgsjpGgFiyiROLJmUUAqGg4icuCACsZAogmREkaRWHCMeopnlw148qJqYSTw-BkCoShSA+wAAIRFiWL4ofhX51jAgFAbeGgFupA5OqYC46fWv7-u68EISBNq9uBL7mQEtkyRQSHTiArmrhh64ea4xBuf5PAiXeYn+Qm0oaEJFCqSZz5OpA0bBpZenahQ8pRQAkpwJAPJqZDEmyAAcnISUgey3IcxyaEQASyIMFWhcJOUpXlHhMD6MqlJwABKMCaOWrEUaYVHADRFhKGg1pQDcRQAF5shyFDxnFvDxnsG1IPxoh+GNTDUZRdHEcWTEGKx7EbTwADqUzcP0mopUG5AUKxmrUOEmpPU0MDFWURSKT9MC+hQPq6GIFA0mQugYGqUweWoJJkED2AFRIFoeAj2CUDKEA+tgYC7ujUDmJV8Z7X4QkJnlBVGueKIUEY+qeIV81htFTLqOmCZZFyCbbQofMCFiHyCDsYiSGy8i5lYWg6PqyTjWkJ2WASNj6t06x2QL1W9FA-SyJxCKvEKSCDQDnBFJgMCuMueiiOeSAxYSxWsi8LXmi7BWwDQdASb0-RRq9ZCPv2SUKqlKqtg2tYanZ5paTBsgeYlEHJ2hTO-t+Hk8LqssIdiJR+kYnELF0ecxK5Rjpy5wXunHanOU6mewSi2tFxiVdGB4oJ2hJifckH1D0HuI7hxpTpKOPVaNznulDwyxQwD6YfAAA2h5SA5T1kpVyoxXJqI-W9RA3lXPACJ+V3VBoGA3ltKIARkPA8bxtge--eY+jFUuNDmEgD6eMARaDzlhH4TifgADspUAAsfgkScUGHAjosI4HQMGAiUqpVVBKCgB4BEWpqgFSUNINASgIHmEGOYPwAAyao4RpAAFlOB4CCMwgAVthUiHgAAi9BSrMIABJBEWgALVugAMXEI8QY1BSoADlThBFKmAAA4gANUwBooIJAPBaN0PwwRxjSoeGwgAUlInwqxfC6EoWkF1NAPVRB0KqKIaQYAdABDoXgaQ5cOh0IAI7SEuB0G+CF1qd29rvbcMAD5HzACfM+F9LhXwiUXMg99H6iGfq-d+n84kWF-h+ABQCQFgIgBAzipFSKDEGJgy48DBilVhIQ2oHQkQdA8EoUiShiF6OwGQihVCaH0MYQ+Vh7CuE8NMSIoIeAVDqKREocQfg8CPFulAfRoizGGNMR4XZ9ioKOO6jKNxxRPHeN8dIPwpE4GDGCdIUq4T0JFyidvWJ+9WqKEPgEY+p8Sjn18Jfa+byu5ZIfr4J+L834fy-sU62pTqCAIJhUiA4DIGlQRJAy4LScEmzaR0MASgOhQFKoMUllxOIDNIeQyhfhqG0IYUEJhUyOHcN4QIoRojFnLI6Ks9ZmztmHNUQYzRRjuWitKsc+cpznHnPcVchcNzoGYKeS8jJ44Pk-N4F8+JuqeB-IBSkkFaSwVV0hTkvJcLCmSkRX-Q+KLymgIxVUvwcDOLQLuTAsJarBiwmgR0GBYBLh+BeR4DoNKSFDPpaM5lEyWFsI5bM7l8y+UrLWRsrZOyxX7KlUchxTiXEXI8V4lVfiYEdEuBq15HkdVFx3l-BJ-ykmAtKKk9J4LMnZOhbk2FBSEU-yRf-Z1aLXWYrgfcuBCI4GlVgV66BsJSqXDAIMPpJLq1KCITG4ZDKmXjNZZM5NMyuWCPTUszNQqc3SvFZKkxhaTnFsVZc8tPjK3QNQbWrV5oG3jgALpLxiOtTm8ZXa83jJbAo1sBB2wdnOAWW1Uxi3jPzLgCZ0BYFwIQYg5Btj1BAE9P0CAQDMIgDgMQrEQBrCAA)
 
-A carousel has a wide range of configurations that allow you to adapt the component to different needs. Remember to provide these configurations to your development team!
+A carousel has a wide range of configurations that allow you to adapt the component to different needs. **Remember to provide these configurations to your development team!**
 
-Free
+**Free**
 
 The user will be able to scroll freely, i.e. the elements do not conform to an anchor point.
 
-Paged
+**Paged**
 
 Makes the scroll of the carousel 'paged'. This causes the items to be anchored to a certain position on the screen and for there to be some friction when moving to the next item.
 
-Autoplay
+**Autoplay**
 
 Causes the carousel to change items automatically (5 seconds by default).
 
-Loop
+**Loop**
 
 Means that the carousel has no start and no end; when you scroll past the last item you will return to the first one. This option is only available when the carousel is in autoplay mode to prevent it from stopping at the last item.
 
-Bullet points
+**Bullet points**
 
 You can show or hide the circles in the carousel navigation.
 
@@ -92,19 +87,19 @@ Carousel of centered elements.
 
 This carousel forces the elements to appear centered on the screen.
 
-Free
+**Free**
 
 This carousel cannot be free.
 
-Autoplay
+**Autoplay**
 
 This carousel does not have autoplay.
 
-Loop
+**Loop**
 
 This carousel has no loop.
 
-Bullet points
+**Bullet points**
 
 You can show or hide the circles in the carousel navigation.
 
@@ -125,9 +120,3 @@ Using custom controls the responsible team must ensure the accessibility of this
 ### Additional info
 
 [Embedded content](https://mistica-web.vercel.app/playroom-desktop/preview/#?code=N4Igxg9gJgpiBcIA8AFATjAbgSxgdwBUIIAbAZwAIALbWCgMwjTBgBEYyBrAFwgAcKAegB8AHQB2SKNkwUy3AJ4kYAXmDAKeWtyrwKAdgCcABgA0FCJhhp6JCHj2iQNKLHFOKAX09jxFCkgAwgCGaBAArmQwJBL+-lo6AELhJMrcZLFx2NwwALZkKNYowQDmquoUuRAARtjKegDMXp6Z-tl5ZGoAgmhowQoAdPRhuQAUGsriJTqNXuajAPrmtAAeAJQUKsIUo61xSKzB3MEhaFB7cRTc2cpqF5cUANpOALIAt-LYYMEUgRC5uXC4myCic5icf3E3DQ2Gq4RyVwgFHen2+YIoTgASjA+ExuBQfskSk4ALqPVYk+7+Fp+B7+WBkMAwvjXCDiO60un+Z6crn+JwAKQg2D8Ly+YTIEHo+JR12+FAIMGC+QJ4igFDAVCOFGkGDA3BICk02SoFEiYKpDycXVcFBK4Vo0RFHAsaA1-1x4hgUMovGRHzlwQtvL5TgAkvQKAoIgwRergn5rGE0OYMLi0PjsoiKNhcnwwlYrlQYHIFPI8sG+f4yRTLTS+cEyFFuByqwEw7lSjBLZctFAdGoAKwANnrbYodmC0imADFgqlqsEwJw1PR51Ex22yMxW+PuT2uU4qNxuHwyPBBII+ngBiUTeE4VFmGyclCBpBcoJFcpGMDvoJcmwVFggAWgZbASnEQR8xgED82gcJ9WwNlBFve9qivDgImYDhBESGdBA-QFgUUAYyEwYkQFMA86SPE8zwvK9ghvO8dAfSJrEgKFvW4d9-i-aIYF-L5ggAoDAzAjgIKgmC4LCKBENZKC0LYjCMElcIcLIPCCK46FYXhGAyIoys9ziOjT3PS9rxUqh2KfPSeL4z9vyEtkRLE4DJLIaToIwOSEKQlDbIfTCNK0nTBDhEpjMo6iQyrGsoBWSkErpTcuREOtLThE82QAGRFFdgAPJBkjy8RCvETgaIoL1CGCao1GhcIYAyvkyE7VJaqoDB6F3PceTM8znHoqzBByZUyAGQCmQgSVpWcwQSAmpVPwARkMABSBopwAJhgBph2MfRggaA6wAAFnW9bqgADmqehLsMPanoaMAoGMegYGMMAtsu4wdAwKcBmOMBMD2wi2SsNAyCOZDxDIAB+EownCPgwygFQYD24dB2+wxDBAl7DHoEDLsHKB1pAu71sHS6QOHQnh2e4d9Eu4IAYAMlfBNuExlRDHZy7juMWCGh+hnnoOkDF2Cam9sHGAwD2imwGHeh1uMUzhoshjL2qPo1TXfUmEGHIf3c74lqgCAwHCXIeMEda7pFgBiKGoRhXKYEEKh7BA3gQL073DJ1sy9fG1i7OqJbXOE-9AK88DIMEICyFa7T6sI-35u7KjaurclktSvd2oeXw92AZ4QECLV8QSU1zSojEQGxKdKiYfPwTbnE8VJYuUvLy4kDw+FeEqorK65cust5NY1jHOfR+kTBfCokAdDyOBEHjq3ghATwgA)
-
-[ComponentsCards](/d/iSp7b1DkYygv/n-a#/components/cards)
-
-* * *
-
-[ComponentsCheckbox](/d/iSp7b1DkYygv/n-a#/components/checkbox)

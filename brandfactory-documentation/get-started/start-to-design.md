@@ -5,34 +5,34 @@ source: https://brandfactory.telefonica.com/d/iSp7b1DkYygv/n-a#/get-started/star
 
 # Start to design
 
-# Start to design
-
 ## Hi, designer! 👋
 
 We have developed a suite of tools for the designers of different teams to achieve consistency across Telefónica products.
 
 These include:
 
--   Figma libraries with all available components
-    
--   Documentation related to the use of components, available under the [Components](https://brandfactory.telefonica.com/r/piH_SOvBj-3Agcx51zDoj-d3wa6z0FhaDRh-BZlrBng) category
-    
--   Figma materials including starting guide with Figma, UI Kits & Templates and more...
-    
--   Mística discussions to evolve components ([visit contributing guidelines](https://brandfactory.telefonica.com/d/iSp7b1DkYygv/n-a#/contribute/how-to-contribute))
-    
--   Mística team support in through [Teams](https://teams.microsoft.com/l/team/19%3ad2e3607a32ec411b8bf492f43cd0fe0c%40thread.tacv2/conversations?groupId=e265fe99-929f-45d1-8154-699649674a40&tenantId=9744600e-3e04-492e-baa1-25ec245c6f10)
-    
+- Figma libraries with all available components
+- Documentation related to the use of components, available under the [Components](https://brandfactory.telefonica.com/r/piH_SOvBj-3Agcx51zDoj-d3wa6z0FhaDRh-BZlrBng) category
+- Figma materials including starting guide with Figma, UI Kits & Templates and more...
+- Mística discussions to evolve components ([visit contributing guidelines](https://brandfactory.telefonica.com/d/iSp7b1DkYygv/n-a#/contribute/how-to-contribute))
+- Mística team support in through [Teams](https://teams.microsoft.com/l/team/19%3ad2e3607a32ec411b8bf492f43cd0fe0c%40thread.tacv2/conversations?groupId=e265fe99-929f-45d1-8154-699649674a40&tenantId=9744600e-3e04-492e-baa1-25ec245c6f10)
 
 ## Get Figma access
 
-![](https://media.ffycdn.net/eu/telefonica/7fvenVocmnDdghSoeXD8.png?width=1000&format=webp&quality=80)
+![](https://media.ffycdn.net/eu/telefonica/7fvenVocmnDdghSoeXD8.png?cid=frontify-mcp&mod=v1/contain=640x640)
 
-For viewers (free)
+**For editors**
+
+To use Mistica to design products, you must have a Figma account and an Editor license.
+
+To obtain an Editor license, please contact to [**epg@tid.es**](mailto:epg@tid.es?subject=[New]%20Figma%20Licences)
+
+**For viewers (free)**
 
 If, on the other hand, you have a Figma account with your Telefonica address (@telefonica.com) and only want to have fun trying Mística in Figma or access to view projects opened by teams (viewer), fill the following form
 
-Get viewer access
+**Typeform**
+(no readable text)
 
 ## Materials
 
@@ -44,17 +44,17 @@ Get viewer access
 
 ## Which design library do I need?
 
-#### Native OS
+#### **Native OS**
 
-If your digital product is going to be developed in a native OS for iOS or Android, you must use the library corresponding to Mística Mobile.
+If your digital product is going to be developed in a native OS for iOS or Android, you must use the library corresponding to **Mística Mobile**.
 
-#### Webapp
+#### **Webapp**
 
-If you are going to develop a webapp that needs to have mobile and desktop views (with different breakpoints), you will need to make the mobile designs with Mística Mobile library and the desktop screens with Mística Desktop library.
+If you are going to develop a webapp that needs to have mobile and desktop views (with different breakpoints), you will need to make the mobile designs with **Mística Mobile** library and the desktop screens with **Mística Desktop** library.
 
-#### Website
+#### **Website**
 
-To develop a website with Mística, you will need the Mística Mobile library for mobile views and Mística Desktop for resolutions higher than 1024px.
+To develop a **website** with Mística, you will need the **Mística Mobile** library for mobile views and **Mística Desktop** for resolutions higher than 1024px.
 
 #### Mística design repository
 
@@ -62,21 +62,27 @@ To develop a website with Mística, you will need the Mística Mobile library fo
 
 ## Mística Catalog (native)
 
-With Mística App (for iOS & Android) you will be able to test components directly on your phone, helping you to understand the interactions on the device where the user will consume the design.  
+With Mística App (for iOS & Android) you will be able to test components directly on your phone, helping you to understand the interactions on the device where the user will consume the design.
 
-![](https://media.ffycdn.net/eu/telefonica/xVwYLMrm6jNN5KUF4pjJ.png?width=1000&format=webp&quality=80)
+![](https://media.ffycdn.net/eu/telefonica/xVwYLMrm6jNN5KUF4pjJ.png?cid=frontify-mcp&mod=v1/contain=640x640)
 
-[Download for iOS ](https://install.appcenter.ms/orgs/tuenti-organization/apps/mistica-ios/distribution_groups/public) [Download for Android](https://install.appcenter.ms/orgs/tuenti-organization/apps/mistica/distribution_groups/public)
+**Image grid**
+Scan for iOS Scan for Android
+
+![](https://media.ffycdn.net/eu/telefonica/xsBxwsdw9x7SRothd7Wh.svg?cid=frontify-mcp&mod=v1/contain=640x640)
+![](https://media.ffycdn.net/eu/telefonica/rcwM2PnadGLTyv3p8KBi.svg?cid=frontify-mcp&mod=v1/contain=640x640)
+
+[Download for iOS ](https://install.appcenter.ms/orgs/tuenti-organization/apps/mistica-ios/distribution_groups/public)      [Download for Android](https://install.appcenter.ms/orgs/tuenti-organization/apps/mistica/distribution_groups/public)
 
 ## Storybook (web)
 
 With Mística Storybook you will be able to test components directly on your browser, helping you to understand the interactions on the device where the user will consume the design.
 
-![](https://media.ffycdn.net/eu/telefonica/AqpiNj1qRkAFw1bd39zF.png?width=1000&format=webp&quality=80)
+![](https://media.ffycdn.net/eu/telefonica/AqpiNj1qRkAFw1bd39zF.png?cid=frontify-mcp&mod=v1/contain=640x640)
 
 Storybook have the entire catalog of components in react technology.
 
- [Visit Storybook](https://mistica-web.vercel.app/)
+[ Visit Storybook](https://mistica-web.vercel.app/)
 
 ## Playroom
 

@@ -5,23 +5,17 @@ source: https://brandfactory.telefonica.com/d/iSp7b1DkYygv/n-a#/fundamentals/lay
 
 # Layouts
 
-# Layouts
-
 In Mística we divide the layout components in two main groups:
 
-Full page oriented
+**Full page oriented**
 
--   Responsive Layout
-    
--   Grid Layout
-    
+- Responsive Layout
+- Grid Layout
 
-Content oriented
+**Content oriented**
 
--   Grid
-    
--   Horizontal Scroll
-    
+- Grid
+- Horizontal Scroll
 
 ## Using layout components
 
@@ -33,41 +27,12 @@ The following example mixes multiple layout components wrapped inside a responsi
 
 The responsive layout center the content applying the correct margins in the horizontal axis for each of the different breakpoints defined.
 
-Mobile
+**Table**
+Mobile, Tablet, Desktop, Large Desktop, Extra Large Desktop, Breakpoint, 320 - 767, 768 - 1023, 1024 - 1511, 1512 - 1831, +1832, Horizontal margin, [responsiveLayoutMargin](https://brandfactory.telefonica.com/document/1846#/fundamentals/tokens/spacings), 32, [responsiveLayoutMargin](https://brandfactory.telefonica.com/document/1846#/fundamentals/tokens/spacings), 64, Auto
 
-Tablet
+**Embed**
 
-Desktop
-
-Large Desktop
-
-Extra Large Desktop
-
-Breakpoint
-
-320 - 767
-
-768 - 1023
-
-1024 - 1511
-
-1512 - 1831
-
-+1832
-
-Horizontal margin
-
-[responsiveLayoutMargin](https://brandfactory.telefonica.com/document/1846#/fundamentals/tokens/spacings)
-
-32
-
-[responsiveLayoutMargin](https://brandfactory.telefonica.com/document/1846#/fundamentals/tokens/spacings)
-
-64
-
-Auto
-
-[Embedded content](https://mistica-web.vercel.app/playroom/preview/#?code=N4Igxg9gJgpiBcJgApkEoAEBeAfB4AOgHYYaREDOALhgEIBKAogIIDSACgPICSAcgCoBlbBgDaxUqUIlJpALYBLIvAwBGABwBmAEwAaCbIwAbAIYAjGEZUEQjAB5UATiYwAZE44DmMDABEYFADWVBAADjb6MrJUCjCO1iCmXjD+QSHhIJGGGCYAriEqTrkwWZIAvqVSGIrKagCsqnrG5pYJ7sl+AcFhERgxcQlJ3qndGRgVBlU1KqoADNoALLrNFlYYNiPpvf3x6yCwaT0g45X41UoqAOwAbOrLpqsJ-OZGMFTbsbs2VC9vNieTM7TDCze4tNY2ACyEDMCleHwGezkMLhMH+ExkAF0ANzEAzkagYSHMAAaAH0AMKcASMAQiVSXWYLXEyAk0QQU5iuRgibQAOjqLPxEEoNAA7gooFQABYiUIeCgwbhEKjIbxUQQ-KgwZA2WiOGAmQKhCBKd6ZPY6WY2NBoFmkNk5MAxABuPiwdCYbC4fCEfIAZkooKgzKFMLgMBKpbKcB7Q3yanbhaKMAoKMx8hBIR5PEoRCZnQo3Xy8iFsFgPUUYELWSLCYrXs6AGomIzFESaxxKTzIAuumAJvMVj2zDAAfgwVowKj7RYHiftZDrNAbMGdnFCMTrIlEfL3DBYHB4AkEmL5BrdjkV6ATJlCIbD2DwyGkshdreKKk73eQ8Zq5ZHcdJ20UcVD-JQ0FObUHDA0I+QeSxSjKW0awdZcMCCJReBMOR3T6aUYFwvlMKIbCiJCVwIDFOIKRMa8k1rFMQkCGAiAAVUcIwRAAA2lKgqFCCh4AAemE5wxT5XMZVyMxckVRxyG1FU+UgORhP4SwYH9EUFDAExhMUahdJMABaA4FE8IgxK0ihhIIkwoFs0JHGgXJCxFYTmNY2yABJgBIsiYDKPkACsKBFbjUKXFMDSIWBHHcABPCB8hEZA5BzJRoVhV5lgyrwlE2MJwzwV9JFEjB2F0wJ8J8LtPD46pMpId82x8Mw6JgKAMBFWqMIUORclMbVurMA0jRNM0+k+PlAUdHZswKkgPTK2RkRymAVHy3MiGy1FTlIH4zFeKgVB0A6MAOUYtuaorQguoYUi6dIVGuJZATKRc0JigIICMN0oEWnaRDTDMQiBpRAVICdtsK56eiiSRCk+CGiFEWdix2TFxxh5q9teKLvsJRTWKoAB1SUZRB9NM1RqGgOJckqRpAR6ZUKMqZMjADXC-6utRjAACoMG0L7ovrPTXigJtYjFE1HBoD0OdlYSMA5LkeQAajUABOMXHQoSWuopEUlMV6KzYp6MMFV9XuX19DDdbfnmpEHm-oBgXbc5bkMG1uZCfFmgwFJuIuoAMVeOwRFWyQoDTUJTEShJ-SjiJ6dbCyiG4bU5CEvYQ5VOJ08R0gQrkmJ-USk2i5VBJC+1RwS+yaCqGYIws-r0Om5AD6HZTWGiE1RLXmpsGs2a+mJ2ADBU5gOwZjypQrZlFRRzKNmzjnhe9lHUdSwgXplZUJ2pYFz68URg0qFyRwSF1UuMAAHnYC9Zf4CA-ooWejAgEwYiIJ4DAJoKAKC3EQLANgzAQH4hAOQJl6p8X+BQaUVFaAQEcPFHA9MpDCWFh-P6HVHBC2EhvR+pAn7xxdDgyQ1AR4wCwMAWO2RSAdTAIETwLlchxRUJAX+V4+RsI4VwuKF1sjQMwXEdBsC5AJFUKEaOvNJTNxYbICR8UTb8N4X9DBFBBEYPimIwwICwEKBFCnBQdguoqNUYdMIa8jGyAAF7KlgDvVQjjJDHz2HMWYABSGxLCyhkNUdg8hkgn70ACCaSgc4kopRoP6IaRgV7SjCbYiJ6Do7yigPHQBjDVDXDKOkjJETlQdyID4Cg8oQ6QJABYKg1FWL-EzpZHOhEKB1IbsXEAJTSkRMEJpZ0NCMlJKMCkym0oRm2KIDhBhepxrGlNCqGw0zVEISMHU-UhollmlWeEjJrViiMNXM2D8QU1ksJFBSaUJhAEwBbG1E5bxNT-x1AsnZk0VkgDQCE-phgwjgM6f5IZVANxAr+f8m2fT-lP1eewnIHc2m506TYbpPcMI1IYcABYxTLnZCfuUpQVSsV1IaU0ogNgYVQooRpBw2glz8MYXw3RfJW6DPIFADwiVikUzilRSMkyn7qXnlQbQ1KaVPzpWKnAwBlZlGAXYYV0rxX4sMMKollSJX9KflkwV0YCm3DxQc0pcKO7xTVaomojCrSQppWtEwdgCk6xAna+1pAjnYvlZaq5RAbl3O8I845IKNRaneSAbZE1lnml+T62QwltWmuElkxNqjhXwsCKm9VwlNUwCzRQ5NEA7BZuFVE6pdY4kmGSvkRNwqqFhJocAPBGBaJEHfN-QWpCaGUKLNMuhrxGHMJYUIzhKUeF7AAMThzqOHa44cdaBNUQRCyfF66tjAMgXxLpZRc3UOoBRaBF0sMHh-UIKg92eNIBAS8qcqIJGlJKWAlLMjTOCTQktVDLn9uxUO1R3jT5dRljAOWGCqCXskMuhqp0C7rs3bMfxGAuaFNmAeo9VrmoJHUCh6OB80PDoLMIsdUBtH8L0SOkRUBwNXvyBUzaPiFEYT+sol9JrZAJNo5ojBJHWXqLiFRy6Cck4pzTix-pb6TX5vwM21wWkaCDxIW6lhPbqGsdoVQehg6fV7hUt3COUd+OkG04PYeuUfXkaI9xgRcQXIJSopENV4n+mSdpaKhl1EV1UDqbheOuQ5D-BZY4ZlOirOOBswACRXca+1wBQa01dhOGwuHjgqHdnzQGzVFNppFfSyTdaiwNtU024WNczYKcucptV37NOqdkNp9Fen54GZ-vPXwCgDTuVqGiv6vnn1Ne3gkPeORMx4b-ZMk+RsoAldJk11u7dO4F27iNwwjnSnOefhmzFBZsXqCi5K6Vmg+iirm5ZLpi3elxvwNmGU54iPIBJiqVJvzFU+uVaKzQa2XMOFUBdpwdyKDaUcHIOpuRQihDiHpRU+z3WMowUF0jbLRUcpFFyxwPKLsGk8ENDwP2jtIogWis7PqPuSGABjAcGzMu2Ne19tb6afjsNy8Jetl9+lFYwPQDzTUlpldUxVmrGF1MDqYVpvc9WoCR0ayL28S0TMlDMwR0d3DiMw5CzZyiYp+MrYybTlVkYYAea811BQvn-PBbh6y6zGCIsNV21CmLNNwbxb2El6c3NfppdRpTgl2WZXlaZ-l6ZeWXS1v98H+mwrX4wBdO-T+RgKAwoYqQC+lKZDX1vvfQET9KIOWLo-X+DlGFeXYpxRTsV4qMOQFyn4JV8A0MdPJj0VeTBjmIjU7sLeeYxNAW6eJ+RUZi1kPXvGKJR4ekHi3z1Lf1qohxmoa4A-JBD6WndEQ4++ST75FddIs+FjqAX6QNPd83dxTiL31Ug98YlC5ztO6iflul9YvFbPeTPAV5r2X0-VaEmbuuMsXfsbH4P9HBGBQtYcUB39H9P9q1VRCk-91AAD40SkGJkJ0AyFMgQAZRCI4BEANJXhtIiBjIQAyggA)
+![](https://brandfactory.telefonica.com/api/file-icon/file-.svg?mod=v1/contain=640x640)
 
 ## Align
 
@@ -79,108 +44,75 @@ Align is a very atomic component to align elements vertically and horizontally.
 
 Distributes the content in 12 columns with predefined gutters depending on the breakpoint. It is also possible to define the vertical spacing for tablet and mobile when the items are vertically stacked.
 
-Mobile
+**Table**
+Mobile, Tablet, Desktop, Large Desktop, Extra Large Desktop, Breakpoint range, 320 - 767, 768 - 1023, 1024 - 1511, 1512 - 1831, +1832, Columns number, 1, 1, 12, 12, 12, Column size, Fluid, Fluid, Fluid, Fluid, 120, Gutters size, —, —, 24, 24, 24
 
-Tablet
+**Embed**
 
-Desktop
-
-Large Desktop
-
-Extra Large Desktop
-
-Breakpoint range
-
-320 - 767
-
-768 - 1023
-
-1024 - 1511
-
-1512 - 1831
-
-+1832
-
-Columns number
-
-1
-
-1
-
-12
-
-12
-
-12
-
-Column size
-
-Fluid
-
-Fluid
-
-Fluid
-
-Fluid
-
-120
-
-Gutters size
-
-—
-
-—
-
-24
-
-24
-
-24
-
-[Embedded content](https://mistica-web.vercel.app/playroom/preview/#?code=N4Igxg9gJgpiBcJgApkEoAEBeAfB4AOgHYYYD0ZGAtDRgEIBOMAhgNYAOEAlkQC4awAZjy68uEIgGcMyALZcGDCA2lNBMJkTAwM7Zr14aimGlWKlIU-nQBKAUQCCAaQAKAeQCSAOQAqAZWwMAG1zUnwMeSJ4DABGAA4AZgAmABoMABtmACMYdOiCEDsAD14GZgwAGWYGAHMdABEYSVZeCHYCjABfFNDSYAieaJiAVhjUjOzc-JAq2oamlraO7t7wyKGABiSAFjTMnLyMAsbm1vaQLp6SMP71jAB2ADY4vcnDgoBZCCyudJ0AMgwPmyf14yyuYTWgwwG1eB2mXx+f3BoQAugBuYihSySfgAdy4UF4AAtAnoVDAPHxkHVeH5ePoYMgCowWBxuHwCmkCskNgU0GhMdccfxmGAxAA3HRYej2Zzubz+AB0wiIUFQWXYmFwGAJRNJOBlmqVkUFWOuFAwjQYXClGEkuRg4owEuY6QArjpBEpZBgxZKdFkmGxODwwcKJLj7Y7xQA1N2ewL0m1EGrIf22mAmnjYLAyjYYAD8GF5GGiGal2eMQtClro7t+UAwbTEkYwOeYkm0ap4NWbDFgDBkiN+OkASYSVap1K0LM5obGR-gOv7itzsVtSQJBJU72yOVyeXx+VFKphSinoE3MdgarXYPDIQjXUiuj0waLJ3vIY2RXP5oslkkBbRD+PBoBCYSGCUIHsEq+y5BBnQCjW1xMLw7oMCQzLPhgAA8LhnlwMB4j4EAQOk0jEoSOiSMSEB4nQyiDjgqx9GQABUGCAACkXFAmR6RZNUMjCEUMBQJgPEYOxZCdKxeFQLacmkLiACefxYMAT6QtpGCCWArA1Eo7pqtEkDpMokhKnpBlGWqEE6aQWRMRojEGBAsjTDE7BFPa5GElySlhE5A4aAAwuRyimRFKhWc5DD2Q5nCSKI4hREcIAiWJAU4TpZzRLCgWkAAXlSsBFEMCU6XqJKeRsGwAKTZQ5XSyTlGAsW1pC4TYTScFImZVCpEDuvwgjuuk6QAOqEiSHXNV1jE+XoUAKamGkxI8nRzfNXVUukPA0Xo2hYAUOS8HiMAwEQHRulwNREB4hiyJIJ3gFdhgMAU207WxnGsiGHJLjGrRDtJrU-WEuF+MDhUOWNE3TfqsM6UQzCyDAr3-eyYYFMj2nwekmPBtjnIgHjkKvp6GnLk6vDxm+4MQ2EEihcSzCpjA9NU8ADp0gyhjMiAWOhqTaCM0zzbrqlL088Da4bpI4s-WQHXk-gHEYC4XCiekGCQMZH0YAA1Pa+2DlJMlq1DDL6X6+33Y9MDPa93YfR0khHRjwDbFtau7UQ+1EIdYoY6dMDnZd10gN9Et4T4MAlEkevRRpZkWUqUF0k6EhQNUKlbdNar0bqM3ErhZDx4nMcS7hle8EkODANVxKdLoRTl3XDd+3hZB7Qd1c-bhi0l-q63PL7nWD34ZsaN3kKRBpvJK7HETMEU60AJxAcvseU17zc7xLLNsxzXNe7z9KMoLwuA-yh-KwPO3l4tj8OeXl-6a-kLl33Qdfz3L9Arlx6h7SMA1mBDRGgPcuCkJSqzasADWklQrs1dNISSYM5K4VgYFVS6lNKw2soZYaJl0oAGIABiwwKGPAoRvJq81m61Qagw5qxIYB3WJLwaYYA3RgGQDEOqEpSRUAwHEOI3l5wgEqtpBSHtMgqWmIIP4RRWEOVug7J6kgeHvVntI2GAArd0uIuCCBUuFPg70dGWM+voyepBM4OHtmlAors9EyPnlOHgpF2DRHER4lqclX64VMWUdGsNJAMDAK9LhvB2DaIoPIExvCqAXSyEqc82h0hKmvOwMg7AFFKHcvkwixEyBkMLJAWAWAvDbA8DUIoNQN41AAFI1HYFwOgYAPAODiA4ChDgfAGIcFkGofhGlQAYgAVQ8D0rIDgABaeIHA9IqFkSaoU6g1HqNsBwUAHBuBUn4WQGwioAE1lAeC6Q4IgXAbA1DoDAM5Hw6DPCcDASaEoVIMDxE4Iqjg7BnIcPUAA4hAUKrAVLbJsH4BwEoJQMDObwT59R0hFWGKFGw2xtheBsAYoFwx0gAA1HhOAcAwOg7ANixiNswFZnYVIOBBWcgAinS0KSQuAe1YGcnZXAHB0BZQARwcC0nwTgKEeDOSc4kNgeluBaRAXgDgHAqRcBADwLLnD3DiEKyarApnLNCigiojxQpgBZXQD4XBmALPSBKAVGw9k1FYC0+oFChUGLAEkXgHgfC7PqAY4oDgXBCpgEkFwdgplkTxFMj4sYWkb0eAsoqYAfBnPdH0rwZy8Q1HdBUM5Az6hTIoaFdgIKhVJEkKFPEsgPB+A5ZmhwgKjZnLcJINwzA7CTUkFMtwdg6j1B8HED4FR2BEpiEVQQdBJqMQFa4Vg2xiQ+A8PcZZFQPAfAFY8Kgdh7hUBZXYPEXh6gSjXASYkLKAASRRWBOBqL8hwUzgV2CgMKooPSioCuJHQK9RKvBOG2EUIqbgbDpo+DUZt9yFlXsmlQBwNQH29NkJBuwTg3B0DxNwSDggagQGBWcrwtgKFuAgDEK97Bu28ARfUI2dApl+A8MMSabg4h4nqDOrwcQNgUJ8EKrIRR4x4iBaKhObgKGxpsKwXErAwD3HSHEGosZQobCJU4UKsYhXiZaVAbYKleAbBqG4ElCQf1ZGfQsyaRq4hnJBVwM5ghT1EriF5BwfgPgUISGMg5Kl3QLJcC0iUJKagUI1SCuIXB6hxFRWzFwamq0b1kGAIgRA4jEnMbwIdDGuAVCKBAFlEAqAwBJVSmoUAQV4iKles5CQr3bAgKwVg4gpnDD8DQ1gHxZC8BiOkYVHhBBEtjBKXgRVJDbAlCCuw2x0iQoMn4KADAYUqRiDAOILLvkbAYESs5oV7gOGGFe2MUAPAwAMRUIlUA-i5bOcMSjG8FlEoqMMDw5EnAsqkBvSQdCwDFE3dsO5wyVUgqKjUYkoUWXDBsJIOgDhZAOAgDUOwYAFm7IcL6jwd0HChR8PcSQKkWnMCSO6Sa9QGCaaSERllFRyX1HdKwDVoVocOBsAwVw+H6hgCyPUR4V6jZG3urwI2W7ZBeEeB4eoKl6grJsHiepMO8ShQ8FQRFFC7Di8eI4BwuN7EjxJBpZuGAAA+huSz3GGPfUg7DOG8Feo8DYMRhHa52ngr2WkfqlHZpIQQygPLpS7G6JkGwlTDHuFIgJkIkopQkEo7WWU7EQ1kGvRGNVYgJGGAVHXnR74qywWQWBMdy4ERgBKIiJF+KSG2maIgSF0CtWkSAEkTs4CIHjn8b3tzeEgE6EAA)
+![](https://brandfactory.telefonica.com/api/file-icon/file-.svg?mod=v1/contain=640x640)
 
 ### Grid layout templates
 
 The grid layout provides a set of predefined templates that distribute the content in identified patterns:
 
--   6 + 6: Focused in image + text distributions
-    
--   8 + 4: Used for a main content + aside distributions
-    
--   4 + 6: Used for the master detail layout
-    
--   5 + 4: It is exclusively used for the full screen funnel.
-    
--   3 + 9: Useful for compact navigation or filter left sections.
-    
--   7 + 5: Used for main content + aside distributions
-    
+- **6 + 6:** Focused in image + text distributions
+- **8 + 4:** Used for a main content + aside distributions
+- **4 + 6:** Used for the master detail layout
+- **5 + 4:** It is exclusively used for the full screen funnel.
+- **3 + 9:** Useful for compact navigation or filter left sections.
+- **7 + 5**: Used for main content + aside distributions
 
 [Embedded content](https://mistica-web.vercel.app/playroom/preview/#?code=N4Igxg9gJgpiBcIA8AFATjAbgSxgdwBUIIAbAZwAIAzCNMGAERjIGsAXCABwoAttYKZHhDwAhWrDQA+ADoA7ChSRRsmeYsVk2ATxIwAvMGDqNigEYBDMCwDmaCAFc5UeBRkg8fNjHcAaE6ZmEjBo4mwcALau7gCMnAAegqT8fgEaQWiSAMKktK6QJLRkAHQZkv4KphScEGTYbNgQctEgVNjxMFCplaYcnC0ADN1VFABeAJLOMPGuMRUjePxsPC0xAwMApMMaAL47JrI9SuKJnBZQKnI2AJqGMQBsO9XnlzYAGnePhyNIkyTYchggjO9E+O2+IyUAGUYHowGw0iM5BYIgZ3N4IpwSBZvO5EVVsWZYfp3AQYJjsbiQPjTJgLCQHAZgDYYGwoWwcTAABTo8lYzl+Nwge4Aanu7gAlPsjiMmlkeBYrjAAGr0xmGMis9mcnkgDH8qlSmkaLgNJpkQwAbWNpmAFDpDJgLVF4pAvgo3nibGdFBFFHuFAKDgicjI7goO3mkNt9rVTqFAA4RQAWQWe72J30UZOB0jB0PhyM2jR2h2MlrJsVp6YZ9w5v0BoMhsMgCNR6OKUtxloAVhT1a9vazOabBdbRZlkK7jpaAGYRQBOAe1kCzrML3MM5uF9sd6floUAdhFPeXLUPWZ7m-zLbbxYAutLowB6CGmJDPv4AmBvpTPk4Qh+KiYIBwGCDoeiGHaljWHYjjOC0ADEABiPbIfcyFLm6FCLFAyyrOsWzYTwMDYDYPArmsAyYDwhbgmkyiqPiWi6EyxiTooEQWGgNgAhWyYJBQFgOBwFADEJIkQNsCxLCsQr3OsCTSVUNR1GazRCm0HRdG6xp9BWPZEbuph6FQK49psym9GgipkDQaBREKbA2aGlLcgAtBZGzup5mwSlZ6RWLY9hOC4QqePUPi6RxFBlCEqyCWQyRQBQiEwOlAXmMEaAAErnNgDhkBWSnRSMexpL+ihIAA4mg-AADIWNojgIjF+puYYLJshy3i6u1ArYe4LqSk+kKmWwhjFoxagxaYLGQUYxamLh+FClRRlLRoJFkRRFaKfEmWQnFuX5YVxUHaVHaBNlCWJFAFhCJ0qUAEwAIJvbOWSHSMMHBfBYXuBFVLGZC5WzRQr7GqNIx1eRE3sVd02bfNbGbYoK1ybEhHfVU21w3tAwlSD0bHXlKhnUKAkXcTR03Wtgn3Y9KWIW9H1fZdV3mEFcGhS0QNRTTphg1dkMxdDGii++z7AYB0uqIcJhI0cKNQfiXE8XxlNUxJonicJHABRjqwKUT+KqfUjQae4WmdAFQThBAjmxPcpuTuNxuuz93MhQh4VeAL+LHbdST-Mz6UB5OpOnUVlOe7so2-kgJzPBcAI2IYCb0ZOSBEKQDScHp3FdZN4O-HI-yAsCVhMpnQn-DYcjjBiFruPQcjeGg7iVZCSucxoKuLeDMl4ZjIDPYT1No1tpH40K49x33WWZCEZMFTHdYL4vQf03dD0kczrOvZ9ONe7BPsAx4-sn-Hm1SEB8ubTnNYxFIUIgkC9m5u3MDtx+ZJei-Kan5y7fm7oocWy1ZLGnNupEkIBYYUTxDFWAZAwB1U4LA9wDA95PQwPCRUNg9CUCECISgywgTcRgBYD0Co2AUGag4QMioKCFSBKJAEYAGQCEgJiJoP82AtnxJLDQH4AKKzliBeQH50BYFwIQYg5BDhuj1CRVECAQAAFkIA4C0NxEAOwgA)
 
 ## Grid
 
-The grid component helps to distribute the content in both vertical and horizontal axis.  
+The grid component helps to distribute the content in both vertical and horizontal axis.
 
 It allows the following configurations:
 
--   Columns and rows: define the amount of columns or rows.
-    
--   Grid item span: define the amount of columns, rows or both a grid item can occupy.
-    
--   Gutter: define the space between columns or rows
-    
--   Alignment: define how items are aligned inside each cell of the grid.
-    
+- **Columns and rows:** define the amount of columns or rows.
+- **Grid item span:** define the amount of columns, rows or both a grid item can occupy.
+- **Gutter:** define the space between columns or rows
+- **Alignment:** define how items are aligned inside each cell of the grid.
 
 ### Columns, rows & span
 
 The number of columns and rows of the grid can either be defined, or be automatically generated depending of the size of the gridItems.
 
+**Embed**
+
+![](https://brandfactory.telefonica.com/api/file-icon/file-.svg?mod=v1/contain=640x640)
+
+### Gutter
+
+The space between columns or rows can be defined independently:
+
+**Embed**
+
+![](https://brandfactory.telefonica.com/api/file-icon/file-.svg?mod=v1/contain=640x640)
+
+### Aligment
+
+The grid items can be aligned both in the vertical and horizontal axes
+
+**Embed**
+
+![](https://brandfactory.telefonica.com/api/file-icon/file-.svg?mod=v1/contain=640x640)
+
 ## Horizontal scroll
 
-[FundamentalsTypography](/d/iSp7b1DkYygv/n-a#/fundamentals/typography)
+The Horizontal scroll component allows content overflow outside the parent container limits.
 
-* * *
+**Embed**
 
-[FundamentalsSpacing](/d/iSp7b1DkYygv/n-a#/fundamentals/spacing)
+![](https://brandfactory.telefonica.com/api/file-icon/file-.svg?mod=v1/contain=640x640)
+
+## Fixed Footer Layout
+
+The fixed footer layout allow to place content in an overlay fixed at the bottom of the screen in mobile devices. In desktop this overlay will disappear, the layer will not be fixed to the bottom and will behave like other content.\
+\
+Any content can be placed inside the fixed footer layout since is slot.
+
+**Embed**
+
+![](https://brandfactory.telefonica.com/api/file-icon/file-.svg?mod=v1/contain=640x640)

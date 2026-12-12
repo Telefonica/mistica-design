@@ -5,55 +5,41 @@ source: https://brandfactory.telefonica.com/d/iSp7b1DkYygv/n-a#/components/bread
 
 # Breadcrumbs
 
-# Breadcrumbs
-
-Breadcrumbs are a navigational element to help users to understand where they are in a website as well as content structure and hierarchy.  
-
-### Interactive Demo
+Breadcrumbs are a navigational element to help users to understand where they are in a website as well as content structure and hierarchy.
 
 [Embedded content](https://mistica-web.vercel.app/playroom/preview/#?code=N4Igxg9gJgpiBcIA8AFATjAbgSxgdwBUIIAbAZwAIyALCPAIQjVjQoHoA+AHQDskpsmXhSoAXAJ4kYAXmDBhIigCMAhmADWAczQQArjyjwKkEkzIA6VRu16DAGgUilTFgBkYAM1FGuIAIwADgAeVKTYUL4OPIrKLjBoAMKkTEYmZuYCOCxRjhQBEGTYotgQPD4gHthBMBEgUTFo2JrU3hQADPWKeOGi1OUATG39wZG51DBNLeV+bW2Y1KPRFAC+y7zcS0iMIQEqUAI8mgAasn4AbMt5eweaAJqnFxsxSADKomrqVLtgMsD9ACzLJ4xCivGBSMCiXIxDy6EgkADqPQWSxBFB4KgAtjJfB40LoimRfNDFCQVEpwdJfAA1FSNFQ8UQUPSiQqwYmokGYFQkXS-TQwURvFSiGAACl83PpjIA8rpWeEYJEKL5YB4VHCoSAAJRrTkxUoJagMgW03m-MXc83aijSDhUQXC0USkBS7AM0RyhXsuoUK183UkkQQALFUpkWQAbSDimAfp5fPKao1JC1dgooqCrV8ABFPCmtStOmiRHH-TByko0AzaunM9mQPRqwZfEWY6X4+byjzRWgMcVMErffXygBBVPxfuCIdt-UgssJisqkA8GCaEXT5Uj5cAOTXG8HreWxZLC67y+xAhUW5gWfKAFkau6jyeYgBdPVozgk17vDRfNRfkBYE0SQAhb1EfoOHcQcSAoYAAGoBSFd5nV8KRYKJHUKAAHxwig-GWJA2HArMoJjV4SEVNB2woTFsB4U5PxLERMRUIJZAuWjy1kZCnXFdCsHBLCbQAflEgjmJYw1jUOGAzT5WQyEdVCBJADDhN8QM5xEb852I4UNBA0E2EM9RgWI7YNmIzJrMyBQyAkKRZHkTlxkmBswB5MAxRmOZqAoABaCgAFYAHZgm1RYYgEMgAjJcRyg8KQgmixQeSaHgAElRUxMhyh+Rl4jSkQACtdEc7APHEJIisZcopC8Eqrn2BjNHcLwjAAZn6E8rC0HR9EMCgxTFG07XgkkyG6UQwACsU+NUl03Q9L02SHbUbVclivOU5dk01Xx4FojBRF0PtjGSNALH6mwhoAbhjXaYGXKsayOk7BXO6I0muywPjugwmxrR6dOMFQ9t8HtJwPIdjrBkRTu+y7TD+27BoMcdeynQdQZ2iGXt8Vd1wHOHPrOi7fpugGMagPcSenPGS2ei8n2vBByeR3xzpIMUWlEAJ8rYNgAmwMAyF0TFzACWhRAKNgZgBBWhn+G0QraABSULNfRCBAowAIYBFXwmZiKSVm1MbOlWdYFC2CAgmMsDxmxWlpSZFbGV4lSRTUz3PXldatKBElgEW32XQ08hlT8cbpGkAiKAAMiTkaKJ3FQcAZ0omyNqAwHxTElCJBHlAwPYC8l4uo1o0ta8UYpRCkcoAAkIGxZqWJEHnylKzOIYL7BQ3gTAIHCMU2iiup6+PWiP1oxvnN8cC5p4ZJNHEDkWL0tFtLRMOfbQ9ShOj31Y9teOKH6ZPU4lMGkAzrONxz8v88L4vaKrPPK6LiNgGjUuddAENyKM3ZcbcO7T2Ad3NAJBe79zIIPYeo9x6T07iWWewDtpdxiIvJcy8YCr3XpvKBOCYg92XH3bkiDGjILHlACeU9XwYOYe+c2aI8FUhANge8agr7-CTgAYi6v8R6IAYw7xBHvec4cj5Rywumc+8cE5dRvmne+j8mjPx4LnCu78S44K-noquf8AFkMmtAjMoD8EgAgUOVhJYKG+CoQPWh3gUEMLQaQshmDzHYPMXg8oK9qBr1MBvdBLEnEgBcTQoe7j6GMIiSCXxZDZFqXkVpCgHAE6+H6K2FOFjzEiECcuPMOAfgKPrjAuBlCEFIPiagphM8HEiHnqXThvgeF8IBEIkRYiJHGRENImIB8UIR0EphGOccE7-DUXfFiD9M5aLDDo1+P8P6lyMW-ExNcsFVKsU3GxdikloiiTE+pI8EleJaYoFJOD-FkJKQQohYSSE3PIbA+B1CLkeMSd4nBdyu5pMjifESWSckgDySANRDycFPJAGUsWMBKmWLOXUtxlzGknNue8igwKJmaWwtk5cXV8mp1hV3eFSRMQBHlPEFFRSKBou+Ri351zmlz3YSCDp3DeFgH4b00RW8SySJiMM2M+Lj6TLPtM0Kcz05LOzqs7++jP5rP0bsvx+z4XHP+WQ5lri4mYs8U04BgKWIUpYvC4JoSIDhL1Tgg1sS6FYodSw+ukqMlEohVCmF2rrHlERRU7FHyanOPRUatlprzHmpLJ60FmTiW+FJdCgplqSxUvbrS3sDKilOp+Vc6NPjcXxulTaJNIB-hksKUU+Fo4AjxXsfs-NrLC0htnDgtpcLrFcK6fynpwihXiLBqKxQ4rSylsJYo2VZx5UaMVdo3R2zf5qpVTs-+9d00cIDeA9uTbUWfNqSyyNba3Voljfvf1hygmEJCcQ9t1SvmGpdSa9tF6QSTtPuWn11at3cp3bmLASLc3mJbSe11uL30xE-WCitKa-WWMzTSul10H1MsPeG49L6-mQZLYfdJCbvXLiram8lV6wG+HrY2tDYHsPsrNXhsZcjCPfuXCFX95GbF8poxh6JEa6NFoBTcrtlKe2dL5QKwd-SR2DIoOK4iBAXbyTpO6RkFk2BWV4DZQQGw6ggF6DAbECAQD3ggDgRydIAD6e48AgGWEAA)
 
 ## Usage
 
-When to use
+**When to use**
 
--   Use the Breadcrumbs component when you need to help users understand and navigate between multiple pages in a website.
-    
--   If a breadcrumb trail is used in the application, it must appear on all pages other than the front page. All elements in the breadcrumb path should be clickable links and the current page should appear as plain text.
-    
--   Use only like a secondary means of navigation.
-    
+- **Use the Breadcrumbs component when you need to help users understand and navigate between multiple pages in a website.**
+- If a breadcrumb trail is used in the application, it must appear on all pages other than the front page. All elements in the breadcrumb path should be clickable links and the current page should appear as plain text.
+- Use only like a secondary means of navigation.
 
-When not to use
+**When not to use**
 
--   Don't use Breadcrumbs to show steps in a process.
-    
+- Don't use Breadcrumbs to show steps in a process.
 
 ## Layout
 
--   The most common place for a breadcrumbs component to appear is before the main content of a page preferably just below the header.
-    
--   It is usual to start from the highest level (homepage) and end with the current screen as the final item in the list to make it clear where the user is located.
-    
+- The most common place for a breadcrumbs component to appear is before the main content of a page preferably just below the header.
+- It is usual to start from the highest level (homepage) and end with the current screen as the final item in the list to make it clear where the user is located.
 
 ## Anatomy
 
-1.  Root item: Usually the homepage.
-    
-2.  Separator: Items are separated using a forward slash (/).
-    
-3.  Levels: Show the navigation hierarchical order in the path.
-    
-4.  Location: Current page the user is on. Last item is not a link.
-    
-
-![](https://media.ffycdn.net/eu/telefonica/aLQxhE2WeQ3rsvcgRUVv.png?width=1000&format=webp&quality=80)
+1. Root item: Usually the homepage.
+2. Separator: Items are separated using a forward slash (/).
+3. Levels: Show the navigation hierarchical order in the path.
+4. Location: Current page the user is on. Last item is not a link.
 
 Path example
 
+![](https://media.ffycdn.net/eu/telefonica/aLQxhE2WeQ3rsvcgRUVv.png?cid=frontify-mcp&mod=v1/contain=640x640)
+
 ## Accessibility
 
-Accessibility label  
+**Accessibility label**\
 You can add an accessibility label to the breadcrumb to describe the type of navigation. By default, it will be 'Breadcrumb'.
 
 ### Implementation
@@ -63,9 +49,3 @@ You can add an accessibility label to the breadcrumb to describe the type of nav
 ### Additional info
 
 [Embedded content](https://mistica-web.vercel.app/playroom-desktop/preview/#?code=N4Igxg9gJgpiBcIA8AFATjAbgSxgdwBUIIAbAZwAIALbWCgMwjTBgBEYyBrAFwgAcKAegB8AHQB2SKNkwUy3AJ4kYAXmDAKeWtyrwKAdgCcABgA0FCJhhp6JCHj2iQNKLHFOKAX09jxFCkgAwgCGaBAArmQwJBL+-lo6AELhJMrcZLFx2NwwALZkKNYowQDmquoUuRAARtjKegDMXp6Z-tl5ZGoAgmhowQoAdPRhuQAUGsriJTqNXuajAPrmtAAeAJQUKsIUo61xSKzB3MEhaFB7cRTc2cpqF5cUANpOALIAt-LYYMEUgRC5uXC4myCic5icf3E3DQ2Gq4RyVwgFHen2+YIoTgASjA+ExuBQfskSk4ALqPVYk+7+Fp+B7+WBkMAwvjXCDiO60un+Z6crn+JwAKQg2D8Ly+YTIEHo+JR12+FAIMGC+QJ4igFDAVCOFGkGDA3BICk02SoFEiYKpDycXVcFBK4Vo0RFHAsaA1-1x4hgUMovGRHzlwQtvL5TgAkvQKAoIgwRergn5rGE0OYMLi0PjsoiKNhcnwwlYrlQYHIFPI8sG+f4yRTLTS+cEyFFuByqwEw7lSjBLZctFAdGoAKwANnrbYodmC0imADFgqlqsEwJw1PR51Ex22yMxW+PuT2uU4qNxuHwyPBBII+ngBiUTeE4VFmGyclCBpBcoJFcpGMDvoJcmwVFggAWgZbASnEQR8xgED82gcJ9WwNlBFve9qivDgImYDhBESGdBA-QFgUUAYyEwYkQFMA86SPE8zwvK9ghvO8dAfSJrEgKFvW4d9-i-aIYF-L5ggAoDAzAjgIKgmC4LCKBENZKC0LYjCMElcIcLIPCCK46FYXhGAyIoys9ziOjT3PS9rxUqh2KfPSeL4z9vyEtkRLE4DJLIaToIwOSEKQlDbIfTCNK0nTBDhEpjMo6iQyrGsoBWSkErpTcuREOtLThE82QAGRFFdgAPJBkjy8RCvETgaIoL1CGCao1GhcIYAyvkyE7VJaqoDB6F3PceTM8znHoqzBByZUyAGQCmQgSVpWcwQSAmpVPwARkMABSBopwAJhgBph2MfRggaA6wAAFnW9bqgADmqehLsMPanoaMAoGMegYGMMAtsu4wdAwKcBmOMBMD2wi2SsNAyCOZDxDIAB+EownCPgwygFQYD24dB2+wxDBAl7DHoEDLsHKB1pAu71sHS6QOHQnh2e4d9Eu4IAYAMlfBNuExlRDHZy7juMWCGh+hnnoOkDF2Cam9sHGAwD2imwGHeh1uMUzhoshjL2qPo1TXfUmEGHIf3c74lqgCAwHCXIeMEda7pFgBiKGoRhXKYEEKh7BA3gQL073DJ1sy9fG1i7OqJbXOE-9AK88DIMEICyFa7T6sI-35u7KjaurclktSvd2oeXw92AZ4QECLV8QSU1zSojEQGxKdKiYfPwTbnE8VJYuUvLy4kDw+FeEqorK65cust5NY1jHOfR+kTBfCokAdDyOBEHjq3ghATwgA)
-
-[ComponentsAvatar](/d/iSp7b1DkYygv/n-a#/components/avatar)
-
-* * *
-
-[ComponentsBadge](/d/iSp7b1DkYygv/n-a#/components/badge)
