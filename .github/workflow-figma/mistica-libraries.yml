@@ -1,0 +1,10 @@
+name: Stale variable bindings
+version: 1
+scope: current-file
+
+steps:
+  - uses: select
+  - uses: assert.variableCurrent
+    name: Variable bindings are up to date
+    description: No layer uses an older version of a library variable.
+    severity: error
