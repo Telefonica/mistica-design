@@ -106,6 +106,16 @@
         "backgroundDropZoneNegativeDragover",
         "backgroundDropZoneMediaHover",
         "backgroundDropZoneMediaDragover",
+        "messageBubbleBackgroundOutgoing",
+        "messageBubbleBackgroundOutgoingBrand",
+        "messageBubbleBackgroundOutgoingAlternative",
+        "messageBubbleBackgroundOutgoingNegative",
+        "messageBubbleBackgroundOutgoingMedia",
+        "messageBubbleBackgroundIncoming",
+        "messageBubbleBackgroundIncomingBrand",
+        "messageBubbleBackgroundIncomingAlternative",
+        "messageBubbleBackgroundIncomingNegative",
+        "messageBubbleBackgroundIncomingMedia",
         "skeletonWave",
         "border",
         "borderLow",
@@ -296,6 +306,8 @@
         "cardContentOverlay",
         "cardFooterOverlay",
         "inputBorder",
+        "popupBorder",
+        "tooltipBorder",
         "inputBorderInverse",
         "inputBorderNegative",
         "backgroundContainerBrandOverBrand",
@@ -415,6 +427,16 @@
         "backgroundDropZoneNegativeDragover": { "$ref": "#/definitions/constantProperties" },
         "backgroundDropZoneMediaHover": { "$ref": "#/definitions/constantProperties" },
         "backgroundDropZoneMediaDragover": { "$ref": "#/definitions/constantProperties" },
+        "messageBubbleBackgroundOutgoing": { "$ref": "#/definitions/constantProperties" },
+        "messageBubbleBackgroundOutgoingBrand": { "$ref": "#/definitions/constantProperties" },
+        "messageBubbleBackgroundOutgoingAlternative": { "$ref": "#/definitions/constantProperties" },
+        "messageBubbleBackgroundOutgoingNegative": { "$ref": "#/definitions/constantProperties" },
+        "messageBubbleBackgroundOutgoingMedia": { "$ref": "#/definitions/constantProperties" },
+        "messageBubbleBackgroundIncoming": { "$ref": "#/definitions/constantProperties" },
+        "messageBubbleBackgroundIncomingBrand": { "$ref": "#/definitions/constantProperties" },
+        "messageBubbleBackgroundIncomingAlternative": { "$ref": "#/definitions/constantProperties" },
+        "messageBubbleBackgroundIncomingNegative": { "$ref": "#/definitions/constantProperties" },
+        "messageBubbleBackgroundIncomingMedia": { "$ref": "#/definitions/constantProperties" },
         "skeletonWave": { "$ref": "#/definitions/constantProperties" },
         "border": { "$ref": "#/definitions/constantProperties" },
         "borderLow": { "$ref": "#/definitions/constantProperties" },
@@ -616,6 +638,8 @@
         "cardContentOverlay": { "$ref": "#/definitions/constantProperties" },
         "cardFooterOverlay": { "$ref": "#/definitions/constantProperties" },
         "inputBorder": { "$ref": "#/definitions/constantProperties" },
+        "popupBorder": { "$ref": "#/definitions/constantProperties" },
+        "tooltipBorder": { "$ref": "#/definitions/constantProperties" },
         "inputBorderInverse": { "$ref": "#/definitions/constantProperties" },
         "inputBorderNegative": { "$ref": "#/definitions/constantProperties" },
         "backgroundContainerBrandOverBrand": { "$ref": "#/definitions/constantProperties" },
@@ -713,7 +737,7 @@
     },
     "weight": {
       "additionalProperties": false,
-      "required": ["drawerTitle", "cardTitle", "rowTitle", "button", "tabsLabel", "link", "indicator", "navigationBar", "title1", "title2", "title3", "title4", "text5", "text6", "text7", "text8", "text9", "text10", "chipLabel", "chipLabelSmall", "headerPretitle"],
+      "required": ["drawerTitle", "cardTitle", "rowTitle", "button", "tabsLabel", "link", "indicator", "navigationBar", "title1", "title2", "title3", "title4", "text5", "text6", "text7", "text8", "text9", "text10", "chipLabel", "chipLabelSmall", "headerPretitle", "feedbackScreenTitle", "feedbackScreenDescription"],
       "properties": {
         "drawerTitle": { "$ref": "#/definitions/weightProperties" },
         "cardTitle": { "$ref": "#/definitions/weightProperties" },
@@ -734,8 +758,10 @@
         "text9": { "$ref": "#/definitions/weightProperties" },
         "text10": { "$ref": "#/definitions/weightProperties" },
         "chipLabel": { "$ref": "#/definitions/weightProperties" },
-        "chipLabelSmall": { "$ref": "#/definitions/weightProperties" },
-        "headerPretitle": { "$ref": "#/definitions/weightProperties" }
+        "headerPretitle": { "$ref": "#/definitions/weightProperties" },
+        "feedbackScreenTitle": { "$ref": "#/definitions/weightProperties" },
+        "feedbackScreenDescription": { "$ref": "#/definitions/weightProperties" },
+        "chipLabelSmall": { "$ref": "#/definitions/weightProperties" }
       }
     },
     "size": {
@@ -772,7 +798,9 @@
         "inputHelperText",
         "stepperStepLabel",
         "loadingScreenTitle",
-        "headerPretitle"
+        "headerPretitle",
+        "feedbackScreenTitle",
+        "feedbackScreenDescription"
       ],
       "properties": {
         "drawerTitle": { "$ref": "#/definitions/sizeProperties" },
@@ -806,7 +834,9 @@
         "inputHelperText": { "$ref": "#/definitions/sizeProperties" },
         "stepperStepLabel": { "$ref": "#/definitions/sizeProperties" },
         "loadingScreenTitle": { "$ref": "#/definitions/sizeProperties" },
-        "headerPretitle": { "$ref": "#/definitions/sizeProperties" }
+        "headerPretitle": { "$ref": "#/definitions/sizeProperties" },
+        "feedbackScreenTitle": { "$ref": "#/definitions/sizeProperties" },
+        "feedbackScreenDescription": { "$ref": "#/definitions/sizeProperties" }
       }
     },
     "lineHeight": {
@@ -843,7 +873,9 @@
         "inputHelperText",
         "stepperStepLabel",
         "loadingScreenTitle",
-        "headerPretitle"
+        "headerPretitle",
+        "feedbackScreenTitle",
+        "feedbackScreenDescription"
       ],
       "properties": {
         "drawerTitle": { "$ref": "#/definitions/lineHeightProperties" },
@@ -877,15 +909,18 @@
         "inputHelperText": { "$ref": "#/definitions/lineHeightProperties" },
         "stepperStepLabel": { "$ref": "#/definitions/lineHeightProperties" },
         "loadingScreenTitle": { "$ref": "#/definitions/lineHeightProperties" },
-        "headerPretitle": { "$ref": "#/definitions/lineHeightProperties" }
+        "headerPretitle": { "$ref": "#/definitions/lineHeightProperties" },
+        "feedbackScreenTitle": { "$ref": "#/definitions/lineHeightProperties" },
+        "feedbackScreenDescription": { "$ref": "#/definitions/lineHeightProperties" }
       }
     },
     "spacing": {
       "additionalProperties": false,
-      "required": ["buttonDefaultPadding", "buttonSmallPadding", "cardDefaultPadding", "tagPadding", "feedbackScreenPadding", "inputPadding", "heroPadding", "headerPadding", "drawerPadding", "boxedDefaultPadding", "responsiveLayoutMargin"],
+      "required": ["buttonDefaultPadding", "buttonSmallPadding", "iconButtonDefaultPadding", "cardDefaultPadding", "tagPadding", "feedbackScreenPadding", "inputPadding", "heroPadding", "headerPadding", "drawerPadding", "boxedDefaultPadding", "boxedSmallPadding", "responsiveLayoutMargin"],
       "properties": {
         "buttonDefaultPadding": { "$ref": "#/definitions/spacingProperties" },
         "buttonSmallPadding": { "$ref": "#/definitions/spacingProperties" },
+        "iconButtonDefaultPadding": { "$ref": "#/definitions/spacingProperties" },
         "cardDefaultPadding": { "$ref": "#/definitions/spacingProperties" },
         "tagPadding": { "$ref": "#/definitions/spacingProperties" },
         "feedbackScreenPadding": { "$ref": "#/definitions/spacingProperties" },
@@ -894,6 +929,7 @@
         "headerPadding": { "$ref": "#/definitions/spacingProperties" },
         "drawerPadding": { "$ref": "#/definitions/spacingProperties" },
         "boxedDefaultPadding": { "$ref": "#/definitions/spacingProperties" },
+        "boxedSmallPadding": { "$ref": "#/definitions/spacingProperties" },
         "responsiveLayoutMargin": { "$ref": "#/definitions/spacingProperties" }
       }
     },
@@ -943,7 +979,7 @@
             },
             {
               "comment": "O2",
-              "pattern": "(.*?rgba.*?)+([({])+(palette.(beyondBlue|beyondBlue70|beyondBlue90|beyondBlue55|beyondBlue40|beyondBlue30|beyondBlue15|beyondBlue10|o2BlueLight|o2BlueLight30|o2BlueLight35|o2Green|o2Green10|o2Green40|o2Green80|o2Yellow|o2Orange|o2Orange10|o2Orange40|o2Orange60|o2Orange75|o2Pink|o2Pink15|o2Pink30|o2Pink80|o2Red|o2Red10|o2Red20|o2Red40|o2Red45|o2Red60|o2Red65|grey20|grey30|grey40|grey45|grey60|grey80|black|white|darkModeBlack|darkModeGrey|darkModeGrey6|darkModeBeyondBlue|darkBlue|beyondBlue45)}, (0+([.][0-9]+)?|1([.]0)?)[)])$|^({palette.(beyondBlue|beyondBlue70|beyondBlue90|beyondBlue55|beyondBlue40|beyondBlue30|beyondBlue15|beyondBlue10|o2BlueLight|o2BlueLight30|o2BlueLight35|o2Green|o2Green10|o2Green40|o2Green80|o2Yellow|o2Orange|o2Orange10|o2Orange40|o2Orange60|o2Orange75|o2Pink|o2Pink15|o2Pink30|o2Pink80|o2Red|o2Red10|o2Red20|o2Red40|o2Red45|o2Red60|o2Red65|grey20|grey30|grey40|grey45|grey60|grey80|black|white|darkModeBlack|darkModeGrey|darkModeGrey6|darkModeBeyondBlue|darkBlue|beyondBlue45)+})$|(.*?linear-gradient.*?)+([(])(?:36[0]|3[0-5][0-9]|[12][0-9][0-9]|[1-9]?[0-9])(.*?deg).*[)]$"
+              "pattern": "(.*?rgba.*?)+([({])+(palette.(beyondBlue|beyondBlue70|beyondBlue90|beyondBlue55|beyondBlue40|beyondBlue30|beyondBlue15|beyondBlue10|beyondBlue5|o2BlueLight|o2BlueLight30|o2BlueLight35|o2Green|o2Green10|o2Green40|o2Green80|o2Yellow|o2Orange|o2Orange10|o2Orange40|o2Orange60|o2Orange75|o2Pink|o2Pink15|o2Pink30|o2Pink80|o2Red|o2Red10|o2Red20|o2Red40|o2Red45|o2Red60|o2Red65|grey20|grey30|grey40|grey45|grey60|grey80|black|white|darkModeBlack|darkModeGrey|darkModeGrey6|darkModeBeyondBlue|darkBlue|beyondBlue45)}, (0+([.][0-9]+)?|1([.]0)?)[)])$|^({palette.(beyondBlue|beyondBlue70|beyondBlue90|beyondBlue55|beyondBlue40|beyondBlue30|beyondBlue15|beyondBlue10|beyondBlue5|o2BlueLight|o2BlueLight30|o2BlueLight35|o2Green|o2Green10|o2Green40|o2Green80|o2Yellow|o2Orange|o2Orange10|o2Orange40|o2Orange60|o2Orange75|o2Pink|o2Pink15|o2Pink30|o2Pink80|o2Red|o2Red10|o2Red20|o2Red40|o2Red45|o2Red60|o2Red65|grey20|grey30|grey40|grey45|grey60|grey80|black|white|darkModeBlack|darkModeGrey|darkModeGrey6|darkModeBeyondBlue|darkBlue|beyondBlue45)+})$|(.*?linear-gradient.*?)+([(])(?:36[0]|3[0-5][0-9]|[12][0-9][0-9]|[1-9]?[0-9])(.*?deg).*[)]$"
             },
             {
               "comment": "Vivo",
@@ -992,7 +1028,7 @@
                       },
                       {
                         "comment": "O2",
-                        "pattern": "(.*?rgba.*?)+([({])+(palette.(beyondBlue|beyondBlue70|beyondBlue90|beyondBlue55|beyondBlue40|beyondBlue30|beyondBlue15|beyondBlue10|o2BlueLight|o2BlueLight30|o2BlueLight35|o2Green|o2Green10|o2Green40|o2Green80|o2Yellow|o2Orange|o2Orange10|o2Orange40|o2Orange60|o2Orange75|o2Pink|o2Pink15|o2Pink30|o2Pink80|o2Red|o2Red10|o2Red20|o2Red40|o2Red45|o2Red60|o2Red65|grey20|grey30|grey40|grey45|grey60|grey80|black|white|darkModeBlack|darkModeGrey|darkModeGrey6|darkModeBeyondBlue|darkBlue|beyondBlue45)}, (0+([.][0-9]+)?|1([.]0)?)[)])$|^({palette.(beyondBlue|beyondBlue70|beyondBlue90|beyondBlue55|beyondBlue40|beyondBlue30|beyondBlue15|beyondBlue10|o2BlueLight|o2BlueLight30|o2BlueLight35|o2Green|o2Green10|o2Green40|o2Green80|o2Yellow|o2Orange|o2Orange10|o2Orange40|o2Orange60|o2Orange75|o2Pink|o2Pink15|o2Pink30|o2Pink80|o2Red|o2Red10|o2Red20|o2Red40|o2Red45|o2Red60|o2Red65|grey20|grey30|grey40|grey45|grey60|grey80|black|white|darkModeBlack|darkModeGrey|darkModeGrey6|darkModeBeyondBlue|darkBlue|beyondBlue45)+})$|(.*?linear-gradient.*?)+([(])(?:36[0]|3[0-5][0-9]|[12][0-9][0-9]|[1-9]?[0-9])(.*?deg).*[)]$"
+                        "pattern": "(.*?rgba.*?)+([({])+(palette.(beyondBlue|beyondBlue70|beyondBlue90|beyondBlue55|beyondBlue40|beyondBlue30|beyondBlue15|beyondBlue10|beyondBlue5|o2BlueLight|o2BlueLight30|o2BlueLight35|o2Green|o2Green10|o2Green40|o2Green80|o2Yellow|o2Orange|o2Orange10|o2Orange40|o2Orange60|o2Orange75|o2Pink|o2Pink15|o2Pink30|o2Pink80|o2Red|o2Red10|o2Red20|o2Red40|o2Red45|o2Red60|o2Red65|grey20|grey30|grey40|grey45|grey60|grey80|black|white|darkModeBlack|darkModeGrey|darkModeGrey6|darkModeBeyondBlue|darkBlue|beyondBlue45)}, (0+([.][0-9]+)?|1([.]0)?)[)])$|^({palette.(beyondBlue|beyondBlue70|beyondBlue90|beyondBlue55|beyondBlue40|beyondBlue30|beyondBlue15|beyondBlue10|beyondBlue5|o2BlueLight|o2BlueLight30|o2BlueLight35|o2Green|o2Green10|o2Green40|o2Green80|o2Yellow|o2Orange|o2Orange10|o2Orange40|o2Orange60|o2Orange75|o2Pink|o2Pink15|o2Pink30|o2Pink80|o2Red|o2Red10|o2Red20|o2Red40|o2Red45|o2Red60|o2Red65|grey20|grey30|grey40|grey45|grey60|grey80|black|white|darkModeBlack|darkModeGrey|darkModeGrey6|darkModeBeyondBlue|darkBlue|beyondBlue45)+})$|(.*?linear-gradient.*?)+([(])(?:36[0]|3[0-5][0-9]|[12][0-9][0-9]|[1-9]?[0-9])(.*?deg).*[)]$"
                       },
                       {
                         "comment": "Vivo",
@@ -1049,7 +1085,7 @@
             },
             {
               "comment": "O2",
-              "pattern": "^(o2Gradient|beyondBlue|beyondBlue70|beyondBlue90|beyondBlue55|beyondBlue40|beyondBlue30|beyondBlue15|beyondBlue10|o2BlueLight|o2BlueLight30|o2BlueLight35|o2Green|o2Green10|o2Green40|o2Green80|o2Yellow|o2Orange|o2Orange10|o2Orange40|o2Orange60|o2Orange75|o2Pink|o2Pink15|o2Pink30|o2Pink80|o2Red|o2Red10|o2Red20|o2Red40|o2Red45|o2Red60|o2Red65|grey20|grey30|grey40|grey45|grey60|grey80|black|white|darkModeBlack|darkModeGrey|darkModeGrey6|darkModeBeyondBlue|darkBlue|beyondBlue45)+$"
+              "pattern": "^(o2Gradient|beyondBlue|beyondBlue70|beyondBlue90|beyondBlue55|beyondBlue40|beyondBlue30|beyondBlue15|beyondBlue10|beyondBlue5|o2BlueLight|o2BlueLight30|o2BlueLight35|o2Green|o2Green10|o2Green40|o2Green80|o2Yellow|o2Orange|o2Orange10|o2Orange40|o2Orange60|o2Orange75|o2Pink|o2Pink15|o2Pink30|o2Pink80|o2Red|o2Red10|o2Red20|o2Red40|o2Red45|o2Red60|o2Red65|grey20|grey30|grey40|grey45|grey60|grey80|black|white|darkModeBlack|darkModeGrey|darkModeGrey6|darkModeBeyondBlue|darkBlue|beyondBlue45)+$"
             },
             {
               "comment": "Vivo",
@@ -1096,8 +1132,7 @@
     "radiusProperties": {
       "patternProperties": {
         "value": {
-          "type": "string",
-          "pattern": "^(0|2|4|8|10|12|16|20|24|32|circle|999|(0|4|8|10|12|16|20|24|32) (0|4|8|10|12|16|20|24|32) (0|4|8|10|12|16|20|24|32) (0|4|8|10|12|16|20|24|32))$"
+          "$ref": "#/definitions/radiusValue"
         },
         "type": {
           "const": "borderRadius"
@@ -1111,62 +1146,37 @@
       "additionalProperties": false
     },
     "weightProperties": {
-      "patternProperties": {
-        "value": {
-          "type": "string",
-          "pattern": "^(light|regular|medium|bold)+$"
-        },
-        "type": {
-          "const": "typography"
-        }
-      },
+      "type": "object",
       "required": ["value", "type"],
       "properties": {
+        "value": { "enum": ["light", "regular", "medium", "bold"] },
+        "type": { "const": "typography" },
         "deprecated": { "type": "boolean" },
         "deprecatedBy": { "type": "string" }
-      }
+      },
+      "additionalProperties": false
     },
     "sizeProperties": {
       "type": "object",
-      "patternProperties": {
-        "value": {
-          "allOf": [
-            { "$ref": "#/definitions/breakpoints" },
-            {
-              "required": ["mobile", "desktop"]
-            }
-          ]
-        },
-        "type": {
-          "const": "typography"
-        }
-      },
+      "required": ["value", "type"],
       "properties": {
+        "value": { "$ref": "#/definitions/numberValue" },
+        "type": { "const": "typography" },
         "deprecated": { "type": "boolean" },
         "deprecatedBy": { "type": "string" }
       },
-      "required": ["value", "type"]
+      "additionalProperties": false
     },
     "lineHeightProperties": {
       "type": "object",
-      "patternProperties": {
-        "value": {
-          "allOf": [
-            { "$ref": "#/definitions/breakpoints" },
-            {
-              "required": ["mobile", "desktop"]
-            }
-          ]
-        },
-        "type": {
-          "const": "typography"
-        }
-      },
+      "required": ["value", "type"],
       "properties": {
+        "value": { "$ref": "#/definitions/numberValue" },
+        "type": { "const": "typography" },
         "deprecated": { "type": "boolean" },
         "deprecatedBy": { "type": "string" }
       },
-      "required": ["value", "type"]
+      "additionalProperties": false
     },
     "spacingProperties": {
       "type": "object",
@@ -1177,15 +1187,14 @@
         "deprecatedBy": { "type": "string" },
         "value": {
           "anyOf": [
-            { "$ref": "#/definitions/breakpoints" },
-
+            { "$ref": "#/definitions/numberValue" },
             {
               "type": "object",
               "properties": {
-                "top": { "$ref": "#/definitions/breakpoints" },
-                "right": { "$ref": "#/definitions/breakpoints" },
-                "bottom": { "$ref": "#/definitions/breakpoints" },
-                "left": { "$ref": "#/definitions/breakpoints" }
+                "top": { "$ref": "#/definitions/numberValue" },
+                "right": { "$ref": "#/definitions/numberValue" },
+                "bottom": { "$ref": "#/definitions/numberValue" },
+                "left": { "$ref": "#/definitions/numberValue" }
               },
               "additionalProperties": false,
               "minProperties": 1
@@ -1251,15 +1260,69 @@
       },
       "required": ["value", "type"]
     },
-    "breakpoints": {
+    "densityMode": { "enum": ["cozy", "compact"] },
+    "numberDensity": {
+      "$comment": "The reserved 'density' key marks the axis. Modes are open-ended: 'cozy' is required, any other key is a density mode.",
       "type": "object",
       "properties": {
-        "mobile": { "type": "number" },
-        "desktop": { "type": "number" }
+        "density": {
+          "type": "object",
+          "properties": { "cozy": { "type": "number" } },
+          "required": ["cozy"],
+          "propertyNames": { "$ref": "#/definitions/densityMode" },
+          "additionalProperties": { "type": "number" }
+        }
       },
-      "minProperties": 1,
+      "required": ["density"],
+      "additionalProperties": false
+    },
+    "numberBreakpoints": {
+      "type": "object",
+      "properties": {
+        "mobile": {
+          "description": "Value for the mobile breakpoint.",
+          "anyOf": [{ "type": "number" }, { "$ref": "#/definitions/numberDensity" }]
+        },
+        "desktop": {
+          "description": "Value for the desktop breakpoint.",
+          "anyOf": [{ "type": "number" }, { "$ref": "#/definitions/numberDensity" }]
+        }
+      },
       "required": ["mobile", "desktop"],
       "additionalProperties": false
+    },
+    "numberValue": {
+      "$comment": "A value is a scalar, a { density } object, a { breakpoint } object, or a { breakpoint } whose entries are { density } objects.",
+      "oneOf": [{ "type": "number" }, { "$ref": "#/definitions/numberDensity" }, { "$ref": "#/definitions/numberBreakpoints" }]
+    },
+    "radiusScalar": { "type": "string", "pattern": "^(0|2|4|8|10|12|16|20|24|32|circle|999|(0|4|8|10|12|16|20|24|32) (0|4|8|10|12|16|20|24|32) (0|4|8|10|12|16|20|24|32) (0|4|8|10|12|16|20|24|32))$" },
+    "radiusDensity": {
+      "$comment": "The reserved 'density' key marks the axis. Modes are open-ended: 'cozy' is required, any other key is a density mode.",
+      "type": "object",
+      "properties": {
+        "density": {
+          "type": "object",
+          "properties": { "cozy": { "$ref": "#/definitions/radiusScalar" } },
+          "required": ["cozy"],
+          "propertyNames": { "$ref": "#/definitions/densityMode" },
+          "additionalProperties": { "$ref": "#/definitions/radiusScalar" }
+        }
+      },
+      "required": ["density"],
+      "additionalProperties": false
+    },
+    "radiusBreakpoints": {
+      "type": "object",
+      "properties": {
+        "mobile": { "anyOf": [{ "$ref": "#/definitions/radiusScalar" }, { "$ref": "#/definitions/radiusDensity" }] },
+        "desktop": { "anyOf": [{ "$ref": "#/definitions/radiusScalar" }, { "$ref": "#/definitions/radiusDensity" }] }
+      },
+      "required": ["mobile", "desktop"],
+      "additionalProperties": false
+    },
+    "radiusValue": {
+      "$comment": "A value is a scalar, a { density } object, a { breakpoint } object, or a { breakpoint } whose entries are { density } objects.",
+      "oneOf": [{ "$ref": "#/definitions/radiusScalar" }, { "$ref": "#/definitions/radiusDensity" }, { "$ref": "#/definitions/radiusBreakpoints" }]
     }
   }
 }
