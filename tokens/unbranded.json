@@ -3382,6 +3382,14 @@
       "feedbackScreenDescription": {
         "value": "regular",
         "type": "typography"
+      },
+      "emptyStateTitle": {
+        "value": "medium",
+        "type": "typography"
+      },
+      "emptyStateDescription": {
+        "value": "regular",
+        "type": "typography"
       }
     },
     "size": {
@@ -3777,6 +3785,30 @@
           }
         },
         "type": "typography"
+      },
+      "emptyStateTitle": {
+        "value": {
+          "desktop": {
+            "density": {
+              "cozy": 32,
+              "compact": 24
+            }
+          },
+          "mobile": 24
+        },
+        "type": "typography"
+      },
+      "emptyStateDescription": {
+        "value": {
+          "desktop": {
+            "density": {
+              "cozy": 18,
+              "compact": 16
+            }
+          },
+          "mobile": 16
+        },
+        "type": "typography"
       }
     },
     "lineHeight": {
@@ -4145,6 +4177,25 @@
         "value": {
           "mobile": 24,
           "desktop": 24
+        },
+        "type": "typography"
+      },
+      "emptyStateTitle": {
+        "value": {
+          "desktop": {
+            "density": {
+              "cozy": 40,
+              "compact": 32
+            }
+          },
+          "mobile": 32
+        },
+        "type": "typography"
+      },
+      "emptyStateDescription": {
+        "value": {
+          "desktop": 24,
+          "mobile": 24
         },
         "type": "typography"
       }

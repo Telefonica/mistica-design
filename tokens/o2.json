@@ -3588,6 +3588,14 @@
       "feedbackScreenDescription": {
         "value": "regular",
         "type": "typography"
+      },
+      "emptyStateTitle": {
+        "value": "bold",
+        "type": "typography"
+      },
+      "emptyStateDescription": {
+        "value": "regular",
+        "type": "typography"
       }
     },
     "size": {
@@ -3988,6 +3996,30 @@
           }
         },
         "type": "typography"
+      },
+      "emptyStateTitle": {
+        "value": {
+          "mobile": 24,
+          "desktop": {
+            "density": {
+              "cozy": 32,
+              "compact": 24
+            }
+          }
+        },
+        "type": "typography"
+      },
+      "emptyStateDescription": {
+        "value": {
+          "mobile": 16,
+          "desktop": {
+            "density": {
+              "cozy": 18,
+              "compact": 16
+            }
+          }
+        },
+        "type": "typography"
       }
     },
     "lineHeight": {
@@ -4353,6 +4385,25 @@
         "type": "typography"
       },
       "feedbackScreenDescription": {
+        "value": {
+          "mobile": 24,
+          "desktop": 24
+        },
+        "type": "typography"
+      },
+      "emptyStateTitle": {
+        "value": {
+          "mobile": 32,
+          "desktop": {
+            "density": {
+              "cozy": 40,
+              "compact": 32
+            }
+          }
+        },
+        "type": "typography"
+      },
+      "emptyStateDescription": {
         "value": {
           "mobile": 24,
           "desktop": 24

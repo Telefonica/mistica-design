@@ -737,7 +737,7 @@
     },
     "weight": {
       "additionalProperties": false,
-      "required": ["drawerTitle", "cardTitle", "rowTitle", "button", "tabsLabel", "link", "indicator", "navigationBar", "title1", "title2", "title3", "title4", "text5", "text6", "text7", "text8", "text9", "text10", "chipLabel", "chipLabelSmall", "headerPretitle", "feedbackScreenTitle", "feedbackScreenDescription"],
+      "required": ["drawerTitle", "cardTitle", "rowTitle", "button", "tabsLabel", "link", "indicator", "navigationBar", "title1", "title2", "title3", "title4", "text5", "text6", "text7", "text8", "text9", "text10", "chipLabel", "chipLabelSmall", "headerPretitle", "feedbackScreenTitle", "feedbackScreenDescription", "emptyStateTitle", "emptyStateDescription"],
       "properties": {
         "drawerTitle": { "$ref": "#/definitions/weightProperties" },
         "cardTitle": { "$ref": "#/definitions/weightProperties" },
@@ -761,6 +761,8 @@
         "headerPretitle": { "$ref": "#/definitions/weightProperties" },
         "feedbackScreenTitle": { "$ref": "#/definitions/weightProperties" },
         "feedbackScreenDescription": { "$ref": "#/definitions/weightProperties" },
+        "emptyStateTitle": { "$ref": "#/definitions/weightProperties" },
+        "emptyStateDescription": { "$ref": "#/definitions/weightProperties" },
         "chipLabelSmall": { "$ref": "#/definitions/weightProperties" }
       }
     },
@@ -800,7 +802,9 @@
         "loadingScreenTitle",
         "headerPretitle",
         "feedbackScreenTitle",
-        "feedbackScreenDescription"
+        "feedbackScreenDescription",
+        "emptyStateTitle",
+        "emptyStateDescription"
       ],
       "properties": {
         "drawerTitle": { "$ref": "#/definitions/sizeProperties" },
@@ -836,7 +840,9 @@
         "loadingScreenTitle": { "$ref": "#/definitions/sizeProperties" },
         "headerPretitle": { "$ref": "#/definitions/sizeProperties" },
         "feedbackScreenTitle": { "$ref": "#/definitions/sizeProperties" },
-        "feedbackScreenDescription": { "$ref": "#/definitions/sizeProperties" }
+        "feedbackScreenDescription": { "$ref": "#/definitions/sizeProperties" },
+        "emptyStateTitle": { "$ref": "#/definitions/sizeProperties" },
+        "emptyStateDescription": { "$ref": "#/definitions/sizeProperties" }
       }
     },
     "lineHeight": {
@@ -875,7 +881,9 @@
         "loadingScreenTitle",
         "headerPretitle",
         "feedbackScreenTitle",
-        "feedbackScreenDescription"
+        "feedbackScreenDescription",
+        "emptyStateTitle",
+        "emptyStateDescription"
       ],
       "properties": {
         "drawerTitle": { "$ref": "#/definitions/lineHeightProperties" },
@@ -911,7 +919,9 @@
         "loadingScreenTitle": { "$ref": "#/definitions/lineHeightProperties" },
         "headerPretitle": { "$ref": "#/definitions/lineHeightProperties" },
         "feedbackScreenTitle": { "$ref": "#/definitions/lineHeightProperties" },
-        "feedbackScreenDescription": { "$ref": "#/definitions/lineHeightProperties" }
+        "feedbackScreenDescription": { "$ref": "#/definitions/lineHeightProperties" },
+        "emptyStateTitle": { "$ref": "#/definitions/lineHeightProperties" },
+        "emptyStateDescription": { "$ref": "#/definitions/lineHeightProperties" }
       }
     },
     "spacing": {
